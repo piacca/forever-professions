@@ -478,7 +478,16 @@ let curProf="Alchemy";
 function showTab(t,prof){if(prof&&prof!==curProf){curProf=prof;openRow=null;document.getElementById("f-cat").value=""}document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===t&&(t!=="profit"||b.dataset.prof===curProf)));document.querySelectorAll(".tab").forEach(s=>s.classList.toggle("on",s.id==="t-"+t));if(t==="profit")renderProfit()}
 document.getElementById("nav").onclick=e=>{const b=e.target.closest("button");if(b?.dataset.t)showTab(b.dataset.t,b.dataset.prof)};
 function renderAll(){renderMarket();renderProfit();renderSettings()}
-load();if(!S.snapshot&&MARKETS.length){applySnapshotData(MARKETS[0],"low");save()}renderAll();
+load();
+// Prices saved in the browser go stale: whenever this page carries newer prices for the viewer's market, use them.
+if(MARKETS.length){
+  const mine=S.snapshot&&MARKETS.find(m=>m.house.id===S.snapshot.house?.id);
+  if(!S.snapshot)applySnapshotData(MARKETS[0],"low");
+  else if(mine&&mine.generated!==S.snapshot.generated)applySnapshotData(mine,S.snapshot.stat||"low");
+  else if(!mine)applySnapshotData(MARKETS[0],S.snapshot.stat||"low");
+  save();
+}
+renderAll();
 </script>
 </body>
 </html>
