@@ -247,7 +247,9 @@ def track_sales(seen, tracked_ids, house_id, now, last_modified=None):
         skip_state = False
     if prev:
         hours = (now - dt.datetime.fromisoformat(prev["t"])).total_seconds() / 3600
-        if 0.25 <= hours <= 6:
+        # Only listings that can't have expired during the gap count: LONG has 2-12 h left, VERY_LONG 12-48 h.
+        safe_tl = ("LONG", "VERY_LONG") if hours <= 2 else ("VERY_LONG",)
+        if 0.25 <= hours <= 12:
             sold = {}
             prev_ids = set(prev["auctions"])
             # New listings this hour, by (item, stack size). A vanished listing matched by a new one of the same
@@ -266,7 +268,7 @@ def track_sales(seen, tracked_ids, house_id, now, last_modified=None):
                 cur = seen.get(int(aid))
                 if cur is None:
                     vanished += 1
-                    if tl not in ("LONG", "VERY_LONG"):
+                    if tl not in safe_tl:
                         continue          # could simply have expired
                     if unit > cheap.get(item_id, unit) * 1.0001:
                         pricey += 1       # wasn't among the cheapest: most likely cancelled after being undercut
@@ -290,7 +292,7 @@ def track_sales(seen, tracked_ids, house_id, now, last_modified=None):
                                     "sold": {str(k): v for k, v in sold.items()}})
             note = f"compared with the snapshot {hours:.1f} h earlier: {sum(sold.values()):,} items sold across {len(sold):,} tracked items"
         else:
-            note = f"previous snapshot was {hours:.1f} h ago (needs 0.25-6 h), so this window wasn't counted"
+            note = f"previous snapshot was {hours:.1f} h ago (needs 0.25-12 h), so this window wasn't counted"
     cutoff = now - dt.timedelta(days=SALES_KEEP_DAYS)
     hist["windows"] = [w for w in hist["windows"] if dt.datetime.fromisoformat(w["t"]) >= cutoff]
     hist["method"] = SALES_METHOD

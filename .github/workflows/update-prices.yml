@@ -11,7 +11,10 @@ name: Update prices
 
 on:
   schedule:
-    - cron: "17 * * * *"     # every hour at :17 (GitHub may run scheduled jobs a few minutes late)
+    # Asked for every 15 minutes because GitHub drops many scheduled runs on small repos (an hourly
+    # schedule ran only 3-4 times a day). Blizzard's data changes about hourly; runs that see no change
+    # don't record a sales window.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:          # "Run workflow" button in the Actions tab
   push:
     branches: [main]
