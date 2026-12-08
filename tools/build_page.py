@@ -188,6 +188,10 @@ def main():
             resolve(r),
             source_info(r, resolve(r)[3]),
         ] for r in fd["recipes"]],
+        # Enchants make no item; their tooltip is the spell text plus reagents.
+        "spells": [[r["name"], r.get("desc") or "",
+                    ", ".join(f"{x['item']}" + (f" ({x['qty']})" if x["qty"] != 1 else "") for x in r["reagents"])]
+                   for r in fd["recipes"] if not r["output"]],
     }
 
     markets = []

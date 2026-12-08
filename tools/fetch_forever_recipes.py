@@ -194,6 +194,7 @@ def main():
             "yield": (d.get("crafted_quantity") or {}).get("value", 1),
             "req": (out or {}).get("required_level") or 0,
             "learn": (learn.get(ci["id"]) if ci else None) or learn_by_name.get(d["name"]),
+            "desc": d.get("description"),
             "trainer": trainer_skills.get(d["name"]),
             "wowhead": wowhead_sources.get(d["name"]),
             "reagents": [{"qty": r["quantity"], "item": r["reagent"]["name"], "id": r["reagent"]["id"]}
@@ -224,8 +225,12 @@ def main():
             "tt": tooltip(it),
         })
     ritem_by_id = {ri["id"]: ri for ri in ritems if ri}
-    for lv in learn.values():
-        if lv["item_id"] in {r["learn"]["item_id"] for r in recipes if r["learn"]}:
+    used_recipe_items = {r["learn"]["item_id"] for r in recipes if r["learn"]}
+    added = set()
+    # learn_by_name holds formulas for enchants (which make no item), so include both maps.
+    for lv in list(learn.values()) + list(learn_by_name.values()):
+        if lv["item_id"] in used_recipe_items and lv["item_id"] not in added:
+            added.add(lv["item_id"])
             out_items.append({"id": lv["item_id"], "name": lv["item"], "type": "recipe", "class": "Recipe",
                               "vbuy": None, "vsell": lv["vsell"],
                               "q": QUALITY.get(((ritem_by_id.get(lv["item_id"]) or {}).get("quality") or {}).get("type"), 1),
