@@ -16,8 +16,9 @@ Open `index.html` in a browser. Everything is in that one file, and nothing to i
 - **Click a recipe** to see each reagent's cost and where the price comes from (AH, vendor, or cheaper to craft), how to learn the recipe, and its skill-up colors
 - **Click an item name** to open its Wowhead Forever page in a new tab
 - **Hover an item** for an in-game style tooltip with its stats, effects, sell price, current AH price, and how many are listed
-- **Filters:** profitable only, minimum profit, minimum listed, minimum sold per day, how the recipe is learned, BoE/BoP recipe, plus search, category and skill range
-- **Listed and Sold/day:** how many are on the AH now, and an estimate of how many sell per day (see below)
+- **Filters:** profitable only, minimum profit, minimum listed, supply falling or rising, how the recipe is learned, BoE/BoP recipe, plus search, category and skill range
+- **Listed and Supply trend:** how many are on the AH now, and how that compares with the average of previous days. Falling supply means it's selling faster than it's being posted. A small chart in the recipe details shows the last 7 days.
+- **Opens on Tailoring, sorted by skill level** so the list reads like a leveling path; click any column header to re-sort
 - **Thin markets** are flagged when 3 or fewer of an item are listed, since one listing can make a profit look much bigger than it is
 - **Settings:** AH cut, "I gather my own herbs", and backup
 
@@ -46,7 +47,7 @@ python3 tools/build_page.py                    # put the data into index.html
 
 ## Auto-update (GitHub Actions)
 
-`.github/workflows/update-prices.yml` runs every hour. It fetches fresh AH prices for houses 113, 114, 120 and 124, updates the sales estimates, rebuilds the page and publishes it to GitHub Pages. It doesn't commit anything, so the repo doesn't grow. The sales-tracking state is kept between runs in the Actions cache. Running more often doesn't help: Blizzard refreshes Auction House data about once an hour.
+`.github/workflows/update-prices.yml` runs every hour. It fetches fresh AH prices for houses 113, 114, 120 and 124, updates the supply history, rebuilds the page and publishes it to GitHub Pages. It doesn't commit anything, so the repo doesn't grow. The supply history is kept between runs in the Actions cache. Running more often doesn't help: Blizzard refreshes Auction House data about once an hour.
 
 One-time setup, in the repository's **Settings**:
 
@@ -84,7 +85,7 @@ Other limits:
 
 - **Training costs** aren't in any source this project can read, so they're blank.
 - **Recipe sources:** BoP/BoE and reputation requirements come from Forever's own item data and are exact. Vendor, drop and quest sources come from Classic data, and are marked as such. Merchant's Favor and reputation unlocks are only known for Alchemy (from Wowhead). About 700 recipe items are new in Forever, and nothing this project can read says where they come from, so they're labelled "New in Forever".
-- **Sold/day is an estimate.** Blizzard's API has no sales data. `fetch_ah_prices.py` saves each snapshot's listings and, on the next run 15 minutes to 12 hours later, counts listings that disappeared while they still had too much time left to have expired (LONG or VERY_LONG for gaps under 2 hours, VERY_LONG only for longer gaps), were among the cheapest 25% of supply, and weren't immediately reposted, plus partial buys from commodity stacks. A few of those are cancellations, so it slightly overstates sales. It keeps a 7-day rolling window in `data/ah-sales-house*.json`; run the script hourly for the best numbers.
+- **Supply trend** compares the quantity listed now with the average of the daily averages from previous days (up to 7). Each run of `fetch_ah_prices.py` adds to `data/ah-history-house*.json` (14 days kept).
 - **AH prices are asking prices, not sales.** Gear with random bonuses ("of the Bear") is pooled per item, and "only N listed" marks thin markets.
 - **Which house is which server type isn't published.** The API exposes 5 markets (each an Alliance, Horde and Blackwater house) but doesn't say which ruleset each belongs to.
 

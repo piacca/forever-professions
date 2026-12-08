@@ -190,7 +190,7 @@ def with_ns(url, ns):
     return urllib.parse.urlunparse(p._replace(query=urllib.parse.urlencode(q)))
 
 
-def collect_listings(auctions_json, kind, out, seen=None):
+def collect_listings(auctions_json, kind, out):
     for a in auctions_json.get("auctions") or []:
         item_id = (a.get("item") or {}).get("id")
         qty = a.get("quantity") or 0
@@ -205,113 +205,39 @@ def collect_listings(auctions_json, kind, out, seen=None):
         if unit is None:  # bid-only listing: no usable asking price
             continue
         out.setdefault(item_id, []).append((float(unit), int(qty)))
-        if seen is not None and a.get("id") is not None:
-            seen[a["id"]] = [item_id, int(qty), a.get("time_left"), float(unit)]
 
 
-# Blizzard's API has no sales data. Estimate sales by comparing hourly snapshots: a listing that vanished while it
-# still had LONG/VERY_LONG time left was almost certainly bought (a few will be cancellations); a commodity
-# listing whose quantity dropped was partly bought.
-SALES_KEEP_DAYS = 7
-# Bump when the estimation rules change: older windows are discarded instead of mixed in.
-SALES_METHOD = 3
-# Buyers take the cheapest listings first; undercut sellers cancel listings that are no longer cheapest.
-# So a vanished listing only counts as sold if it was within the cheapest 25% of that item's supply.
-CHEAP_SHARE = 0.25
+# Supply history: each run adds every tracked item's listed quantity to today's total, so the page can
+# compare today's supply with the average of previous days (observed counts only, no guessing about sales).
+HISTORY_KEEP_DAYS = 14
+SERIES_DAYS = 7
 
 
-def track_sales(seen, tracked_ids, house_id, now, last_modified=None):
-    state_path = os.path.join(DATA, f"ah-state-house{house_id}.json")      # last snapshot's listings (gitignored)
-    hist_path = os.path.join(DATA, f"ah-sales-house{house_id}.json")       # rolling sales windows
-    prev = None
-    if os.path.exists(state_path):
-        with open(state_path, encoding="utf-8") as fh:
-            prev = json.load(fh)
-    hist = {"method": SALES_METHOD, "windows": []}
-    if os.path.exists(hist_path):
-        with open(hist_path, encoding="utf-8") as fh:
+def update_supply_history(listings, tracked_ids, house_id, now):
+    path = os.path.join(DATA, f"ah-history-house{house_id}.json")
+    hist = {"runs": {}, "qty": {}}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
             hist = json.load(fh)
-    note = "first snapshot: sales estimates start with the next run (about an hour from now)"
-    if hist.get("method") != SALES_METHOD:
-        hist = {"method": SALES_METHOD, "windows": []}
-        note = "sales method updated: earlier estimates discarded, starting fresh"
-    if prev and any(len(v) < 4 for v in list(prev["auctions"].values())[:50]):
-        prev = None   # state from an older version without prices
-        note = "sales method updated: starting fresh (next run gives the first estimate)"
-    if prev and last_modified and prev.get("lm") == last_modified:
-        # Blizzard hasn't refreshed this house since the last snapshot: comparing would record zero sales.
-        prev = None
-        note = "AH data hasn't refreshed since the last snapshot, so no sales window was recorded"
-        skip_state = True
-    else:
-        skip_state = False
-    if prev:
-        hours = (now - dt.datetime.fromisoformat(prev["t"])).total_seconds() / 3600
-        # Only listings that can't have expired during the gap count: LONG has 2-12 h left, VERY_LONG 12-48 h.
-        safe_tl = ("LONG", "VERY_LONG") if hours <= 2 else ("VERY_LONG",)
-        if 0.25 <= hours <= 12:
-            sold = {}
-            prev_ids = set(prev["auctions"])
-            # New listings this hour, by (item, stack size). A vanished listing matched by a new one of the same
-            # item and size is treated as a cancel-and-repost (undercutting), not a sale.
-            reposts = {}
-            for aid, (item_id, qty, tl, _unit) in seen.items():
-                if item_id in tracked_ids and str(aid) not in prev_ids:
-                    reposts[(item_id, qty)] = reposts.get((item_id, qty), 0) + 1
-            # price at the CHEAP_SHARE point of each item's supply in the previous snapshot
-            by_item = {}
-            for item_id, qty, tl, unit in prev["auctions"].values():
-                by_item.setdefault(item_id, []).append((unit, qty))
-            cheap = {k: weighted_pct(sorted(v), CHEAP_SHARE) for k, v in by_item.items()}
-            kept = vanished = matched = pricey = 0
-            for aid, (item_id, qty, tl, unit) in prev["auctions"].items():
-                cur = seen.get(int(aid))
-                if cur is None:
-                    vanished += 1
-                    if tl not in safe_tl:
-                        continue          # could simply have expired
-                    if unit > cheap.get(item_id, unit) * 1.0001:
-                        pricey += 1       # wasn't among the cheapest: most likely cancelled after being undercut
-                        continue
-                    if reposts.get((item_id, qty), 0) > 0:
-                        reposts[(item_id, qty)] -= 1
-                        matched += 1
-                        continue
-                    sold[item_id] = sold.get(item_id, 0) + qty
-                else:
-                    kept += 1
-                    if cur[1] < qty:
-                        sold[item_id] = sold.get(item_id, 0) + qty - cur[1]
-            print(f"  listings carried over {kept:,}/{len(prev_ids):,}; vanished {vanished:,}: {matched:,} matched a repost, "
-                  f"{pricey:,} weren't among the cheapest (treated as cancelled)")
-            if vanished == 0 and sum(reposts.values()) + matched == 0:
-                # Identical listings: Blizzard hasn't refreshed yet. Recording this would count an hour of zero sales.
-                return _per_day(hist), sum(w["hours"] for w in hist["windows"]), \
-                    "AH data hasn't refreshed since the last snapshot, so no sales window was recorded"
-            hist["windows"].append({"t": now.isoformat(timespec="seconds"), "hours": round(hours, 3),
-                                    "sold": {str(k): v for k, v in sold.items()}})
-            note = f"compared with the snapshot {hours:.1f} h earlier: {sum(sold.values()):,} items sold across {len(sold):,} tracked items"
-        else:
-            note = f"previous snapshot was {hours:.1f} h ago (needs 0.25-12 h), so this window wasn't counted"
-    cutoff = now - dt.timedelta(days=SALES_KEEP_DAYS)
-    hist["windows"] = [w for w in hist["windows"] if dt.datetime.fromisoformat(w["t"]) >= cutoff]
-    hist["method"] = SALES_METHOD
-    with open(hist_path, "w", encoding="utf-8") as fh:
+    day = now.date().isoformat()
+    hist["runs"][day] = hist["runs"].get(day, 0) + 1
+    today = hist["qty"].setdefault(day, {})
+    for item_id in tracked_ids:
+        q = sum(qty for _, qty in listings.get(item_id, []))
+        if q:
+            today[str(item_id)] = today.get(str(item_id), 0) + q
+    keep = sorted(hist["runs"])[-HISTORY_KEEP_DAYS:]
+    hist = {"runs": {d: hist["runs"][d] for d in keep}, "qty": {d: hist["qty"].get(d, {}) for d in keep}}
+    with open(path, "w", encoding="utf-8") as fh:
         json.dump(hist, fh, separators=(",", ":"))
-    if not skip_state:
-      with open(state_path, "w", encoding="utf-8") as fh:
-        json.dump({"t": now.isoformat(timespec="seconds"), "lm": last_modified,
-                   "auctions": {str(k): v for k, v in seen.items() if v[0] in tracked_ids}}, fh, separators=(",", ":"))
-    return _per_day(hist), sum(w["hours"] for w in hist["windows"]), note
-
-
-def _per_day(hist):
-    total_h = sum(w["hours"] for w in hist["windows"])
-    tot = {}
-    for w in hist["windows"]:
-        for k, v in w["sold"].items():
-            tot[int(k)] = tot.get(int(k), 0) + v
-    return {k: v / total_h * 24 for k, v in tot.items()} if total_h > 0 else {}
+    # Daily average listed quantity per item for the last SERIES_DAYS days (oldest first, today last).
+    days = keep[-SERIES_DAYS:]
+    series = {}
+    for item_id in tracked_ids:
+        vals = [round(hist["qty"][d].get(str(item_id), 0) / hist["runs"][d]) for d in days]
+        if any(vals):
+            series[item_id] = vals
+    return days, series
 
 
 def weighted_pct(listings, pct):
@@ -434,15 +360,15 @@ def main():
         url = with_ns(rebase(house["href"], api), ns)
         print(f"Downloading house {house['id']} ({house['name']}), ruleset {rs}, {a.region.upper()}...")
         main_json, hdr = http_json(url, token=token)
-        listings, seen = {}, {}
-        collect_listings(main_json, "auction", listings, seen)
+        listings = {}
+        collect_listings(main_json, "auction", listings)
         n_reg = sum(len(v) for v in listings.values())
         com_href = (main_json.get("commodities") or {}).get("href")
         n_com = 0
         if com_href:
             cj, _ = http_json(with_ns(rebase(com_href, api), ns), token=token)
             before = sum(len(v) for v in listings.values())
-            collect_listings(cj, "commodity", listings, seen)
+            collect_listings(cj, "commodity", listings)
             n_com = sum(len(v) for v in listings.values()) - before
         print(f"  {n_reg:,} regular + {n_com:,} commodity listings, {len(listings):,} distinct items")
 
@@ -471,13 +397,8 @@ def main():
 
         now = dt.datetime.now(dt.timezone.utc)
         tracked_ids = {info["id"] for info in ids.values() if info and info.get("id")}
-        sold_day, sold_hours, sales_note = track_sales(seen, tracked_ids, house["id"], now, hdr.get("Last-Modified"))
-        print("Sales tracking: " + sales_note)
-        if sold_day:
-            id_name = {info["id"]: n for n, info in ids.items() if info and info.get("id")}
-            top = sorted(sold_day.items(), key=lambda kv: -kv[1])[:5]
-            print("  top sellers (est./day vs listed now): " + "; ".join(
-                f"{id_name.get(k, k)} {v:,.0f} vs {sum(q for _, q in listings.get(k, [])):,}" for k, v in top))
+        supply_days, supply = update_supply_history(listings, tracked_ids, house["id"], now)
+        print(f"Supply history: {len(supply_days)} day(s) recorded")
 
         prices, missing, unresolved = {}, [], []
         for name in names:
@@ -498,7 +419,6 @@ def main():
                 "median": round(weighted_pct(ls, 0.50)),
                 "quantity": sum(q for _, q in ls),
                 "listings": len(ls),
-                "sold_day": round(sold_day.get(info["id"], 0.0), 1) if sold_hours else None,
             }
 
         snap = {
@@ -507,10 +427,10 @@ def main():
             "last_modified": hdr.get("Last-Modified"),
             "region": a.region, "ruleset": rs, "house": {"id": house["id"], "name": house["name"]},
             "listings_total": n_reg + n_com,
-            "sales_hours": round(sold_hours, 2),
-            # estimated units sold per day, including items that are currently sold out
-            "sold_day": {n: round(sold_day[ids[n]["id"]], 1) for n in names
-                         if ids.get(n) and ids[n].get("id") in sold_day and sold_day[ids[n]["id"]] > 0},
+            # daily average listed quantity, oldest first (today last), for items that have been listed
+            "supply_days": supply_days,
+            "supply": {n: supply[ids[n]["id"]] for n in names if ids.get(n) and ids[n].get("id") in supply},
+
             "prices": prices, "no_listings": missing, "unresolved": unresolved,
         }
         out_path = a.out or os.path.join(DATA, f"ah-snapshot-house{house['id']}.json")

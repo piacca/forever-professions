@@ -1,4 +1,4 @@
-# Hourly: fetch fresh Auction House prices, update the sales estimates, rebuild index.html,
+# Every 15 minutes: fetch fresh Auction House prices, update the supply history, rebuild index.html,
 # and publish it to GitHub Pages. Nothing is committed, so the repo doesn't grow every hour.
 #
 # One-time setup (repository Settings):
@@ -13,7 +13,7 @@ on:
   schedule:
     # Asked for every 15 minutes because GitHub drops many scheduled runs on small repos (an hourly
     # schedule ran only 3-4 times a day). Blizzard's data changes about hourly; runs that see no change
-    # don't record a sales window.
+    # don't change the supply averages much (each run is one more sample of the day).
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:          # "Run workflow" button in the Actions tab
   push:
@@ -40,15 +40,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      # Sales estimates compare each snapshot with the previous one, so keep that state between runs.
-      - name: Restore sales-tracking state
+      # Supply trends need each day's listed quantities, so keep the history between runs.
+      - name: Restore supply history
         uses: actions/cache/restore@v4
         with:
-          path: |
-            data/ah-state-house*.json
-            data/ah-sales-house*.json
-          key: ah-state-${{ github.run_id }}
-          restore-keys: ah-state-
+          path: data/ah-history-house*.json
+          key: ah-history-${{ github.run_id }}
+          restore-keys: ah-history-
 
       - name: Fetch Auction House prices
         if: env.HAS_KEYS == 'true'
@@ -68,14 +66,12 @@ jobs:
             exit 1
           fi
 
-      - name: Save sales-tracking state
+      - name: Save supply history
         if: env.HAS_KEYS == 'true'
         uses: actions/cache/save@v4
         with:
-          path: |
-            data/ah-state-house*.json
-            data/ah-sales-house*.json
-          key: ah-state-${{ github.run_id }}
+          path: data/ah-history-house*.json
+          key: ah-history-${{ github.run_id }}
 
       - name: Build page
         run: |
