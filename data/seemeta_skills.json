@@ -5284,19 +5284,6 @@
    },
    {
     "kind": "item",
-    "id": 7929,
-    "name": "Orcish War Leggings",
-    "colors": [
-     null,
-     225,
-     235,
-     245
-    ],
-    "skill": null,
-    "source": "No recipe item, usually learned from a trainer"
-   },
-   {
-    "kind": "item",
     "id": 7943,
     "name": "Wicked Mithril Blade",
     "colors": [
@@ -5307,6 +5294,19 @@
     ],
     "skill": 200,
     "source": "Plans: Wicked Mithril Blade skill 200"
+   },
+   {
+    "kind": "item",
+    "id": 7929,
+    "name": "Orcish War Leggings",
+    "colors": [
+     205,
+     225,
+     235,
+     245
+    ],
+    "skill": 205,
+    "source": "Plans: Orcish War Leggings skill 205"
    },
    {
     "kind": "item",
@@ -15895,6 +15895,19 @@
     ],
     "skill": 150,
     "source": "Pattern: Guardian Armor skill 150"
+   },
+   {
+    "kind": "item",
+    "id": 274490,
+    "name": "Centaur Hoofwarmers",
+    "colors": [
+     165,
+     170,
+     175,
+     180
+    ],
+    "skill": 165,
+    "source": "Pattern: Centaur Hoofwarmers skill 165"
    },
    {
     "kind": "item",
