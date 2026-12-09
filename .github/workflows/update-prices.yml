@@ -1,5 +1,7 @@
 # Every 15 minutes: fetch fresh Auction House prices, update the supply history, rebuild index.html,
-# and publish it to GitHub Pages. Nothing is committed, so the repo doesn't grow every hour.
+# and publish it to GitHub Pages. Prices aren't committed, so the repo doesn't grow every hour.
+# About once a day it also re-downloads all recipes, reagents and skill levels; if Blizzard or seemeta
+# changed anything, the new data is committed back to data/ (so the commit history shows each change).
 #
 # One-time setup (repository Settings):
 #   1. Secrets and variables -> Actions -> New repository secret:
@@ -16,11 +18,16 @@ on:
     # don't change the supply averages much (each run is one more sample of the day).
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:          # "Run workflow" button in the Actions tab
+    inputs:
+      refresh_recipes:
+        description: "Also re-download all recipes and skill levels now"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
 permissions:
-  contents: read
+  contents: write             # to commit refreshed recipe data
   pages: write
   id-token: write
 
@@ -44,9 +51,40 @@ jobs:
       - name: Restore supply history
         uses: actions/cache/restore@v4
         with:
-          path: data/ah-history-house*.json
+          path: |
+            data/ah-history-house*.json
+            data/recipes-checked.txt
           key: ah-history-${{ github.run_id }}
           restore-keys: ah-history-
+
+      # Once a day (or on request), check for recipe changes. Runs before the price fetch, which uses the
+      # recipe data's item list.
+      - name: Refresh recipes and skill levels
+        if: env.HAS_KEYS == 'true'
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+          FORCE: ${{ inputs.refresh_recipes == true || contains(github.event.head_commit.message, '[refresh recipes]') }}
+        run: |
+          last=$(cat data/recipes-checked.txt 2>/dev/null || echo 0)
+          now=$(date +%s)
+          if [ "$FORCE" != "true" ] && [ $((now - last)) -lt 72000 ]; then
+            echo "Recipes were checked $(( (now - last) / 3600 )) h ago; skipping."
+            exit 0
+          fi
+          python tools/fetch_forever_recipes.py || { echo "::warning::Recipe refresh failed; keeping the committed recipe data"; git checkout -- data/forever_data.json; }
+          python tools/fetch_seemeta_skills.py || { echo "::warning::seemeta refresh failed; keeping the committed skill data"; git checkout -- data/seemeta_skills.json; }
+          echo "$now" > data/recipes-checked.txt
+          if git diff --quiet -- data/forever_data.json data/seemeta_skills.json; then
+            echo "No recipe or skill changes."
+            exit 0
+          fi
+          git diff --stat -- data/forever_data.json data/seemeta_skills.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/forever_data.json data/seemeta_skills.json
+          git commit -m "Refresh recipe data from Blizzard and seemeta"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
 
       - name: Fetch Auction House prices
         if: env.HAS_KEYS == 'true'

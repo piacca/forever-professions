@@ -67,15 +67,24 @@ def parse(page):
 
 def main():
     result, report = {}, []
+    path = os.path.join(DATA, "seemeta_skills.json")
+    previous = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            previous = json.load(fh).get("professions", {})
     for prof, slug in PAGES.items():
         try:
             rows = parse(get(BASE + slug))
+            if not rows and previous.get(prof):
+                raise OSError("page had no recipes")
         except (urllib.error.URLError, OSError) as e:
-            report.append(f"{prof}: failed ({e})")
+            report.append(f"{prof}: failed ({e}), kept previous data")
+            if previous.get(prof):
+                result[prof] = previous[prof]
             continue
         result[prof] = rows
         report.append(f"{prof}: {len(rows)} recipes")
-    with open(os.path.join(DATA, "seemeta_skills.json"), "w", encoding="utf-8") as fh:
+    with open(path, "w", encoding="utf-8") as fh:
         json.dump({"source": BASE, "professions": result}, fh, indent=1)
     print("; ".join(report))
 

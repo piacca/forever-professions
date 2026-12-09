@@ -237,6 +237,13 @@ def main():
                               "tt": tooltip(ritem_by_id.get(lv["item_id"]) or {})})
     data = {"source": "Blizzard Game Data API", "namespace": ns, "patch": (idx["_links"]["self"]["href"].split("namespace=static-")[-1]),
             "recipes": recipes, "items": sorted(out_items, key=lambda x: x["name"]), "skipped": skipped}
+    # Guard against a partial download (API errors) wiping recipes off the site.
+    if os.path.exists(a.out):
+        with open(a.out, encoding="utf-8") as fh:
+            old = json.load(fh)
+        if len(recipes) < 0.9 * len(old.get("recipes", [])) or len(out_items) < 0.9 * len(old.get("items", [])):
+            sys.exit(f"Refusing to save: got {len(recipes)} recipes / {len(out_items)} items, previously "
+                     f"{len(old['recipes'])} / {len(old['items'])}. The download was probably incomplete.")
     with open(a.out, "w", encoding="utf-8") as fh:
         json.dump(data, fh, indent=1)
     print(f"Wrote {a.out}: {len(recipes)} recipes, {len(out_items)} items. Skipped (item not in Forever): {', '.join(map(str, skipped)) or 'none'}")
