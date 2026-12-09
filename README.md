@@ -58,6 +58,19 @@ To run it straight away, open the **Actions** tab, choose **Update prices**, the
 
 GitHub pauses scheduled workflows in a public repo after 60 days with no commits. If that happens, re-enable it from the Actions tab.
 
+## Hotfixes Blizzard's data doesn't include yet
+
+Blizzard's Game Data API can lag the live game by weeks. Reagent changes announced in hotfixes go in `data/hotfix-YYYY-MM-DD.txt`, one change per line under a `## Profession` heading:
+
+```
+## Tailoring
+Black Cord: Bolt of Mageweave 28->8      (amount changed)
+Flame Gown: -Greater Astral Essence      (reagent removed)
+Stealthman 52: +Thorium Widget x2        (reagent added)
+```
+
+`build_page.py` applies each change only while Blizzard's data still shows the old value, and the recipe details show an "updated by the … hotfix" tag. Its output reports how many changes are already in Blizzard's data; once that covers all of them, the file can be deleted. `data/hotfix-2026-12-08.txt` holds the December 8, 2026 crafting cost reductions (191 recipes, from Wowhead's news post).
+
 ## Where the data comes from
 
 | Data | Source |

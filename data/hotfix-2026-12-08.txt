@@ -1,0 +1,405 @@
+# WoW: Forever hotfix, December 8, 2026: crafting cost reductions.
+# Source: https://www.wowhead.com/forever/news/massive-crafting-cost-nerfs-in-wow-forever-384156
+# Format: "Recipe: Reagent old->new" | "Recipe: -Reagent" (removed) | "Recipe: +Reagent xN" (new reagent).
+# tools/build_page.py applies these on top of Blizzard's recipe data until Blizzard's data includes them.
+
+## Blacksmithing
+Enriched Thorium Breastplate: Heavy Thorium Bar 24->16
+Enriched Thorium Helm: Heavy Thorium Bar 16->10
+Enriched Thorium Leggings: Heavy Thorium Bar 20->12
+Justicar's Gauntlet: Globe of Water 4->2
+Justicar's Pauldrons: Mithril Bar 20->12
+Justicar's Pauldrons: Globe of Water 8->4
+Justicar's Sabatons: Globe of Water 6->3
+Justicar's Sabatons: Thorium Bar 20->12
+Justicar's Waistguard: Globe of Water 10->5
+Justicar's Waistguard: Thorium Bar 24->16
+Justicar's Wristguards: Globe of Water 6->3
+Justicar's Wristguards: Thorium Bar 16->10
+Legionite Glaive: Heavy Thorium Bar 8->6
+Officer's Pauldrons: Mithril Bar 20->12
+Officer's Sabatons: Thorium Bar 20->12
+Officer's Waistguard: Thorium Bar 24->16
+Officer's Wristguards: Thorium Bar 16->10
+Prefect's Belt: Golden Pearl 2->1
+Prefect's Boots: Golden Pearl 4->1
+Prefect's Gauntlet: Golden Pearl 4->1
+Prefect's Gloves: Golden Pearl 4->1
+Prefect's Pauldrons: Mithril Bar 20->12
+Prefect's Pauldrons: Golden Pearl 8->1
+Prefect's Sabatons: Thorium Bar 20->12
+Prefect's Sabatons: Golden Pearl 6->1
+Prefect's Waistguard: Thorium Bar 24->16
+Prefect's Waistguard: Golden Pearl 10->1
+Prefect's Wristguards: Thorium Bar 16->10
+Prefect's Wristguards: Golden Pearl 6->1
+Sentinel's Pauldrons: Mithril Bar 20->12
+Sentinel's Sabatons: Thorium Bar 20->12
+Sentinel's Waistguard: Thorium Bar 24->16
+Sentinel's Wristguards: Thorium Bar 16->10
+Thorium Cestus: Thorium Bar 20->12
+Thorium Cestus: Heavy Thorium Bar 8->6
+Thorium Greatmace: Thorium Bar 30->18
+Warder's Gauntlet: Black Pearl 4->2
+Warder's Pauldrons: Mithril Bar 20->12
+Warder's Pauldrons: Black Pearl 8->4
+Warder's Sabatons: Black Pearl 6->3
+Warder's Sabatons: Thorium Bar 20->12
+Warder's Waistguard: Black Pearl 10->5
+Warder's Waistguard: Thorium Bar 24->16
+Warder's Wristguards: Black Pearl 6->3
+Warder's Wristguards: Thorium Bar 16->10
+
+## Enchanting
+Dreamstaff: Small Radiant Shard 4->2
+Dreamstaff: Magenta Dye 4->2
+Enchant 2H Weapon - Mighty Spell Power: Nexus Crystal 4->2
+Enchant 2H Weapon - Mighty Spell Power: Fel Crystal 4->2
+Enchant Gloves - Arcane Power: Skin of Shadow 2->1
+Enchant Gloves - Holy Power: Frayed Abomination Stitching 2->1
+Enchant Gloves - Holy Power: Stratholme Holy Water 5->2
+Enchant Gloves - Superior Strength: Essence of Earth 4->2
+Enchant Necklace - Agility: Large Radiant Shard 8->2
+Enchant Necklace - Agility: Magenta Dye 4->2
+Enchant Necklace - Deflection: Cerulean Dye 4->2
+Enchant Necklace - Deflection: Magenta Dye 4->2
+Enchant Necklace - Healing Power: Large Radiant Shard 5->2
+Enchant Necklace - Spell Power: Large Radiant Shard 3->2
+Enchant Necklace - Spell Power: Cerulean Dye 4->2
+Enchant Necklace - Spell Power: Magenta Dye 4->2
+Enchant Necklace - Strength: Large Radiant Shard 4->2
+Enchant Weapon - Revelation: Cerulean Dye 4->2
+Idol of the Dream: Magenta Dye 4->2
+Idol of the Dream: Viridian Dye 8->4
+Libram of Holy Alacrity: Magenta Dye 4->2
+Libram of Holy Alacrity: Viridian Dye 8->4
+Libram of Invocation: Large Radiant Shard 3->2
+Radiant Staff: Large Radiant Shard 6->4
+Radiant Staff: Magenta Dye 4->2
+Totem of Ancestral Protection: Large Radiant Shard 4->2
+Totem of Thunder: Magenta Dye 4->2
+Totem of Thunder: Viridian Dye 8->4
+Truesilver Conduit: Small Radiant Shard 1->2
+
+## Engineering
+Floppy Goggles: Bolt of Mageweave 4->2
+Stealthman 52: -Essence of Air
+Stealthman 52: Illusion Dust 6->2
+Stealthman 52: -Torbernite
+Stealthman 52: -Marefoil
+Stealthman 52: -Legionite Bar
+Stealthman 52: +Dense Blasting Powder x2
+Stealthman 52: +Thorium Widget x2
+Ultralight Goblin Glider: Thorium Bar 8->6
+Ultrasafe Rechargeable Battery: Thorium Bar 3->2
+Unsanctified Grenade: -Enchanted Thorium Bar
+Unsanctified Grenade: +Thorium Bar x1
+
+## Leatherworking
+Skycaller's Leather Boots: Elemental Water 6->2
+Skycaller's Leather Bracers: Elemental Water 4->2
+Skycaller's Leather Gauntlets: Elemental Water 4->2
+Skycaller's Leather Gloves: Elemental Water 2->1
+Skycaller's Leather Shoulders: Elemental Water 3->1
+Skycaller's Leather Waistguard: Elemental Water 8->3
+Skycaller's Mail Belt: Elemental Water 8->3
+Skycaller's Mail Bracers: Elemental Water 4->1
+Skycaller's Mail Gauntlets: Elemental Water 4->2
+Skycaller's Mail Sabatons: Elemental Water 6->2
+Skycaller's Mail Shoulders: Elemental Water 3->1
+Stalker's Leather Gloves: Elemental Air 2->1
+Stalker's Mail Belt: Elemental Air 8->3
+Stalker's Mail Bracers: Elemental Air 4->1
+Stalker's Mail Gauntlets: Elemental Air 4->2
+Stalker's Mail Sabatons: Elemental Air 6->2
+Stalker's Mail Shoulders: Elemental Air 3->1
+Stormrider's Leather Boots: Cerulean Dye 3->1
+Stormrider's Leather Gloves: Cerulean Dye 2->1
+Stormrider's Leather Helm: Cerulean Dye 3->1
+Stormrider's Leather Hood: Cerulean Dye 4->1
+Stormrider's Leather Kilt: Cerulean Dye 8->1
+Stormrider's Leather Pants: Cerulean Dye 2->1
+Stormrider's Leather Tunic: Cerulean Dye 6->1
+Totemic Leather Boots: Sulfuric Acid 3->2
+Totemic Leather Gloves: Sulfuric Acid 2->1
+Totemic Leather Hood: Sulfuric Acid 4->2
+Totemic Leather Leggings: Sulfuric Acid 8->4
+Totemic Leather Tunic: Sulfuric Acid 6->3
+Warden's Leather Boots: Elemental Earth 6->2
+Warden's Leather Bracers: Elemental Earth 4->2
+Warden's Leather Gauntlets: Elemental Earth 4->2
+Warden's Leather Gloves: Elemental Earth 2->1
+Warden's Leather Shoulders: Elemental Earth 3->1
+Warden's Leather Waistguard: Elemental Earth 8->3
+
+## Tailoring
+Black Cord: Bolt of Mageweave 28->8
+Black Cord: Black Pearl 12->6
+Black Cord: Cerulean Dye 4->2
+Black Cord: Magenta Dye 6->3
+Black Gloves: Cerulean Dye 4->2
+Black Gloves: Magenta Dye 4->2
+Black Handwraps: Bolt of Mageweave 12->6
+Black Handwraps: Black Pearl 4->2
+Black Sandals: Black Pearl 14->6
+Black Sandals: Bolt of Runecloth 10->6
+Black Sandals: Cerulean Dye 6->4
+Black Sandals: Magenta Dye 10->6
+Black Slippers: Cerulean Dye 2->1
+Black Slippers: Magenta Dye 2->1
+Black Waistcord: Black Pearl 12->6
+Black Waistcord: Bolt of Runecloth 8->4
+Black Waistcord: Cerulean Dye 5->4
+Black Waistcord: Magenta Dye 8->4
+Bottomless Reagent Bag: Mooncloth 12->4
+Fiery Cord: Bolt of Mageweave 28->8
+Fiery Cord: Heart of Fire 12->6
+Fiery Cord: Cerulean Dye 4->2
+Fiery Cord: Magenta Dye 6->3
+Fiery Gloves: Cerulean Dye 4->2
+Fiery Gloves: Magenta Dye 4->2
+Fiery Handwraps: Bolt of Mageweave 12->6
+Fiery Handwraps: Heart of Fire 4->2
+Fiery Sandals: Heart of Fire 14->6
+Fiery Sandals: Bolt of Runecloth 10->6
+Fiery Sandals: Cerulean Dye 6->4
+Fiery Sandals: Magenta Dye 10->6
+Fiery Slippers: Cerulean Dye 2->1
+Fiery Waistcord: Heart of Fire 12->6
+Fiery Waistcord: Bolt of Runecloth 8->4
+Fiery Waistcord: Cerulean Dye 5->4
+Fiery Waistcord: Magenta Dye 8->4
+Filigreed Flame Circlet: Cerulean Dye 2->1
+Filigreed Flame Gown: Cerulean Dye 2->1
+Filigreed Flame Leggings: Cerulean Dye 2->1
+Filigreed Pearly Circlet: Cerulean Dye 2->1
+Filigreed Pearly Gown: Cerulean Dye 2->1
+Filigreed Pearly Leggings: Cerulean Dye 2->1
+Filigreed Pristine Circlet: Cerulean Dye 2->1
+Filigreed Pristine Gown: Cerulean Dye 2->1
+Filigreed Pristine Leggings: Cerulean Dye 2->1
+Filigreed Shadow Circlet: Cerulean Dye 2->1
+Filigreed Shadow Gown: Cerulean Dye 2->1
+Filigreed Shadow Leggings: Cerulean Dye 2->1
+Filigreed Shining Circlet: Cerulean Dye 2->1
+Filigreed Shining Gown: Cerulean Dye 2->1
+Filigreed Shining Leggings: Cerulean Dye 2->1
+Filigreed Silky Circlet: Cerulean Dye 2->1
+Filigreed Silky Gown: Cerulean Dye 2->1
+Filigreed Silky Leggings: Cerulean Dye 2->1
+Flame Circlet: Bolt of Silk Cloth 10->6
+Flame Circlet: -Greater Astral Essence
+Flame Circlet: Cerulean Dye 4->2
+Flame Gloves: Cerulean Dye 3->2
+Flame Gown: Bolt of Silk Cloth 12->6
+Flame Gown: -Greater Astral Essence
+Flame Gown: Cerulean Dye 6->4
+Flame Leggings: Bolt of Silk Cloth 14->8
+Flame Leggings: -Greater Astral Essence
+Flame Leggings: Cerulean Dye 8->4
+Flame Sash: Bolt of Silk Cloth 8->4
+Flame Sash: Cerulean Dye 3->2
+Frothing Cord: Bolt of Mageweave 28->8
+Frothing Cord: Globe of Water 12->6
+Frothing Cord: Cerulean Dye 4->2
+Frothing Cord: Magenta Dye 6->3
+Frothing Gloves: Globe of Water 4->2
+Frothing Gloves: Cerulean Dye 4->2
+Frothing Gloves: Magenta Dye 4->2
+Frothing Handwraps: Bolt of Mageweave 12->6
+Frothing Handwraps: Globe of Water 4->2
+Frothing Sandals: Globe of Water 14->6
+Frothing Sandals: Bolt of Runecloth 10->6
+Frothing Sandals: Cerulean Dye 6->4
+Frothing Sandals: Magenta Dye 10->6
+Frothing Slippers: Globe of Water 2->1
+Frothing Slippers: Cerulean Dye 2->1
+Frothing Slippers: Magenta Dye 2->1
+Frothing Waistcord: Globe of Water 12->6
+Frothing Waistcord: Bolt of Runecloth 8->4
+Frothing Waistcord: Cerulean Dye 5->4
+Frothing Waistcord: Magenta Dye 8->4
+Gilded Cord: Gold Bar 12->6
+Gilded Cord: Bolt of Mageweave 28->8
+Gilded Cord: Cerulean Dye 4->2
+Gilded Cord: Magenta Dye 6->3
+Gilded Gloves: Gold Bar 4->2
+Gilded Gloves: Cerulean Dye 4->2
+Gilded Gloves: Magenta Dye 4->2
+Gilded Handwraps: Bolt of Mageweave 12->6
+Gilded Sandals: Gold Bar 14->6
+Gilded Sandals: Bolt of Runecloth 10->6
+Gilded Sandals: Cerulean Dye 6->4
+Gilded Sandals: Magenta Dye 10->6
+Gilded Slippers: Gold Bar 2->1
+Gilded Slippers: Cerulean Dye 2->1
+Gilded Slippers: Magenta Dye 2->1
+Gilded Waistcord: Gold Bar 12->6
+Gilded Waistcord: Bolt of Runecloth 8->4
+Gilded Waistcord: Cerulean Dye 5->4
+Gilded Waistcord: Magenta Dye 8->4
+Golden Cord: Bolt of Mageweave 28->8
+Golden Cord: Golden Pearl 12->1
+Golden Cord: Cerulean Dye 4->2
+Golden Cord: Magenta Dye 6->3
+Golden Gloves: Golden Pearl 4->1
+Golden Gloves: Cerulean Dye 4->2
+Golden Gloves: Magenta Dye 4->2
+Golden Handwraps: Bolt of Mageweave 12->6
+Golden Handwraps: Golden Pearl 4->1
+Golden Sandals: Golden Pearl 14->2
+Golden Sandals: Bolt of Runecloth 10->6
+Golden Sandals: Cerulean Dye 6->4
+Golden Sandals: Magenta Dye 10->6
+Golden Slippers: Golden Pearl 2->1
+Golden Slippers: Cerulean Dye 2->1
+Golden Slippers: Magenta Dye 2->1
+Golden Waistcord: Golden Pearl 12->2
+Golden Waistcord: Bolt of Runecloth 8->4
+Golden Waistcord: Cerulean Dye 5->4
+Golden Waistcord: Magenta Dye 8->4
+Mageweave Reagent Bag: Bolt of Mageweave 4->2
+Netherflame Cuffs: Bolt of Mageweave 18->10
+Netherflame Cuffs: Heart of Fire 10->6
+Netherflame Cuffs: -Greater Nether Essence
+Netherflame Cuffs: Cerulean Dye 4->2
+Netherflame Cuffs: Magenta Dye 6->4
+Netherflame Shoulders: Bolt of Mageweave 16->8
+Netherflame Shoulders: Heart of Fire 8->4
+Netherflame Shoulders: -Greater Nether Essence
+Netherflame Shoulders: Cerulean Dye 3->2
+Netherflame Shoulders: Magenta Dye 4->2
+Netherfroth Cuffs: Bolt of Mageweave 18->10
+Netherfroth Cuffs: Globe of Water 10->6
+Netherfroth Cuffs: -Greater Nether Essence
+Netherfroth Cuffs: Cerulean Dye 4->2
+Netherfroth Cuffs: Magenta Dye 6->4
+Netherfroth Shoulders: Bolt of Mageweave 16->8
+Netherfroth Shoulders: Globe of Water 8->4
+Netherfroth Shoulders: -Greater Nether Essence
+Netherfroth Shoulders: Cerulean Dye 3->2
+Netherfroth Shoulders: Magenta Dye 4->2
+Nethergeld Cuffs: Gold Bar 10->6
+Nethergeld Cuffs: Bolt of Mageweave 18->10
+Nethergeld Cuffs: -Greater Nether Essence
+Nethergeld Cuffs: Cerulean Dye 4->2
+Nethergeld Cuffs: Magenta Dye 6->4
+Nethergeld Shoulders: Gold Bar 8->4
+Nethergeld Shoulders: Bolt of Mageweave 16->8
+Nethergeld Shoulders: -Greater Nether Essence
+Nethergeld Shoulders: Cerulean Dye 3->2
+Nethergeld Shoulders: Magenta Dye 4->2
+Netherlight Cuffs: Bolt of Mageweave 18->10
+Netherlight Cuffs: -Greater Nether Essence
+Netherlight Cuffs: Large Radiant Shard 10->2
+Netherlight Cuffs: Cerulean Dye 4->2
+Netherlight Cuffs: Magenta Dye 6->4
+Netherlight Shoulders: Bolt of Mageweave 16->8
+Netherlight Shoulders: -Greater Nether Essence
+Netherlight Shoulders: Large Radiant Shard 8->2
+Netherlight Shoulders: Cerulean Dye 3->2
+Netherlight Shoulders: Magenta Dye 4->2
+Netherpearl Cuffs: Bolt of Mageweave 18->10
+Netherpearl Cuffs: Black Pearl 10->6
+Netherpearl Cuffs: -Greater Nether Essence
+Netherpearl Cuffs: Cerulean Dye 4->2
+Netherpearl Cuffs: Magenta Dye 6->4
+Netherpearl Shoulders: Bolt of Mageweave 16->8
+Netherpearl Shoulders: Black Pearl 8->4
+Netherpearl Shoulders: -Greater Nether Essence
+Netherpearl Shoulders: Cerulean Dye 3->2
+Netherpearl Shoulders: Magenta Dye 4->2
+Nethershine Cuffs: Bolt of Mageweave 18->10
+Nethershine Cuffs: -Greater Nether Essence
+Nethershine Cuffs: Golden Pearl 10->1
+Nethershine Cuffs: Cerulean Dye 4->2
+Nethershine Cuffs: Magenta Dye 6->4
+Nethershine Shoulders: Bolt of Mageweave 16->8
+Nethershine Shoulders: -Greater Nether Essence
+Nethershine Shoulders: Golden Pearl 8->1
+Nethershine Shoulders: Cerulean Dye 3->2
+Nethershine Shoulders: Magenta Dye 4->2
+Novice Ardent's Sash: Bolt of Linen Cloth 12->8
+Pearly Circlet: Bolt of Silk Cloth 10->6
+Pearly Circlet: -Greater Astral Essence
+Pearly Circlet: Cerulean Dye 4->2
+Pearly Gloves: Cerulean Dye 3->2
+Pearly Gown: Bolt of Silk Cloth 12->6
+Pearly Gown: -Greater Astral Essence
+Pearly Gown: Cerulean Dye 6->4
+Pearly Leggings: Bolt of Silk Cloth 14->8
+Pearly Leggings: -Greater Astral Essence
+Pearly Leggings: Cerulean Dye 8->4
+Pearly Sash: Bolt of Silk Cloth 8->4
+Pearly Sash: Cerulean Dye 3->2
+Pristine Circlet: Bolt of Silk Cloth 10->6
+Pristine Circlet: -Greater Astral Essence
+Pristine Circlet: Cerulean Dye 4->2
+Pristine Gloves: Cerulean Dye 3->2
+Pristine Gown: Bolt of Silk Cloth 12->6
+Pristine Gown: -Greater Astral Essence
+Pristine Gown: Cerulean Dye 6->4
+Pristine Leggings: Bolt of Silk Cloth 14->8
+Pristine Leggings: -Greater Astral Essence
+Pristine Leggings: Cerulean Dye 8->4
+Pristine Sash: Bolt of Silk Cloth 8->4
+Pristine Sash: Cerulean Dye 3->2
+Radiant Cord: Bolt of Mageweave 28->8
+Radiant Cord: Large Radiant Shard 12->2
+Radiant Cord: Cerulean Dye 4->2
+Radiant Cord: Magenta Dye 6->3
+Radiant Gloves: Large Radiant Shard 4->1
+Radiant Gloves: Cerulean Dye 4->2
+Radiant Gloves: Magenta Dye 4->2
+Radiant Handwraps: Bolt of Mageweave 12->6
+Radiant Handwraps: Large Radiant Shard 4->2
+Radiant Sandals: Large Radiant Shard 14->2
+Radiant Sandals: Bolt of Runecloth 10->6
+Radiant Sandals: Cerulean Dye 6->4
+Radiant Sandals: Magenta Dye 10->6
+Radiant Slippers: Large Radiant Shard 2->1
+Radiant Slippers: Cerulean Dye 2->1
+Radiant Slippers: Magenta Dye 2->1
+Radiant Waistcord: Large Radiant Shard 12->2
+Radiant Waistcord: Bolt of Runecloth 8->4
+Radiant Waistcord: Cerulean Dye 5->4
+Radiant Waistcord: Magenta Dye 8->4
+Runecloth Bag: -Cerulean Dye
+Runecloth Bag: -Magenta Dye
+Runecloth Reagent Bag: Bolt of Runecloth 5->4
+Shadow Circlet: Bolt of Silk Cloth 10->6
+Shadow Circlet: -Greater Astral Essence
+Shadow Circlet: Cerulean Dye 4->2
+Shadow Gloves: Cerulean Dye 3->2
+Shadow Gown: Bolt of Silk Cloth 12->6
+Shadow Gown: -Greater Astral Essence
+Shadow Gown: Cerulean Dye 6->4
+Shadow Leggings: Bolt of Silk Cloth 14->8
+Shadow Leggings: -Greater Astral Essence
+Shadow Leggings: Cerulean Dye 8->4
+Shadow Sash: Bolt of Silk Cloth 8->4
+Shadow Sash: Cerulean Dye 3->2
+Shining Circlet: Bolt of Silk Cloth 10->6
+Shining Circlet: -Greater Astral Essence
+Shining Circlet: Cerulean Dye 4->2
+Shining Gloves: Cerulean Dye 3->2
+Shining Gown: Bolt of Silk Cloth 12->6
+Shining Gown: -Greater Astral Essence
+Shining Gown: Cerulean Dye 6->4
+Shining Leggings: Bolt of Silk Cloth 14->8
+Shining Leggings: -Greater Astral Essence
+Shining Leggings: Cerulean Dye 8->4
+Shining Sash: Bolt of Silk Cloth 8->4
+Shining Sash: Cerulean Dye 3->2
+Silky Circlet: Bolt of Silk Cloth 10->6
+Silky Circlet: -Greater Astral Essence
+Silky Circlet: Cerulean Dye 4->2
+Silky Gloves: Cerulean Dye 3->2
+Silky Gown: Bolt of Silk Cloth 12->6
+Silky Gown: -Greater Astral Essence
+Silky Gown: Cerulean Dye 6->4
+Silky Leggings: Bolt of Silk Cloth 14->8
+Silky Leggings: -Greater Astral Essence
+Silky Leggings: Cerulean Dye 8->4
+Silky Sash: Bolt of Silk Cloth 8->4
+Silky Sash: Cerulean Dye 3->2

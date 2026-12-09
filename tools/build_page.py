@@ -15,6 +15,67 @@ ROOT = os.path.dirname(HERE)
 DATA = os.path.join(ROOT, "data")
 
 
+def apply_hotfixes(fd):
+    """Apply data/hotfix-*.txt reagent changes that Blizzard's API data doesn't include yet.
+
+    Lines: "Recipe: Reagent old->new", "Recipe: -Reagent", "Recipe: +Reagent xN" under "## Profession" headings.
+    A change is applied while the recipe still has the old value; once Blizzard's data shows the new value
+    it's reported as caught up (and the hotfix file can be deleted)."""
+    import glob
+    by = {}
+    for r in fd["recipes"]:
+        by.setdefault((r["prof"], r["name"]), []).append(r)
+    stats = {"applied": 0, "caught_up": 0, "conflict": [], "missing": set()}
+    for path in sorted(glob.glob(os.path.join(DATA, "hotfix-*.txt"))):
+        label = os.path.basename(path)[len("hotfix-"):-len(".txt")]
+        prof = None
+        for line in open(path, encoding="utf-8"):
+            line = line.strip()
+            if not line or line.startswith("# "):
+                continue
+            if line.startswith("## "):
+                prof = line[3:]
+                continue
+            rec, rest = line.split(": ", 1)
+            rs = by.get((prof, rec))
+            if not rs:
+                stats["missing"].add(f"{prof}: {rec}")
+                continue
+            for r in rs:
+                reag = {x["item"]: x for x in r["reagents"]}
+                m = re.match(r"(.+) (\d+)->(\d+)$", rest)
+                if m:
+                    name, old, new = m.group(1), int(m.group(2)), int(m.group(3))
+                    cur = reag.get(name)
+                    if cur and cur["qty"] == new:
+                        stats["caught_up"] += 1
+                        continue
+                    if not cur or cur["qty"] != old:
+                        stats["conflict"].append(f"{rec}: {name} is {cur and cur['qty']}, hotfix expects {old}")
+                        continue
+                    cur["qty"] = new
+                elif rest.startswith("-"):
+                    name = rest[1:]
+                    if name not in reag:
+                        stats["caught_up"] += 1
+                        continue
+                    r["reagents"] = [x for x in r["reagents"] if x["item"] != name]
+                elif rest.startswith("+"):
+                    m = re.match(r"\+(.+) x(\d+)$", rest)
+                    name, qty = m.group(1), int(m.group(2))
+                    if name in reag:
+                        stats["caught_up"] += 1
+                        continue
+                    r["reagents"].append({"qty": qty, "item": name, "id": None})
+                else:
+                    raise SystemExit(f"Unreadable hotfix line in {path}: {line}")
+                stats["applied"] += 1
+                r["hotfix"] = label
+    print(f"Hotfixes: {stats['applied']} changes applied, {stats['caught_up']} already in Blizzard's data"
+          + (f", {len(stats['conflict'])} conflicts: {stats['conflict'][:5]}" if stats["conflict"] else "")
+          + (f", recipes not found: {sorted(stats['missing'])[:5]}" if stats["missing"] else ""))
+
+
 def fit(points):
     n = len(points)
     mx = sum(x for x, _ in points) / n
@@ -30,6 +91,7 @@ def main():
     a = ap.parse_args()
 
     fd = json.load(open(os.path.join(DATA, "forever_data.json"), encoding="utf-8"))
+    apply_hotfixes(fd)
     ilvl = {i["name"]: i.get("ilvl") for i in fd["items"]}
     import statistics
 
@@ -187,6 +249,7 @@ def main():
             [r["wowhead"]["skill"], r["wowhead"]["source"]] if r.get("wowhead") else None,
             resolve(r),
             source_info(r, resolve(r)[3]),
+            r.get("hotfix"),
         ] for r in fd["recipes"]],
         # Enchants make no item; their tooltip is the spell text plus reagents.
         "spells": [[r["name"], r.get("desc") or "",
