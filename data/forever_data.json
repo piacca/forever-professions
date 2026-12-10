@@ -2661,7 +2661,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -2705,7 +2705,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -2749,7 +2749,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -2793,7 +2793,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -2837,7 +2837,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -2881,7 +2881,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -2915,7 +2915,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -2925,7 +2925,7 @@
      "id": 4291
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -2940,7 +2940,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -2969,7 +2969,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -2979,7 +2979,7 @@
      "id": 4291
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -2994,7 +2994,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -3023,7 +3023,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -3033,7 +3033,7 @@
      "id": 4291
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -3048,7 +3048,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -3077,7 +3077,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -3087,7 +3087,7 @@
      "id": 4291
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -3102,7 +3102,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -3131,7 +3131,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -3141,7 +3141,7 @@
      "id": 4291
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -3156,7 +3156,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -3185,7 +3185,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -3195,7 +3195,7 @@
      "id": 4291
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -3210,7 +3210,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -4483,17 +4483,17 @@
      "id": 8343
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Gold Bar",
      "id": 3577
     }
@@ -4532,17 +4532,17 @@
      "id": 8343
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Globe of Water",
      "id": 7079
     }
@@ -4586,7 +4586,7 @@
      "id": 249430
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -4630,12 +4630,12 @@
      "id": 8343
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -4679,17 +4679,17 @@
      "id": 8343
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -4728,17 +4728,17 @@
      "id": 8343
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Large Radiant Shard",
      "id": 11178
     }
@@ -4855,7 +4855,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -4865,17 +4865,17 @@
      "id": 8343
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 14,
+     "qty": 6,
      "item": "Gold Bar",
      "id": 3577
     },
@@ -4909,7 +4909,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -4919,17 +4919,17 @@
      "id": 8343
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 14,
+     "qty": 6,
      "item": "Globe of Water",
      "id": 7079
     },
@@ -4963,7 +4963,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -4973,17 +4973,17 @@
      "id": 8343
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 14,
+     "qty": 6,
      "item": "Heart of Fire",
      "id": 7077
     },
@@ -5017,7 +5017,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -5027,17 +5027,17 @@
      "id": 8343
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 14,
+     "qty": 6,
      "item": "Black Pearl",
      "id": 7971
     },
@@ -5071,7 +5071,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -5081,17 +5081,17 @@
      "id": 8343
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 14,
+     "qty": 2,
      "item": "Golden Pearl",
      "id": 13926
     },
@@ -5125,7 +5125,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -5135,17 +5135,17 @@
      "id": 8343
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 14,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     },
@@ -7131,7 +7131,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -7175,7 +7175,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -7219,7 +7219,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -7263,7 +7263,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -7307,7 +7307,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -7351,7 +7351,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -7424,7 +7424,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -7473,7 +7473,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -7493,7 +7493,7 @@
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Globe of Water",
      "id": 7079
     }
@@ -7522,7 +7522,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -7542,7 +7542,7 @@
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Heart of Fire",
      "id": 7077
     }
@@ -7571,7 +7571,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -7591,7 +7591,7 @@
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Black Pearl",
      "id": 7971
     }
@@ -7620,7 +7620,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -7640,7 +7640,7 @@
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -7669,7 +7669,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -7689,7 +7689,7 @@
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     }
@@ -7767,17 +7767,17 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Gold Bar",
      "id": 3577
     }
@@ -7816,17 +7816,17 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Globe of Water",
      "id": 7079
     }
@@ -7865,12 +7865,12 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -7914,12 +7914,12 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -7963,17 +7963,17 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -8012,17 +8012,17 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 1,
      "item": "Large Radiant Shard",
      "id": 11178
     }
@@ -8401,7 +8401,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 18,
+     "qty": 10,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -8411,22 +8411,22 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Gold Bar",
      "id": 3577
     },
     {
-     "qty": 4,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -8455,7 +8455,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 18,
+     "qty": 10,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -8465,22 +8465,22 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Globe of Water",
      "id": 7079
     },
     {
-     "qty": 4,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -8509,7 +8509,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 18,
+     "qty": 10,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -8519,22 +8519,22 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Heart of Fire",
      "id": 7077
     },
     {
-     "qty": 4,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -8563,7 +8563,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 18,
+     "qty": 10,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -8573,22 +8573,22 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Black Pearl",
      "id": 7971
     },
     {
-     "qty": 4,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -8617,7 +8617,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 18,
+     "qty": 10,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -8627,22 +8627,22 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 10,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     },
     {
-     "qty": 4,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -8671,7 +8671,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 18,
+     "qty": 10,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -8681,22 +8681,22 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 10,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     },
     {
-     "qty": 4,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -9745,7 +9745,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -9789,7 +9789,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -9833,7 +9833,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -9877,7 +9877,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -9921,7 +9921,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -9965,7 +9965,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -9999,7 +9999,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 14,
+     "qty": 8,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -10009,7 +10009,7 @@
      "id": 2321
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -10024,7 +10024,7 @@
      "id": 2842
     },
     {
-     "qty": 3,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -10053,7 +10053,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 14,
+     "qty": 8,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -10063,7 +10063,7 @@
      "id": 2321
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -10078,7 +10078,7 @@
      "id": 2842
     },
     {
-     "qty": 3,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -10107,7 +10107,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 14,
+     "qty": 8,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -10117,7 +10117,7 @@
      "id": 2321
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -10132,7 +10132,7 @@
      "id": 2842
     },
     {
-     "qty": 3,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -10161,7 +10161,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 14,
+     "qty": 8,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -10171,7 +10171,7 @@
      "id": 2321
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -10186,7 +10186,7 @@
      "id": 2842
     },
     {
-     "qty": 3,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -10215,7 +10215,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 14,
+     "qty": 8,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -10225,7 +10225,7 @@
      "id": 2321
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -10240,7 +10240,7 @@
      "id": 2842
     },
     {
-     "qty": 3,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -10269,7 +10269,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 14,
+     "qty": 8,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -10279,7 +10279,7 @@
      "id": 2321
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -10294,7 +10294,7 @@
      "id": 2842
     },
     {
-     "qty": 3,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -11169,7 +11169,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -11179,22 +11179,22 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Gold Bar",
      "id": 3577
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -11223,7 +11223,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -11233,22 +11233,22 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Globe of Water",
      "id": 7079
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -11277,7 +11277,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -11287,22 +11287,22 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Heart of Fire",
      "id": 7077
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -11331,7 +11331,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -11341,22 +11341,22 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Black Pearl",
      "id": 7971
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -11385,7 +11385,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -11395,22 +11395,22 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 8,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -11439,7 +11439,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -11449,22 +11449,22 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 8,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Nether Essence",
      "id": 11175
     }
@@ -12281,7 +12281,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -12291,7 +12291,7 @@
      "id": 4291
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12306,7 +12306,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -12335,7 +12335,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -12345,7 +12345,7 @@
      "id": 4291
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12360,7 +12360,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -12389,7 +12389,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -12399,7 +12399,7 @@
      "id": 4291
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12414,7 +12414,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -12443,7 +12443,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -12453,7 +12453,7 @@
      "id": 4291
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12468,7 +12468,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -12497,7 +12497,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -12507,7 +12507,7 @@
      "id": 4291
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12522,7 +12522,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -12551,7 +12551,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -12561,7 +12561,7 @@
      "id": 4291
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12576,7 +12576,7 @@
      "id": 2842
     },
     {
-     "qty": 2,
+     "qty": 0,
      "item": "Greater Astral Essence",
      "id": 11082
     }
@@ -12615,7 +12615,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12659,7 +12659,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12703,7 +12703,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12747,7 +12747,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12791,7 +12791,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -12835,7 +12835,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -13629,7 +13629,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 12,
+     "qty": 8,
      "item": "Bolt of Linen Cloth",
      "id": 2996
     },
@@ -13668,7 +13668,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -13678,7 +13678,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -13712,7 +13712,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -13722,7 +13722,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -13756,7 +13756,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -13766,7 +13766,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -13800,7 +13800,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -13810,7 +13810,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -13844,7 +13844,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -13854,7 +13854,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -13888,7 +13888,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Silk Cloth",
      "id": 4305
     },
@@ -13898,7 +13898,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -13932,7 +13932,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 28,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -13942,17 +13942,17 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Gold Bar",
      "id": 3577
     }
@@ -13981,7 +13981,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 28,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -13991,17 +13991,17 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Globe of Water",
      "id": 7079
     }
@@ -14030,7 +14030,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 28,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -14040,17 +14040,17 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Heart of Fire",
      "id": 7077
     }
@@ -14079,7 +14079,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 28,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -14089,17 +14089,17 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Black Pearl",
      "id": 7971
     }
@@ -14128,7 +14128,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 28,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -14138,17 +14138,17 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -14177,7 +14177,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 28,
+     "qty": 8,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -14187,17 +14187,17 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     }
@@ -14309,7 +14309,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -14319,17 +14319,17 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 5,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Gold Bar",
      "id": 3577
     }
@@ -14358,7 +14358,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -14368,17 +14368,17 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 5,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Globe of Water",
      "id": 7079
     }
@@ -14407,7 +14407,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -14417,17 +14417,17 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 5,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Heart of Fire",
      "id": 7077
     }
@@ -14456,7 +14456,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -14466,17 +14466,17 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 5,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 6,
      "item": "Black Pearl",
      "id": 7971
     }
@@ -14505,7 +14505,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -14515,17 +14515,17 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 5,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 2,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -14554,7 +14554,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -14564,17 +14564,17 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Magenta Dye",
      "id": 249430
     },
     {
-     "qty": 5,
+     "qty": 4,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 12,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     }
@@ -15151,16 +15151,6 @@
      "qty": 1,
      "item": "Rune Thread",
      "id": 14341
-    },
-    {
-     "qty": 4,
-     "item": "Magenta Dye",
-     "id": 249430
-    },
-    {
-     "qty": 2,
-     "item": "Cerulean Dye",
-     "id": 249409
     }
    ]
   },
@@ -16119,7 +16109,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Bolt of Mageweave",
      "id": 4339
     },
@@ -16163,7 +16153,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 5,
+     "qty": 4,
      "item": "Bolt of Runecloth",
      "id": 14048
     },
@@ -16266,7 +16256,7 @@
      "id": 14048
     },
     {
-     "qty": 12,
+     "qty": 4,
      "item": "Mooncloth",
      "id": 14342
     },
@@ -21227,7 +21217,7 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 2,
      "item": "Elemental Water",
      "id": 7070
     },
@@ -21281,7 +21271,7 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 2,
      "item": "Elemental Earth",
      "id": 7067
     },
@@ -21765,7 +21755,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     }
@@ -21814,7 +21804,7 @@
      "id": 2321
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Sulfuric Acid",
      "id": 249410
     }
@@ -23450,7 +23440,7 @@
      "id": 2321
     },
     {
-     "qty": 8,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     }
@@ -23499,7 +23489,7 @@
      "id": 2321
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Sulfuric Acid",
      "id": 249410
     }
@@ -23724,7 +23714,7 @@
      "id": 4231
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     }
@@ -26846,7 +26836,7 @@
      "id": 2321
     },
     {
-     "qty": 6,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     }
@@ -26895,7 +26885,7 @@
      "id": 2321
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Sulfuric Acid",
      "id": 249410
     }
@@ -28569,7 +28559,7 @@
      "id": 8172
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Elemental Water",
      "id": 7070
     }
@@ -28608,7 +28598,7 @@
      "id": 8172
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Elemental Earth",
      "id": 7067
     }
@@ -28828,7 +28818,7 @@
      "id": 4291
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Elemental Water",
      "id": 7070
     },
@@ -28936,7 +28926,7 @@
      "id": 4291
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Elemental Earth",
      "id": 7067
     },
@@ -28990,7 +28980,7 @@
      "id": 4291
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Elemental Air",
      "id": 7069
     },
@@ -29201,7 +29191,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     }
@@ -29250,7 +29240,7 @@
      "id": 2321
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Sulfuric Acid",
      "id": 249410
     }
@@ -30756,7 +30746,7 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 3,
      "item": "Elemental Water",
      "id": 7070
     },
@@ -30810,7 +30800,7 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 3,
      "item": "Elemental Earth",
      "id": 7067
     },
@@ -32563,7 +32553,7 @@
      "id": 4291
     },
     {
-     "qty": 3,
+     "qty": 1,
      "item": "Elemental Water",
      "id": 7070
     },
@@ -32617,7 +32607,7 @@
      "id": 4291
     },
     {
-     "qty": 3,
+     "qty": 1,
      "item": "Elemental Earth",
      "id": 7067
     },
@@ -33545,7 +33535,7 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Elemental Water",
      "id": 7070
     },
@@ -33599,7 +33589,7 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Elemental Earth",
      "id": 7067
     },
@@ -34754,7 +34744,7 @@
      "id": 4233
     },
     {
-     "qty": 3,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     }
@@ -35008,7 +34998,7 @@
      "id": 2321
     },
     {
-     "qty": 4,
+     "qty": 1,
      "item": "Cerulean Dye",
      "id": 249409
     }
@@ -35057,7 +35047,7 @@
      "id": 2321
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Sulfuric Acid",
      "id": 249410
     }
@@ -35936,7 +35926,7 @@
      "id": 8172
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Elemental Water",
      "id": 7070
     }
@@ -35975,7 +35965,7 @@
      "id": 8172
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Elemental Air",
      "id": 7069
     }
@@ -37388,7 +37378,7 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 1,
      "item": "Elemental Water",
      "id": 7070
     },
@@ -37442,7 +37432,7 @@
      "id": 8343
     },
     {
-     "qty": 4,
+     "qty": 1,
      "item": "Elemental Air",
      "id": 7069
     },
@@ -38222,7 +38212,7 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 2,
      "item": "Elemental Water",
      "id": 7070
     },
@@ -38276,7 +38266,7 @@
      "id": 8343
     },
     {
-     "qty": 6,
+     "qty": 2,
      "item": "Elemental Air",
      "id": 7069
     },
@@ -39551,7 +39541,7 @@
      "id": 4291
     },
     {
-     "qty": 3,
+     "qty": 1,
      "item": "Elemental Water",
      "id": 7070
     },
@@ -39605,7 +39595,7 @@
      "id": 4291
     },
     {
-     "qty": 3,
+     "qty": 1,
      "item": "Elemental Air",
      "id": 7069
     },
@@ -39928,7 +39918,7 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 3,
      "item": "Elemental Water",
      "id": 7070
     },
@@ -39982,7 +39972,7 @@
      "id": 8343
     },
     {
-     "qty": 8,
+     "qty": 3,
      "item": "Elemental Air",
      "id": 7069
     },
@@ -43665,7 +43655,7 @@
      "id": 11082
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
@@ -44134,7 +44124,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Fel Crystal",
      "id": 248819
     },
@@ -44154,7 +44144,7 @@
      "id": 12808
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Nexus Crystal",
      "id": 20725
     },
@@ -45646,12 +45636,12 @@
      "id": 14344
     },
     {
-     "qty": 5,
+     "qty": 2,
      "item": "Stratholme Holy Water",
      "id": 13180
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Frayed Abomination Stitching",
      "id": 12735
     }
@@ -45690,7 +45680,7 @@
      "id": 14344
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Skin of Shadow",
      "id": 12753
     }
@@ -45802,7 +45792,7 @@
      "id": 16203
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Essence of Earth",
      "id": 7076
     }
@@ -47100,7 +47090,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     },
@@ -47154,7 +47144,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     },
@@ -47223,12 +47213,12 @@
      "id": 16204
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Viridian Dye",
      "id": 249431
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
@@ -47282,12 +47272,12 @@
      "id": 16204
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Viridian Dye",
      "id": 249431
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
@@ -47341,12 +47331,12 @@
      "id": 16204
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Viridian Dye",
      "id": 249431
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     },
@@ -47713,7 +47703,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 6,
+     "qty": 4,
      "item": "Large Radiant Shard",
      "id": 11178
     },
@@ -47743,7 +47733,7 @@
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     }
@@ -47777,7 +47767,7 @@
      "id": 11178
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Small Radiant Shard",
      "id": 11177
     },
@@ -47802,7 +47792,7 @@
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     }
@@ -47914,7 +47904,7 @@
      "id": 11178
     },
     {
-     "qty": 1,
+     "qty": 2,
      "item": "Small Radiant Shard",
      "id": 11177
     },
@@ -48022,7 +48012,7 @@
      "id": 11175
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     },
@@ -48071,7 +48061,7 @@
      "id": 11175
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     },
@@ -48081,12 +48071,12 @@
      "id": 11176
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     }
@@ -48120,7 +48110,7 @@
      "id": 11175
     },
     {
-     "qty": 5,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     },
@@ -48169,7 +48159,7 @@
      "id": 11175
     },
     {
-     "qty": 8,
+     "qty": 2,
      "item": "Large Radiant Shard",
      "id": 11178
     },
@@ -48184,7 +48174,7 @@
      "id": 249410
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     }
@@ -48228,12 +48218,12 @@
      "id": 11176
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Cerulean Dye",
      "id": 249409
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Magenta Dye",
      "id": 249430
     }
@@ -49422,7 +49412,7 @@
      "id": 3486
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -56804,7 +56794,7 @@
      "id": 249410
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Black Pearl",
      "id": 7971
     }
@@ -56853,7 +56843,7 @@
      "id": 249410
     },
     {
-     "qty": 4,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -56902,7 +56892,7 @@
      "id": 249410
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Globe of Water",
      "id": 7079
     }
@@ -57900,7 +57890,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 30,
+     "qty": 18,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -59432,7 +59422,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Mithril Bar",
      "id": 3860
     },
@@ -59486,7 +59476,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Mithril Bar",
      "id": 3860
     },
@@ -59540,7 +59530,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Mithril Bar",
      "id": 3860
     },
@@ -59560,7 +59550,7 @@
      "id": 249410
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Black Pearl",
      "id": 7971
     },
@@ -59594,7 +59584,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Mithril Bar",
      "id": 3860
     },
@@ -59614,7 +59604,7 @@
      "id": 249410
     },
     {
-     "qty": 8,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     },
@@ -59648,7 +59638,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Mithril Bar",
      "id": 3860
     },
@@ -59668,7 +59658,7 @@
      "id": 249410
     },
     {
-     "qty": 8,
+     "qty": 4,
      "item": "Globe of Water",
      "id": 7079
     },
@@ -60297,7 +60287,7 @@
      "id": 7966
     },
     {
-     "qty": 4,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -60999,7 +60989,7 @@
      "id": 251290
     },
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Heavy Thorium Bar",
      "id": 251291
     },
@@ -61691,7 +61681,7 @@
      "id": 251290
     },
     {
-     "qty": 16,
+     "qty": 10,
      "item": "Heavy Thorium Bar",
      "id": 251291
     },
@@ -62331,7 +62321,7 @@
      "id": 251290
     },
     {
-     "qty": 24,
+     "qty": 16,
      "item": "Heavy Thorium Bar",
      "id": 251291
     },
@@ -62857,7 +62847,7 @@
      "id": 3486
     },
     {
-     "qty": 4,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -62925,7 +62915,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -62979,7 +62969,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -63033,7 +63023,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -63053,7 +63043,7 @@
      "id": 249410
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Black Pearl",
      "id": 7971
     },
@@ -63087,7 +63077,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -63107,7 +63097,7 @@
      "id": 249410
     },
     {
-     "qty": 6,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     },
@@ -63141,7 +63131,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -63161,7 +63151,7 @@
      "id": 249410
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Globe of Water",
      "id": 7079
     },
@@ -63629,7 +63619,7 @@
      "id": 251290
     },
     {
-     "qty": 8,
+     "qty": 6,
      "item": "Heavy Thorium Bar",
      "id": 251291
     },
@@ -63816,7 +63806,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 24,
+     "qty": 16,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -63865,7 +63855,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 24,
+     "qty": 16,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -63914,7 +63904,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 24,
+     "qty": 16,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -63934,7 +63924,7 @@
      "id": 249410
     },
     {
-     "qty": 10,
+     "qty": 5,
      "item": "Black Pearl",
      "id": 7971
     }
@@ -63963,7 +63953,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 24,
+     "qty": 16,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -63983,7 +63973,7 @@
      "id": 249410
     },
     {
-     "qty": 10,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     }
@@ -64012,7 +64002,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 24,
+     "qty": 16,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -64032,7 +64022,7 @@
      "id": 249410
     },
     {
-     "qty": 10,
+     "qty": 5,
      "item": "Globe of Water",
      "id": 7079
     }
@@ -64344,7 +64334,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 10,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -64398,7 +64388,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 10,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -64452,7 +64442,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 10,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -64472,7 +64462,7 @@
      "id": 249410
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Black Pearl",
      "id": 7971
     },
@@ -64506,7 +64496,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 10,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -64526,7 +64516,7 @@
      "id": 249410
     },
     {
-     "qty": 6,
+     "qty": 1,
      "item": "Golden Pearl",
      "id": 13926
     },
@@ -64560,7 +64550,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 16,
+     "qty": 10,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -64580,7 +64570,7 @@
      "id": 249410
     },
     {
-     "qty": 6,
+     "qty": 3,
      "item": "Globe of Water",
      "id": 7079
     },
@@ -64831,12 +64821,12 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 20,
+     "qty": 12,
      "item": "Thorium Bar",
      "id": 12359
     },
     {
-     "qty": 8,
+     "qty": 6,
      "item": "Heavy Thorium Bar",
      "id": 251291
     },
@@ -67912,9 +67902,9 @@
      "id": 18631
     },
     {
-     "qty": 2,
-     "item": "Enchanted Thorium Bar",
-     "id": 12655
+     "qty": 1,
+     "item": "Thorium Bar",
+     "id": 12359
     },
     {
      "qty": 3,
@@ -70552,7 +70542,7 @@
      "id": 4389
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Bolt of Mageweave",
      "id": 4339
     }
@@ -71388,7 +71378,7 @@
      "id": 249429
     },
     {
-     "qty": 8,
+     "qty": 6,
      "item": "Thorium Bar",
      "id": 12359
     }
@@ -71417,29 +71407,19 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 6,
-     "item": "Essence of Air",
-     "id": 7082
+     "qty": 2,
+     "item": "Thorium Widget",
+     "id": 15994
     },
     {
-     "qty": 6,
+     "qty": 2,
      "item": "Illusion Dust",
      "id": 16204
     },
     {
      "qty": 2,
-     "item": "Torbernite",
-     "id": 248820
-    },
-    {
-     "qty": 2,
-     "item": "Legionite Bar",
-     "id": 251290
-    },
-    {
-     "qty": 4,
-     "item": "Marefoil",
-     "id": 248823
+     "item": "Dense Blasting Powder",
+     "id": 15992
     }
    ]
   },
@@ -71883,7 +71863,7 @@
      "id": 249431
     },
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Thorium Bar",
      "id": 12359
     },
@@ -110814,7 +110794,7 @@
      "g"
     ],
     [
-     "Requires Large Radiant Shard (4), Small Radiant Shard (4), Star Wood (4), Greater Nether Essence (6), Dream Dust (8), Cerulean Dye (2), Magenta Dye (4)",
+     "Requires Large Radiant Shard (4), Small Radiant Shard (2), Star Wood (4), Greater Nether Essence (6), Dream Dust (8), Cerulean Dye (2), Magenta Dye (2)",
      "w"
     ],
     [
@@ -113805,7 +113785,7 @@
      "g"
     ],
     [
-     "Requires Large Brilliant Shard (2), Greater Eternal Essence (4), Illusion Dust (6), Viridian Dye (8), Magenta Dye (4), Cerulean Dye (2), Star Wood (4)",
+     "Requires Large Brilliant Shard (2), Greater Eternal Essence (4), Illusion Dust (6), Viridian Dye (4), Magenta Dye (2), Cerulean Dye (2), Star Wood (4)",
      "w"
     ],
     [
@@ -113952,7 +113932,7 @@
      "g"
     ],
     [
-     "Requires Large Brilliant Shard (4), Greater Eternal Essence (3), Illusion Dust (4), Viridian Dye (8), Magenta Dye (4), Cerulean Dye (2), Scroll of Intellect IV (4)",
+     "Requires Large Brilliant Shard (4), Greater Eternal Essence (3), Illusion Dust (4), Viridian Dye (4), Magenta Dye (2), Cerulean Dye (2), Scroll of Intellect IV (4)",
      "w"
     ],
     [
@@ -114014,7 +113994,7 @@
      "g"
     ],
     [
-     "Requires Large Radiant Shard (3), Greater Nether Essence (3), Dream Dust (4), Magenta Dye (2), Cerulean Dye, Scroll of Strength II (4)",
+     "Requires Large Radiant Shard (2), Greater Nether Essence (3), Dream Dust (4), Magenta Dye (2), Cerulean Dye, Scroll of Strength II (4)",
      "w"
     ],
     [
@@ -114289,7 +114269,7 @@
      "g"
     ],
     [
-     "Requires Large Radiant Shard (6), Small Radiant Shard (2), Star Wood (4), Greater Nether Essence (4), Dream Dust (6), Cerulean Dye (2), Magenta Dye (4)",
+     "Requires Large Radiant Shard (4), Small Radiant Shard (2), Star Wood (4), Greater Nether Essence (4), Dream Dust (6), Cerulean Dye (2), Magenta Dye (2)",
      "w"
     ],
     [
@@ -114506,7 +114486,7 @@
      "y"
     ],
     [
-     "Requires Large Radiant Shard (4), Greater Nether Essence (2), Dream Dust (2), Sandpaper (4), Sulfuric Acid (2), Star Wood (2)",
+     "Requires Large Radiant Shard (2), Greater Nether Essence (2), Dream Dust (2), Sandpaper (4), Sulfuric Acid (2), Star Wood (2)",
      "w"
     ],
     [
@@ -114537,7 +114517,7 @@
      "g"
     ],
     [
-     "Requires Large Brilliant Shard, Greater Eternal Essence (8), Illusion Dust (10), Viridian Dye (8), Magenta Dye (4), Cerulean Dye (2), Star Wood (4)",
+     "Requires Large Brilliant Shard, Greater Eternal Essence (8), Illusion Dust (10), Viridian Dye (4), Magenta Dye (2), Cerulean Dye (2), Star Wood (4)",
      "w"
     ],
     [
@@ -114599,7 +114579,7 @@
      "g"
     ],
     [
-     "Requires Large Radiant Shard (3), Small Radiant Shard, Star Wood (2), Greater Nether Essence (2), Dream Dust (3), Cerulean Dye, Magenta Dye (2)",
+     "Requires Large Radiant Shard (3), Small Radiant Shard (2), Star Wood (2), Greater Nether Essence (2), Dream Dust (3), Cerulean Dye, Magenta Dye (2)",
      "w"
     ],
     [
@@ -115732,7 +115712,7 @@
      "w"
     ],
     [
-     "Use: Absorbs 1,500 to 2,500 fire damage.  Lasts 1 hour. (3 Min Cooldown)",
+     "Use: Absorbs 1,875 to 3,125 fire damage.  Lasts 1 hour. (3 Min Cooldown)",
      "g"
     ],
     [
@@ -117747,7 +117727,7 @@
      "w"
     ],
     [
-     "Use: A shield of force protects you from the next 500 damage done over the next 10 min. WARNING:  Force Field may overload when struck temporarily removing the wearer from this dimension. (1 Hr Cooldown)",
+     "Use: A shield of force protects you from the next 625 damage done over the next 10 min. WARNING:  Force Field may overload when struck temporarily removing the wearer from this dimension. (1 Hr Cooldown)",
      "g"
     ],
     [
@@ -131830,7 +131810,7 @@
      "w"
     ],
     [
-     "Use: Dispels Polymorph effects on a friendly target.  Also restores 500 to 833 Health and 228 to 380 Mana. (5 Min Cooldown)",
+     "Use: Dispels Polymorph effects on a friendly target.  Also restores 625 to 1,041 Health and 228 to 380 Mana. (5 Min Cooldown)",
      "g"
     ],
     [
@@ -134116,7 +134096,7 @@
      "w"
     ],
     [
-     "Use: Dispels Polymorph effects on a friendly target.  Also restores 203 to 338 Health and 96 to 160 Mana. (5 Min Cooldown)",
+     "Use: Dispels Polymorph effects on a friendly target.  Also restores 254 to 423 Health and 96 to 160 Mana. (5 Min Cooldown)",
      "g"
     ],
     [
@@ -140426,7 +140406,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (28), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Black Pearl (12)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (3), Cerulean Dye (2), Black Pearl (6)",
      "w"
     ],
     [
@@ -140596,7 +140576,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Black Pearl (4)",
+     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Black Pearl (4)",
      "w"
     ],
     [
@@ -140627,7 +140607,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (12), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Black Pearl (4)",
+     "Requires Bolt of Mageweave (6), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Black Pearl (2)",
      "w"
     ],
     [
@@ -140658,7 +140638,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (10), Heavy Silken Thread (4), Magenta Dye (10), Cerulean Dye (6), Black Pearl (14), Pristine Leather (4)",
+     "Requires Bolt of Runecloth (6), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Black Pearl (6), Pristine Leather (4)",
      "w"
     ],
     [
@@ -140712,7 +140692,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Black Pearl (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye, Cerulean Dye, Black Pearl (2)",
      "w"
     ],
     [
@@ -140774,7 +140754,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (8), Cerulean Dye (5), Black Pearl (12)",
+     "Requires Bolt of Runecloth (4), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Black Pearl (6)",
      "w"
     ],
     [
@@ -141493,7 +141473,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Mooncloth (12), Large Brilliant Shard (2), Pristine Leather (5), Rune Thread (2), Pristine Hide (5), Pristine Scale (5)",
+     "Requires Bolt of Runecloth (8), Mooncloth (4), Large Brilliant Shard (2), Pristine Leather (5), Rune Thread (2), Pristine Hide (5), Pristine Scale (5)",
      "w"
     ],
     [
@@ -145364,7 +145344,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (28), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Heart of Fire (12)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (3), Cerulean Dye (2), Heart of Fire (6)",
      "w"
     ],
     [
@@ -145391,7 +145371,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Heart of Fire (4)",
+     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Heart of Fire (4)",
      "w"
     ],
     [
@@ -145422,7 +145402,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (12), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Heart of Fire (4)",
+     "Requires Bolt of Mageweave (6), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Heart of Fire (2)",
      "w"
     ],
     [
@@ -145453,7 +145433,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (10), Heavy Silken Thread (4), Magenta Dye (10), Cerulean Dye (6), Heart of Fire (14), Pristine Leather (4)",
+     "Requires Bolt of Runecloth (6), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Heart of Fire (6), Pristine Leather (4)",
      "w"
     ],
     [
@@ -145480,7 +145460,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Heart of Fire (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Heart of Fire (2)",
      "w"
     ],
     [
@@ -145511,7 +145491,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (8), Cerulean Dye (5), Heart of Fire (12)",
+     "Requires Bolt of Runecloth (4), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Heart of Fire (6)",
      "w"
     ],
     [
@@ -145538,7 +145518,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Fire Oil (6)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Fire Oil (6)",
      "w"
     ],
     [
@@ -145565,7 +145545,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye (2), Fire Oil (2)",
+     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye, Fire Oil (2)",
      "w"
     ],
     [
@@ -145592,7 +145572,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Fire Oil (4)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Fire Oil (4)",
      "w"
     ],
     [
@@ -145619,7 +145599,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Small Lustrous Pearl (6)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Small Lustrous Pearl (6)",
      "w"
     ],
     [
@@ -145646,7 +145626,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye (2), Small Lustrous Pearl (2)",
+     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye, Small Lustrous Pearl (2)",
      "w"
     ],
     [
@@ -145673,7 +145653,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Small Lustrous Pearl (4)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Small Lustrous Pearl (4)",
      "w"
     ],
     [
@@ -145700,7 +145680,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Pristine Leather (6)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Pristine Leather (6)",
      "w"
     ],
     [
@@ -145727,7 +145707,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye (2), Pristine Leather (2)",
+     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye, Pristine Leather (2)",
      "w"
     ],
     [
@@ -145754,7 +145734,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Pristine Leather (4)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Pristine Leather (4)",
      "w"
     ],
     [
@@ -145781,7 +145761,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Shadowgem (6)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Shadowgem (6)",
      "w"
     ],
     [
@@ -145808,7 +145788,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye (2), Shadowgem (2)",
+     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye, Shadowgem (2)",
      "w"
     ],
     [
@@ -145835,7 +145815,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Shadowgem (4)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Shadowgem (4)",
      "w"
     ],
     [
@@ -145862,7 +145842,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Pyrite (6)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Pyrite (6)",
      "w"
     ],
     [
@@ -145889,7 +145869,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye (2), Pyrite (2)",
+     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye, Pyrite (2)",
      "w"
     ],
     [
@@ -145916,7 +145896,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Pyrite (4)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Pyrite (4)",
      "w"
     ],
     [
@@ -145943,7 +145923,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Spider's Silk (6)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Spider's Silk (6)",
      "w"
     ],
     [
@@ -145970,7 +145950,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye (2), Spider's Silk (2)",
+     "Requires Bolt of Woolen Cloth (8), Fine Thread (4), Cerulean Dye, Spider's Silk (2)",
      "w"
     ],
     [
@@ -145997,7 +145977,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (2), Spider's Silk (4)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Spider's Silk (4)",
      "w"
     ],
     [
@@ -146140,7 +146120,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (10), Silken Thread (2), Cerulean Dye (4), Fire Oil (4), Silver Bar, Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (2), Fire Oil (4), Silver Bar, Greater Astral Essence",
      "w"
     ],
     [
@@ -146171,7 +146151,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (3), Fire Oil (2)",
+     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (2), Fire Oil (2)",
      "w"
     ],
     [
@@ -146202,7 +146182,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (12), Silken Thread (2), Cerulean Dye (6), Fire Oil (6), Silver Bar (2), Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (4), Fire Oil (6), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -146233,7 +146213,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (14), Fine Thread (3), Cerulean Dye (8), Fire Oil (8), Silver Bar (2), Greater Astral Essence (3)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (3), Cerulean Dye (4), Fire Oil (8), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -146264,7 +146244,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (3), Fire Oil (3)",
+     "Requires Bolt of Silk Cloth (4), Fine Thread (4), Cerulean Dye (2), Fire Oil (3)",
      "w"
     ],
     [
@@ -146790,7 +146770,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (28), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Globe of Water (12)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (3), Cerulean Dye (2), Globe of Water (6)",
      "w"
     ],
     [
@@ -146817,7 +146797,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Globe of Water (4)",
+     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Globe of Water (2)",
      "w"
     ],
     [
@@ -146848,7 +146828,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (12), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Globe of Water (4)",
+     "Requires Bolt of Mageweave (6), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Globe of Water (2)",
      "w"
     ],
     [
@@ -146879,7 +146859,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (10), Heavy Silken Thread (4), Magenta Dye (10), Cerulean Dye (6), Globe of Water (14), Pristine Leather (4)",
+     "Requires Bolt of Runecloth (6), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Globe of Water (6), Pristine Leather (4)",
      "w"
     ],
     [
@@ -146906,7 +146886,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Globe of Water (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye, Cerulean Dye, Globe of Water",
      "w"
     ],
     [
@@ -146937,7 +146917,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (8), Cerulean Dye (5), Globe of Water (12)",
+     "Requires Bolt of Runecloth (4), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Globe of Water (6)",
      "w"
     ],
     [
@@ -147242,7 +147222,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (28), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Gold Bar (12)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (3), Cerulean Dye (2), Gold Bar (6)",
      "w"
     ],
     [
@@ -147269,7 +147249,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Gold Bar (4)",
+     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Gold Bar (2)",
      "w"
     ],
     [
@@ -147296,7 +147276,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (12), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Gold Bar (4)",
+     "Requires Bolt of Mageweave (6), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Gold Bar (4)",
      "w"
     ],
     [
@@ -147327,7 +147307,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (10), Heavy Silken Thread (4), Magenta Dye (10), Cerulean Dye (6), Gold Bar (14), Pristine Leather (4)",
+     "Requires Bolt of Runecloth (6), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Gold Bar (6), Pristine Leather (4)",
      "w"
     ],
     [
@@ -147354,7 +147334,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Gold Bar (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye, Cerulean Dye, Gold Bar",
      "w"
     ],
     [
@@ -147385,7 +147365,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (8), Cerulean Dye (5), Gold Bar (12)",
+     "Requires Bolt of Runecloth (4), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Gold Bar (6)",
      "w"
     ],
     [
@@ -147497,7 +147477,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (28), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Golden Pearl (12)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (3), Cerulean Dye (2), Golden Pearl",
      "w"
     ],
     [
@@ -147524,7 +147504,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Golden Pearl (4)",
+     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Golden Pearl",
      "w"
     ],
     [
@@ -147555,7 +147535,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (12), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Golden Pearl (4)",
+     "Requires Bolt of Mageweave (6), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Golden Pearl",
      "w"
     ],
     [
@@ -147621,7 +147601,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (10), Heavy Silken Thread (4), Magenta Dye (10), Cerulean Dye (6), Golden Pearl (14), Pristine Leather (4)",
+     "Requires Bolt of Runecloth (6), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Golden Pearl (2), Pristine Leather (4)",
      "w"
     ],
     [
@@ -147648,7 +147628,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Golden Pearl (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye, Cerulean Dye, Golden Pearl",
      "w"
     ],
     [
@@ -147679,7 +147659,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (8), Cerulean Dye (5), Golden Pearl (12)",
+     "Requires Bolt of Runecloth (4), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Golden Pearl (2)",
      "w"
     ],
     [
@@ -149298,7 +149278,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (4), Heavy Silken Thread (2), Magenta Dye, Cerulean Dye",
+     "Requires Bolt of Mageweave (2), Heavy Silken Thread (2), Magenta Dye, Cerulean Dye",
      "w"
     ],
     [
@@ -150517,7 +150497,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (18), Heavy Silken Thread (3), Magenta Dye (6), Cerulean Dye (4), Heart of Fire (10), Greater Nether Essence (4)",
+     "Requires Bolt of Mageweave (10), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (2), Heart of Fire (6), Greater Nether Essence",
      "w"
     ],
     [
@@ -150548,7 +150528,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (16), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (3), Heart of Fire (8), Greater Nether Essence (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (3), Magenta Dye (2), Cerulean Dye (2), Heart of Fire (4), Greater Nether Essence",
      "w"
     ],
     [
@@ -150579,7 +150559,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (18), Heavy Silken Thread (3), Magenta Dye (6), Cerulean Dye (4), Globe of Water (10), Greater Nether Essence (4)",
+     "Requires Bolt of Mageweave (10), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (2), Globe of Water (6), Greater Nether Essence",
      "w"
     ],
     [
@@ -150610,7 +150590,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (16), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (3), Globe of Water (8), Greater Nether Essence (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (3), Magenta Dye (2), Cerulean Dye (2), Globe of Water (4), Greater Nether Essence",
      "w"
     ],
     [
@@ -150641,7 +150621,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (18), Heavy Silken Thread (3), Magenta Dye (6), Cerulean Dye (4), Gold Bar (10), Greater Nether Essence (4)",
+     "Requires Bolt of Mageweave (10), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (2), Gold Bar (6), Greater Nether Essence",
      "w"
     ],
     [
@@ -150672,7 +150652,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (16), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (3), Gold Bar (8), Greater Nether Essence (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (3), Magenta Dye (2), Cerulean Dye (2), Gold Bar (4), Greater Nether Essence",
      "w"
     ],
     [
@@ -150703,7 +150683,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (18), Heavy Silken Thread (3), Magenta Dye (6), Cerulean Dye (4), Large Radiant Shard (10), Greater Nether Essence (4)",
+     "Requires Bolt of Mageweave (10), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (2), Large Radiant Shard (2), Greater Nether Essence",
      "w"
     ],
     [
@@ -150734,7 +150714,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (16), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (3), Large Radiant Shard (8), Greater Nether Essence (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (3), Magenta Dye (2), Cerulean Dye (2), Large Radiant Shard (2), Greater Nether Essence",
      "w"
     ],
     [
@@ -150765,7 +150745,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (18), Heavy Silken Thread (3), Magenta Dye (6), Cerulean Dye (4), Black Pearl (10), Greater Nether Essence (4)",
+     "Requires Bolt of Mageweave (10), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (2), Black Pearl (6), Greater Nether Essence",
      "w"
     ],
     [
@@ -150796,7 +150776,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (16), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (3), Black Pearl (8), Greater Nether Essence (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (3), Magenta Dye (2), Cerulean Dye (2), Black Pearl (4), Greater Nether Essence",
      "w"
     ],
     [
@@ -150827,7 +150807,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (18), Heavy Silken Thread (3), Magenta Dye (6), Cerulean Dye (4), Golden Pearl (10), Greater Nether Essence (4)",
+     "Requires Bolt of Mageweave (10), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (2), Golden Pearl, Greater Nether Essence",
      "w"
     ],
     [
@@ -150858,7 +150838,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (16), Heavy Silken Thread (3), Magenta Dye (4), Cerulean Dye (3), Golden Pearl (8), Greater Nether Essence (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (3), Magenta Dye (2), Cerulean Dye (2), Golden Pearl, Greater Nether Essence",
      "w"
     ],
     [
@@ -150970,7 +150950,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Linen Cloth (12), Fine Thread (2), Minor Healing Potion (2)",
+     "Requires Bolt of Linen Cloth (8), Fine Thread (2), Minor Healing Potion (2)",
      "w"
     ],
     [
@@ -151090,7 +151070,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (10), Silken Thread (2), Cerulean Dye (4), Small Lustrous Pearl (4), Silver Bar, Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (2), Small Lustrous Pearl (4), Silver Bar, Greater Astral Essence",
      "w"
     ],
     [
@@ -151121,7 +151101,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (3), Small Lustrous Pearl (2)",
+     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (2), Small Lustrous Pearl (2)",
      "w"
     ],
     [
@@ -151152,7 +151132,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (12), Silken Thread (2), Cerulean Dye (6), Small Lustrous Pearl (6), Silver Bar (2), Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (4), Small Lustrous Pearl (6), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -151183,7 +151163,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (14), Fine Thread (3), Cerulean Dye (8), Small Lustrous Pearl (8), Silver Bar (2), Greater Astral Essence (3)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (3), Cerulean Dye (4), Small Lustrous Pearl (8), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -151214,7 +151194,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (3), Small Lustrous Pearl (3)",
+     "Requires Bolt of Silk Cloth (4), Fine Thread (4), Cerulean Dye (2), Small Lustrous Pearl (3)",
      "w"
     ],
     [
@@ -151520,7 +151500,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (10), Silken Thread (2), Cerulean Dye (4), Pristine Leather (4), Silver Bar, Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (2), Pristine Leather (4), Silver Bar, Greater Astral Essence",
      "w"
     ],
     [
@@ -151551,7 +151531,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (3), Pristine Leather (2)",
+     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (2), Pristine Leather (2)",
      "w"
     ],
     [
@@ -151582,7 +151562,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (12), Silken Thread (2), Cerulean Dye (6), Pristine Leather (6), Silver Bar (2), Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (4), Pristine Leather (6), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -151613,7 +151593,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (14), Fine Thread (3), Cerulean Dye (8), Pristine Leather (8), Silver Bar (2), Greater Astral Essence (3)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (3), Cerulean Dye (4), Pristine Leather (8), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -151644,7 +151624,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (3), Pristine Leather (3)",
+     "Requires Bolt of Silk Cloth (4), Fine Thread (4), Cerulean Dye (2), Pristine Leather (3)",
      "w"
     ],
     [
@@ -151934,7 +151914,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (28), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Large Radiant Shard (12)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (3), Cerulean Dye (2), Large Radiant Shard (2)",
      "w"
     ],
     [
@@ -151961,7 +151941,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Large Radiant Shard (4)",
+     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Large Radiant Shard",
      "w"
     ],
     [
@@ -151992,7 +151972,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (12), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Large Radiant Shard (4)",
+     "Requires Bolt of Mageweave (6), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye, Large Radiant Shard (2)",
      "w"
     ],
     [
@@ -152023,7 +152003,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (10), Heavy Silken Thread (4), Magenta Dye (10), Cerulean Dye (6), Large Radiant Shard (14), Pristine Leather (4)",
+     "Requires Bolt of Runecloth (6), Heavy Silken Thread (4), Magenta Dye (6), Cerulean Dye (4), Large Radiant Shard (2), Pristine Leather (4)",
      "w"
     ],
     [
@@ -152050,7 +152030,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye (2), Cerulean Dye (2), Large Radiant Shard (2)",
+     "Requires Bolt of Mageweave (8), Heavy Silken Thread (4), Magenta Dye, Cerulean Dye, Large Radiant Shard",
      "w"
     ],
     [
@@ -152081,7 +152061,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (8), Heavy Silken Thread (4), Magenta Dye (8), Cerulean Dye (5), Large Radiant Shard (12)",
+     "Requires Bolt of Runecloth (4), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Large Radiant Shard (2)",
      "w"
     ],
     [
@@ -152803,7 +152783,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (5), Rugged Leather (2), Rune Thread, Magenta Dye (4), Cerulean Dye (2)",
+     "Requires Bolt of Runecloth (5), Rugged Leather (2), Rune Thread",
      "w"
     ],
     [
@@ -153012,7 +152992,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Runecloth (5), Rugged Leather (2), Rune Thread, Viridian Dye",
+     "Requires Bolt of Runecloth (4), Rugged Leather (2), Rune Thread, Viridian Dye",
      "w"
     ],
     [
@@ -153573,7 +153553,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (10), Silken Thread (2), Cerulean Dye (4), Shadowgem (4), Silver Bar, Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (2), Shadowgem (4), Silver Bar, Greater Astral Essence",
      "w"
     ],
     [
@@ -153604,7 +153584,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (3), Shadowgem (2)",
+     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (2), Shadowgem (2)",
      "w"
     ],
     [
@@ -153635,7 +153615,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (12), Silken Thread (2), Cerulean Dye (6), Shadowgem (6), Silver Bar (2), Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (4), Shadowgem (6), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -153693,7 +153673,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (14), Fine Thread (3), Cerulean Dye (8), Shadowgem (8), Silver Bar (2), Greater Astral Essence (3)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (3), Cerulean Dye (4), Shadowgem (8), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -153724,7 +153704,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (3), Shadowgem (3)",
+     "Requires Bolt of Silk Cloth (4), Fine Thread (4), Cerulean Dye (2), Shadowgem (3)",
      "w"
     ],
     [
@@ -153867,7 +153847,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (10), Silken Thread (2), Cerulean Dye (4), Pyrite (4), Silver Bar, Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (2), Pyrite (4), Silver Bar, Greater Astral Essence",
      "w"
     ],
     [
@@ -153898,7 +153878,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (3), Pyrite (2)",
+     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (2), Pyrite (2)",
      "w"
     ],
     [
@@ -153929,7 +153909,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (12), Silken Thread (2), Cerulean Dye (6), Pyrite (6), Silver Bar (2), Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (4), Pyrite (6), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -153960,7 +153940,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (14), Fine Thread (3), Cerulean Dye (8), Pyrite (8), Silver Bar (2), Greater Astral Essence (3)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (3), Cerulean Dye (4), Pyrite (8), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -153991,7 +153971,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (3), Pyrite (3)",
+     "Requires Bolt of Silk Cloth (4), Fine Thread (4), Cerulean Dye (2), Pyrite (3)",
      "w"
     ],
     [
@@ -154084,7 +154064,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (10), Silken Thread (2), Cerulean Dye (4), Spider's Silk (4), Silver Bar, Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (2), Spider's Silk (4), Silver Bar, Greater Astral Essence",
      "w"
     ],
     [
@@ -154115,7 +154095,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (3), Spider's Silk (2)",
+     "Requires Bolt of Woolen Cloth (6), Fine Thread (4), Cerulean Dye (2), Spider's Silk (2)",
      "w"
     ],
     [
@@ -154146,7 +154126,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (12), Silken Thread (2), Cerulean Dye (6), Spider's Silk (6), Silver Bar (2), Greater Astral Essence (2)",
+     "Requires Bolt of Silk Cloth (6), Silken Thread (2), Cerulean Dye (4), Spider's Silk (6), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -154177,7 +154157,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (14), Fine Thread (3), Cerulean Dye (8), Spider's Silk (8), Silver Bar (2), Greater Astral Essence (3)",
+     "Requires Bolt of Silk Cloth (8), Fine Thread (3), Cerulean Dye (4), Spider's Silk (8), Silver Bar (2), Greater Astral Essence",
      "w"
     ],
     [
@@ -154208,7 +154188,7 @@
      "y"
     ],
     [
-     "Requires Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye (3), Spider's Silk (3)",
+     "Requires Bolt of Silk Cloth (4), Fine Thread (4), Cerulean Dye (2), Spider's Silk (3)",
      "w"
     ],
     [
@@ -154738,7 +154718,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (16), Cured Thick Hide (2), Pristine Hide (8), Heavy Silken Thread (2), Elemental Water (6), Pristine Leather (4)",
+     "Requires Thick Leather (16), Cured Thick Hide (2), Pristine Hide (8), Heavy Silken Thread (2), Elemental Water (2), Pristine Leather (4)",
      "w"
     ],
     [
@@ -154769,7 +154749,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (12), Cured Heavy Hide (4), Pristine Hide (6), Heavy Silken Thread (2), Elemental Water (4), Pristine Leather (3)",
+     "Requires Thick Leather (12), Cured Heavy Hide (4), Pristine Hide (6), Heavy Silken Thread (2), Elemental Water (2), Pristine Leather (3)",
      "w"
     ],
     [
@@ -154796,7 +154776,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (16), Cured Thick Hide (2), Elemental Water (4)",
+     "Requires Thick Leather (16), Cured Thick Hide (2), Elemental Water (2)",
      "w"
     ],
     [
@@ -154827,7 +154807,7 @@
      "y"
     ],
     [
-     "Requires Heavy Leather (16), Cured Heavy Hide (2), Pristine Hide (2), Silken Thread (2), Elemental Water (2), Pristine Leather",
+     "Requires Heavy Leather (16), Cured Heavy Hide (2), Pristine Hide (2), Silken Thread (2), Elemental Water, Pristine Leather",
      "w"
     ],
     [
@@ -154885,7 +154865,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (10), Cured Heavy Hide (3), Pristine Hide (4), Silken Thread (2), Elemental Water (3), Pristine Leather (2)",
+     "Requires Thick Leather (10), Cured Heavy Hide (3), Pristine Hide (4), Silken Thread (2), Elemental Water, Pristine Leather (2)",
      "w"
     ],
     [
@@ -154916,7 +154896,7 @@
      "y"
     ],
     [
-     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Elemental Water (8), Pristine Leather (5)",
+     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Elemental Water (3), Pristine Leather (5)",
      "w"
     ],
     [
@@ -154947,7 +154927,7 @@
      "y"
     ],
     [
-     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Elemental Water (8), Pristine Leather (5)",
+     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Elemental Water (3), Pristine Leather (5)",
      "w"
     ],
     [
@@ -155005,7 +154985,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (12), Cured Heavy Hide (4), Pristine Hide (6), Heavy Silken Thread (2), Elemental Water (4), Pristine Leather (3)",
+     "Requires Thick Leather (12), Cured Heavy Hide (4), Pristine Hide (6), Heavy Silken Thread (2), Elemental Water, Pristine Leather (3)",
      "w"
     ],
     [
@@ -155032,7 +155012,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (16), Cured Thick Hide (2), Elemental Water (4)",
+     "Requires Thick Leather (16), Cured Thick Hide (2), Elemental Water (2)",
      "w"
     ],
     [
@@ -155063,7 +155043,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (16), Cured Thick Hide (2), Pristine Hide (8), Heavy Silken Thread (2), Elemental Water (6), Pristine Leather (4)",
+     "Requires Thick Leather (16), Cured Thick Hide (2), Pristine Hide (8), Heavy Silken Thread (2), Elemental Water (2), Pristine Leather (4)",
      "w"
     ],
     [
@@ -155094,7 +155074,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (10), Cured Heavy Hide (3), Pristine Hide (4), Silken Thread (2), Elemental Water (3), Pristine Leather (2)",
+     "Requires Thick Leather (10), Cured Heavy Hide (3), Pristine Hide (4), Silken Thread (2), Elemental Water, Pristine Leather (2)",
      "w"
     ],
     [
@@ -155341,7 +155321,7 @@
      "y"
     ],
     [
-     "Requires Heavy Leather (16), Cured Heavy Hide (2), Pristine Hide (2), Silken Thread (2), Elemental Air (2), Pristine Leather",
+     "Requires Heavy Leather (16), Cured Heavy Hide (2), Pristine Hide (2), Silken Thread (2), Elemental Air, Pristine Leather",
      "w"
     ],
     [
@@ -155372,7 +155352,7 @@
      "y"
     ],
     [
-     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Elemental Air (8), Pristine Leather (5)",
+     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Elemental Air (3), Pristine Leather (5)",
      "w"
     ],
     [
@@ -155430,7 +155410,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (12), Cured Heavy Hide (4), Pristine Hide (6), Heavy Silken Thread (2), Elemental Air (4), Pristine Leather (3)",
+     "Requires Thick Leather (12), Cured Heavy Hide (4), Pristine Hide (6), Heavy Silken Thread (2), Elemental Air, Pristine Leather (3)",
      "w"
     ],
     [
@@ -155457,7 +155437,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (16), Cured Thick Hide (2), Elemental Air (4)",
+     "Requires Thick Leather (16), Cured Thick Hide (2), Elemental Air (2)",
      "w"
     ],
     [
@@ -155488,7 +155468,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (16), Cured Thick Hide (2), Pristine Hide (8), Heavy Silken Thread (2), Elemental Air (6), Pristine Leather (4)",
+     "Requires Thick Leather (16), Cured Thick Hide (2), Pristine Hide (8), Heavy Silken Thread (2), Elemental Air (2), Pristine Leather (4)",
      "w"
     ],
     [
@@ -155519,7 +155499,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (10), Cured Heavy Hide (3), Pristine Hide (4), Silken Thread (2), Elemental Air (3), Pristine Leather (2)",
+     "Requires Thick Leather (10), Cured Heavy Hide (3), Pristine Hide (4), Silken Thread (2), Elemental Air, Pristine Leather (2)",
      "w"
     ],
     [
@@ -155828,7 +155808,7 @@
      "y"
     ],
     [
-     "Requires Light Leather (14), Cured Light Hide (4), Pristine Leather (3), Fine Thread, Cerulean Dye (3)",
+     "Requires Light Leather (14), Cured Light Hide (4), Pristine Leather (3), Fine Thread, Cerulean Dye",
      "w"
     ],
     [
@@ -155859,7 +155839,7 @@
      "y"
     ],
     [
-     "Requires Light Leather (12), Cured Light Hide (3), Pristine Leather (2), Fine Thread, Cerulean Dye (2)",
+     "Requires Light Leather (12), Cured Light Hide (3), Pristine Leather (2), Fine Thread, Cerulean Dye",
      "w"
     ],
     [
@@ -155886,7 +155866,7 @@
      "y"
     ],
     [
-     "Requires Medium Leather (12), Cured Medium Hide (2), Cerulean Dye (3)",
+     "Requires Medium Leather (12), Cured Medium Hide (2), Cerulean Dye",
      "w"
     ],
     [
@@ -155917,7 +155897,7 @@
      "y"
     ],
     [
-     "Requires Medium Leather (8), Cured Medium Hide (2), Pristine Leather (4), Fine Thread (2), Cerulean Dye (4)",
+     "Requires Medium Leather (8), Cured Medium Hide (2), Pristine Leather (4), Fine Thread (2), Cerulean Dye",
      "w"
     ],
     [
@@ -155948,7 +155928,7 @@
      "y"
     ],
     [
-     "Requires Medium Leather (12), Cured Medium Hide (4), Pristine Leather (8), Fine Thread (3), Cerulean Dye (8)",
+     "Requires Medium Leather (12), Cured Medium Hide (4), Pristine Leather (8), Fine Thread (3), Cerulean Dye",
      "w"
     ],
     [
@@ -155975,7 +155955,7 @@
      "y"
     ],
     [
-     "Requires Medium Leather (8), Cured Light Hide (4), Cerulean Dye (2)",
+     "Requires Medium Leather (8), Cured Light Hide (4), Cerulean Dye",
      "w"
     ],
     [
@@ -156006,7 +155986,7 @@
      "y"
     ],
     [
-     "Requires Medium Leather (10), Cured Medium Hide (3), Pristine Leather (6), Fine Thread (3), Cerulean Dye (6)",
+     "Requires Medium Leather (10), Cured Medium Hide (3), Pristine Leather (6), Fine Thread (3), Cerulean Dye",
      "w"
     ],
     [
@@ -157062,7 +157042,7 @@
      "y"
     ],
     [
-     "Requires Light Leather (14), Cured Light Hide (4), Pristine Leather (3), Fine Thread, Sulfuric Acid (3)",
+     "Requires Light Leather (14), Cured Light Hide (4), Pristine Leather (3), Fine Thread, Sulfuric Acid (2)",
      "w"
     ],
     [
@@ -157093,7 +157073,7 @@
      "y"
     ],
     [
-     "Requires Light Leather (12), Cured Light Hide (3), Pristine Leather (2), Fine Thread, Sulfuric Acid (2)",
+     "Requires Light Leather (12), Cured Light Hide (3), Pristine Leather (2), Fine Thread, Sulfuric Acid",
      "w"
     ],
     [
@@ -157151,7 +157131,7 @@
      "y"
     ],
     [
-     "Requires Medium Leather (8), Cured Medium Hide (2), Pristine Leather (4), Fine Thread (2), Sulfuric Acid (4)",
+     "Requires Medium Leather (8), Cured Medium Hide (2), Pristine Leather (4), Fine Thread (2), Sulfuric Acid (2)",
      "w"
     ],
     [
@@ -157182,7 +157162,7 @@
      "y"
     ],
     [
-     "Requires Medium Leather (12), Cured Medium Hide (4), Pristine Leather (8), Fine Thread (3), Sulfuric Acid (8)",
+     "Requires Medium Leather (12), Cured Medium Hide (4), Pristine Leather (8), Fine Thread (3), Sulfuric Acid (4)",
      "w"
     ],
     [
@@ -157240,7 +157220,7 @@
      "y"
     ],
     [
-     "Requires Medium Leather (10), Cured Medium Hide (3), Pristine Leather (6), Fine Thread (3), Sulfuric Acid (6)",
+     "Requires Medium Leather (10), Cured Medium Hide (3), Pristine Leather (6), Fine Thread (3), Sulfuric Acid (3)",
      "w"
     ],
     [
@@ -158234,7 +158214,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (16), Cured Thick Hide (2), Pristine Hide (8), Heavy Silken Thread (2), Elemental Earth (6), Pristine Leather (4)",
+     "Requires Thick Leather (16), Cured Thick Hide (2), Pristine Hide (8), Heavy Silken Thread (2), Elemental Earth (2), Pristine Leather (4)",
      "w"
     ],
     [
@@ -158265,7 +158245,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (12), Cured Heavy Hide (4), Pristine Hide (6), Heavy Silken Thread (2), Elemental Earth (4), Pristine Leather (3)",
+     "Requires Thick Leather (12), Cured Heavy Hide (4), Pristine Hide (6), Heavy Silken Thread (2), Elemental Earth (2), Pristine Leather (3)",
      "w"
     ],
     [
@@ -158292,7 +158272,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (16), Cured Thick Hide (2), Elemental Earth (4)",
+     "Requires Thick Leather (16), Cured Thick Hide (2), Elemental Earth (2)",
      "w"
     ],
     [
@@ -158323,7 +158303,7 @@
      "y"
     ],
     [
-     "Requires Heavy Leather (16), Cured Heavy Hide (2), Pristine Hide (2), Silken Thread (2), Elemental Earth (2), Pristine Leather",
+     "Requires Heavy Leather (16), Cured Heavy Hide (2), Pristine Hide (2), Silken Thread (2), Elemental Earth, Pristine Leather",
      "w"
     ],
     [
@@ -158381,7 +158361,7 @@
      "y"
     ],
     [
-     "Requires Thick Leather (10), Cured Heavy Hide (3), Pristine Hide (4), Silken Thread (2), Elemental Earth (3), Pristine Leather (2)",
+     "Requires Thick Leather (10), Cured Heavy Hide (3), Pristine Hide (4), Silken Thread (2), Elemental Earth, Pristine Leather (2)",
      "w"
     ],
     [
@@ -158412,7 +158392,7 @@
      "y"
     ],
     [
-     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Elemental Earth (8), Pristine Leather (5)",
+     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Elemental Earth (3), Pristine Leather (5)",
      "w"
     ],
     [
@@ -163639,7 +163619,7 @@
      "y"
     ],
     [
-     "Requires Legionite Bar (8), Heavy Thorium Bar (24), Essence of Air (4), Essence of Fire (4), Azerothium Bar (4)",
+     "Requires Legionite Bar (8), Heavy Thorium Bar (16), Essence of Air (4), Essence of Fire (4), Azerothium Bar (4)",
      "w"
     ],
     [
@@ -163670,7 +163650,7 @@
      "y"
     ],
     [
-     "Requires Legionite Bar (6), Heavy Thorium Bar (16), Essence of Fire (6), Azerothium Bar (3)",
+     "Requires Legionite Bar (6), Heavy Thorium Bar (10), Essence of Fire (6), Azerothium Bar (3)",
      "w"
     ],
     [
@@ -163701,7 +163681,7 @@
      "y"
     ],
     [
-     "Requires Legionite Bar (10), Heavy Thorium Bar (20), Essence of Air (6), Azerothium Bar (3)",
+     "Requires Legionite Bar (10), Heavy Thorium Bar (12), Essence of Air (6), Azerothium Bar (3)",
      "w"
     ],
     [
@@ -165944,7 +165924,7 @@
      "y"
     ],
     [
-     "Requires Steel Bar (10), Heavy Grinding Stone (4), Sandpaper (4), Sulfuric Acid (2), Globe of Water (4)",
+     "Requires Steel Bar (10), Heavy Grinding Stone (4), Sandpaper (4), Sulfuric Acid (2), Globe of Water (2)",
      "w"
     ],
     [
@@ -166006,7 +165986,7 @@
      "y"
     ],
     [
-     "Requires Mithril Bar (20), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Globe of Water (8), Large Glowing Shard",
+     "Requires Mithril Bar (12), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Globe of Water (4), Large Glowing Shard",
      "w"
     ],
     [
@@ -166037,7 +166017,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (20), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Globe of Water (6), Pristine Leather (4)",
+     "Requires Thorium Bar (12), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Globe of Water (3), Pristine Leather (4)",
      "w"
     ],
     [
@@ -166068,7 +166048,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (24), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Globe of Water (10)",
+     "Requires Thorium Bar (16), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Globe of Water (5)",
      "w"
     ],
     [
@@ -166099,7 +166079,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (16), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Globe of Water (6), Large Glowing Shard",
+     "Requires Thorium Bar (10), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Globe of Water (3), Large Glowing Shard",
      "w"
     ],
     [
@@ -166130,7 +166110,7 @@
      "y"
     ],
     [
-     "Requires Legionite Bar (15), Heavy Thorium Bar (8), Azerothium Bar (10), Torbernite (4), Death Lotus",
+     "Requires Legionite Bar (15), Heavy Thorium Bar (6), Azerothium Bar (10), Torbernite (4), Death Lotus",
      "w"
     ],
     [
@@ -166827,7 +166807,7 @@
      "y"
     ],
     [
-     "Requires Mithril Bar (20), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Jade (8), Large Glowing Shard",
+     "Requires Mithril Bar (12), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Jade (8), Large Glowing Shard",
      "w"
     ],
     [
@@ -166858,7 +166838,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (20), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Jade (6), Pristine Leather (4)",
+     "Requires Thorium Bar (12), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Jade (6), Pristine Leather (4)",
      "w"
     ],
     [
@@ -166889,7 +166869,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (24), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Jade (10)",
+     "Requires Thorium Bar (16), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Jade (10)",
      "w"
     ],
     [
@@ -166920,7 +166900,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (16), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Jade (6), Large Glowing Shard",
+     "Requires Thorium Bar (10), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Jade (6), Large Glowing Shard",
      "w"
     ],
     [
@@ -167160,7 +167140,7 @@
      "y"
     ],
     [
-     "Requires Iron Bar (6), Heavy Grinding Stone (2), Golden Pearl (2)",
+     "Requires Iron Bar (6), Heavy Grinding Stone (2), Golden Pearl",
      "w"
     ],
     [
@@ -167191,7 +167171,7 @@
      "y"
     ],
     [
-     "Requires Steel Bar (4), Heavy Grinding Stone (4), Golden Pearl (4)",
+     "Requires Steel Bar (4), Heavy Grinding Stone (4), Golden Pearl",
      "w"
     ],
     [
@@ -167222,7 +167202,7 @@
      "y"
     ],
     [
-     "Requires Steel Bar (10), Heavy Grinding Stone (4), Sandpaper (4), Sulfuric Acid (2), Golden Pearl (4)",
+     "Requires Steel Bar (10), Heavy Grinding Stone (4), Sandpaper (4), Sulfuric Acid (2), Golden Pearl",
      "w"
     ],
     [
@@ -167253,7 +167233,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (8), Solid Grinding Stone (4), Golden Pearl (4)",
+     "Requires Thorium Bar (8), Solid Grinding Stone (4), Golden Pearl",
      "w"
     ],
     [
@@ -167284,7 +167264,7 @@
      "y"
     ],
     [
-     "Requires Mithril Bar (20), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Golden Pearl (8), Large Glowing Shard",
+     "Requires Mithril Bar (12), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Golden Pearl, Large Glowing Shard",
      "w"
     ],
     [
@@ -167315,7 +167295,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (20), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Golden Pearl (6), Pristine Leather (4)",
+     "Requires Thorium Bar (12), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Golden Pearl, Pristine Leather (4)",
      "w"
     ],
     [
@@ -167346,7 +167326,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (24), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Golden Pearl (10)",
+     "Requires Thorium Bar (16), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Golden Pearl",
      "w"
     ],
     [
@@ -167377,7 +167357,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (16), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Golden Pearl (6), Large Glowing Shard",
+     "Requires Thorium Bar (10), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Golden Pearl, Large Glowing Shard",
      "w"
     ],
     [
@@ -168267,7 +168247,7 @@
      "y"
     ],
     [
-     "Requires Mithril Bar (20), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Purple Lotus (8), Large Glowing Shard",
+     "Requires Mithril Bar (12), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Purple Lotus (8), Large Glowing Shard",
      "w"
     ],
     [
@@ -168298,7 +168278,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (20), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Purple Lotus (6), Pristine Leather (4)",
+     "Requires Thorium Bar (12), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Purple Lotus (6), Pristine Leather (4)",
      "w"
     ],
     [
@@ -168329,7 +168309,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (24), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Purple Lotus (10)",
+     "Requires Thorium Bar (16), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Purple Lotus (10)",
      "w"
     ],
     [
@@ -168360,7 +168340,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (16), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Purple Lotus (6), Large Glowing Shard",
+     "Requires Thorium Bar (10), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Purple Lotus (6), Large Glowing Shard",
      "w"
     ],
     [
@@ -169246,7 +169226,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (20), Heavy Thorium Bar (8), Essence of Air (4), Azerothium Bar (10), Dense Grinding Stone",
+     "Requires Thorium Bar (12), Heavy Thorium Bar (6), Essence of Air (4), Azerothium Bar (10), Dense Grinding Stone",
      "w"
     ],
     [
@@ -169277,7 +169257,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (30), Heavy Thorium Bar (4), Essence of Earth (4), Azerothium Bar (10), Dense Grinding Stone (2)",
+     "Requires Thorium Bar (18), Heavy Thorium Bar (4), Essence of Earth (4), Azerothium Bar (10), Dense Grinding Stone (2)",
      "w"
     ],
     [
@@ -169815,7 +169795,7 @@
      "y"
     ],
     [
-     "Requires Steel Bar (10), Heavy Grinding Stone (4), Sandpaper (4), Sulfuric Acid (2), Black Pearl (4)",
+     "Requires Steel Bar (10), Heavy Grinding Stone (4), Sandpaper (4), Sulfuric Acid (2), Black Pearl (2)",
      "w"
     ],
     [
@@ -169877,7 +169857,7 @@
      "y"
     ],
     [
-     "Requires Mithril Bar (20), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Black Pearl (8), Large Glowing Shard",
+     "Requires Mithril Bar (12), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Black Pearl (4), Large Glowing Shard",
      "w"
     ],
     [
@@ -169908,7 +169888,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (20), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Black Pearl (6), Pristine Leather (4)",
+     "Requires Thorium Bar (12), Solid Grinding Stone (3), Sandpaper (4), Sulfuric Acid (4), Black Pearl (3), Pristine Leather (4)",
      "w"
     ],
     [
@@ -169939,7 +169919,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (24), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Black Pearl (10)",
+     "Requires Thorium Bar (16), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Black Pearl (5)",
      "w"
     ],
     [
@@ -169970,7 +169950,7 @@
      "y"
     ],
     [
-     "Requires Thorium Bar (16), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Black Pearl (6), Large Glowing Shard",
+     "Requires Thorium Bar (10), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Black Pearl (3), Large Glowing Shard",
      "w"
     ],
     [
@@ -187053,7 +187033,7 @@
      "y"
     ],
     [
-     "Requires Ornate Spyglass, Gyrochronatom, Bolt of Mageweave (4)",
+     "Requires Ornate Spyglass, Gyrochronatom, Bolt of Mageweave (2)",
      "w"
     ],
     [
@@ -189648,7 +189628,7 @@
      "y"
     ],
     [
-     "Requires Essence of Air (6), Illusion Dust (6), Torbernite (2), Legionite Bar (2), Marefoil (4)",
+     "Requires Thorium Widget (2), Illusion Dust (2), Dense Blasting Powder (2)",
      "w"
     ],
     [
@@ -190019,7 +189999,7 @@
      "y"
     ],
     [
-     "Requires Viridian Dye (2), Azerothium Bar (2), Pristine Scale (8), Thorium Bar (8)",
+     "Requires Viridian Dye (2), Azerothium Bar (2), Pristine Scale (8), Thorium Bar (6)",
      "w"
     ],
     [
@@ -190050,7 +190030,7 @@
      "y"
     ],
     [
-     "Requires Sulfuric Acid (2), Pitchblende, Viridian Dye, Thorium Bar (3), Mithril Bar, Death Lotus",
+     "Requires Sulfuric Acid (2), Pitchblende, Viridian Dye, Thorium Bar (2), Mithril Bar, Death Lotus",
      "w"
     ],
     [
@@ -190077,7 +190057,7 @@
      "y"
     ],
     [
-     "Requires Truesilver Transformer, Enchanted Thorium Bar (2), Dense Blasting Powder (3), Runecloth (2)",
+     "Requires Truesilver Transformer, Thorium Bar, Dense Blasting Powder (3), Runecloth (2)",
      "w"
     ],
     [
