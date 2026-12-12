@@ -32188,6 +32188,55 @@
    ]
   },
   {
+   "id": 10812,
+   "name": "Runic Leather Shoulders",
+   "prof": "Leatherworking",
+   "cat": "Leather Pauldrons",
+   "output": "Runic Leather Shoulders",
+   "output_id": 15096,
+   "yield": 1.0,
+   "req": 57,
+   "learn": {
+    "item": "Pattern: Runic Leather Shoulders",
+    "item_id": 15777,
+    "skill": 285,
+    "profession": "Leatherworking",
+    "vbuy": 60000,
+    "vsell": 15000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 16,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 4,
+     "item": "Enchanted Leather",
+     "id": 12810
+    },
+    {
+     "qty": 18,
+     "item": "Runecloth",
+     "id": 14047
+    },
+    {
+     "qty": 1,
+     "item": "Cured Rugged Hide",
+     "id": 15407
+    },
+    {
+     "qty": 2,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
    "id": 12699,
    "name": "Golden Mantle of the Dawn",
    "prof": "Leatherworking",
@@ -153285,6 +153334,33 @@
    ]
   },
   {
+   "id": 15777,
+   "name": "Pattern: Runic Leather Shoulders",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 15000,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Leatherworking (285)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Runic Leather Shoulders.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (16), Enchanted Leather (4), Runecloth (18), Cured Rugged Hide, Rune Thread (2)",
+     "w"
+    ],
+    [
+     "15000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 22312,
    "name": "Pattern: Satchel of Cenarius",
    "type": "recipe",
@@ -184114,6 +184190,51 @@
    ]
   },
   {
+   "id": 15096,
+   "name": "Runic Leather Shoulders",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 17332,
+   "ilvl": 62,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Shoulder",
+     "w",
+     "Leather"
+    ],
+    [
+     "119 Armor",
+     "w"
+    ],
+    [
+     "+15 Intellect",
+     "w"
+    ],
+    [
+     "+10 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 57",
+     "w"
+    ],
+    [
+     "17332",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 12611,
    "name": "Runic Plate Boots",
    "type": "product",
@@ -209638,7 +209759,6 @@
   "Grovekeeper Handguards",
   "Grovekeeper Gauntlets",
   "Grimstitch Gloves",
-  "Runic Leather Shoulders",
   "Grovekeeper Shoulderpads",
   "Grovekeeper Mantle",
   "Grovekeeper Pauldrons",
