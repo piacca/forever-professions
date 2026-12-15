@@ -23877,6 +23877,40 @@
    ]
   },
   {
+   "id": 58723,
+   "name": "Cloudy Gustwoven Trousers",
+   "prof": "Leatherworking",
+   "cat": "Leather Legguards",
+   "output": "Cloudy Gustwoven Trousers",
+   "output_id": 277002,
+   "yield": 1.0,
+   "req": 7,
+   "learn": {
+    "item": "Pattern: Cloudy Gustwoven Trousers",
+    "item_id": 276938,
+    "skill": 60,
+    "profession": "Leatherworking",
+    "vbuy": 1250,
+    "vsell": 312,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 7,
+     "item": "Light Leather",
+     "id": 2318
+    },
+    {
+     "qty": 2,
+     "item": "Coarse Thread",
+     "id": 2320
+    }
+   ]
+  },
+  {
    "id": 58729,
    "name": "Cloudy Windraveled Pants",
    "prof": "Leatherworking",
@@ -27239,6 +27273,45 @@
    ]
   },
   {
+   "id": 58719,
+   "name": "Cloudy Gustwoven Harness",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Cloudy Gustwoven Harness",
+   "output_id": 276998,
+   "yield": 1.0,
+   "req": 7,
+   "learn": {
+    "item": "Pattern: Cloudy Gustwoven Harness",
+    "item_id": 276934,
+    "skill": 60,
+    "profession": "Leatherworking",
+    "vbuy": 1250,
+    "vsell": 312,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 7,
+     "item": "Light Leather",
+     "id": 2318
+    },
+    {
+     "qty": 1,
+     "item": "Cured Light Hide",
+     "id": 4231
+    },
+    {
+     "qty": 2,
+     "item": "Coarse Thread",
+     "id": 2320
+    }
+   ]
+  },
+  {
    "id": 58725,
    "name": "Cloudy Windraveled Jerkin",
    "prof": "Leatherworking",
@@ -29409,6 +29482,40 @@
    ]
   },
   {
+   "id": 58721,
+   "name": "Cloudy Gustwoven Gloves",
+   "prof": "Leatherworking",
+   "cat": "Leather Gauntlets",
+   "output": "Cloudy Gustwoven Gloves",
+   "output_id": 277000,
+   "yield": 1.0,
+   "req": 6,
+   "learn": {
+    "item": "Pattern: Cloudy Gustwoven Gloves",
+    "item_id": 276936,
+    "skill": 55,
+    "profession": "Leatherworking",
+    "vbuy": 1100,
+    "vsell": 275,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 6,
+     "item": "Light Leather",
+     "id": 2318
+    },
+    {
+     "qty": 4,
+     "item": "Coarse Thread",
+     "id": 2320
+    }
+   ]
+  },
+  {
    "id": 58727,
    "name": "Cloudy Windraveled Mitts",
    "prof": "Leatherworking",
@@ -31507,6 +31614,40 @@
    ]
   },
   {
+   "id": 58722,
+   "name": "Cloudy Gustwoven Belt",
+   "prof": "Leatherworking",
+   "cat": "Leather Belts",
+   "output": "Cloudy Gustwoven Belt",
+   "output_id": 277001,
+   "yield": 1.0,
+   "req": 5,
+   "learn": {
+    "item": "Pattern: Cloudy Gustwoven Belt",
+    "item_id": 276937,
+    "skill": 50,
+    "profession": "Leatherworking",
+    "vbuy": 950,
+    "vsell": 237,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 5,
+     "item": "Light Leather",
+     "id": 2318
+    },
+    {
+     "qty": 3,
+     "item": "Coarse Thread",
+     "id": 2320
+    }
+   ]
+  },
+  {
    "id": 58728,
    "name": "Cloudy Windraveled Strap",
    "prof": "Leatherworking",
@@ -33564,6 +33705,40 @@
      "qty": 3,
      "item": "Pristine Leather",
      "id": 249427
+    }
+   ]
+  },
+  {
+   "id": 58720,
+   "name": "Cloudy Gustwoven Bracers",
+   "prof": "Leatherworking",
+   "cat": "Leather Bracers",
+   "output": "Cloudy Gustwoven Bracers",
+   "output_id": 276999,
+   "yield": 1.0,
+   "req": 5,
+   "learn": {
+    "item": "Pattern: Cloudy Gustwoven Bracers",
+    "item_id": 276935,
+    "skill": 50,
+    "profession": "Leatherworking",
+    "vbuy": 950,
+    "vsell": 237,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 4,
+     "item": "Light Leather",
+     "id": 2318
+    },
+    {
+     "qty": 3,
+     "item": "Coarse Thread",
+     "id": 2320
     }
    ]
   },
@@ -75134,7 +75309,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Ghost Mushroom",
      "id": 8845
     },
@@ -75363,7 +75538,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Dreamfoil",
      "id": 13463
     },
@@ -77178,12 +77353,12 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Dreamfoil",
      "id": 13463
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Icecap",
      "id": 13467
     },
@@ -81044,12 +81219,12 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 30,
+     "qty": 20,
      "item": "Gromsblood",
      "id": 8846
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Stonescale Oil",
      "id": 13423
     },
@@ -81088,12 +81263,12 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 30,
+     "qty": 20,
      "item": "Dreamfoil",
      "id": 13463
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Icecap",
      "id": 13467
     },
@@ -81132,12 +81307,12 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 30,
+     "qty": 20,
      "item": "Dreamfoil",
      "id": 13463
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Mountain Silversage",
      "id": 13465
     },
@@ -81176,12 +81351,12 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 30,
+     "qty": 20,
      "item": "Icecap",
      "id": 13467
     },
     {
-     "qty": 10,
+     "qty": 6,
      "item": "Mountain Silversage",
      "id": 13465
     },
@@ -94860,6 +95035,43 @@
    ]
   },
   {
+   "id": 277001,
+   "name": "Cloudy Gustwoven Belt",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 10,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Waist",
+     "w",
+     "Leather"
+    ],
+    [
+     "31 Armor",
+     "w"
+    ],
+    [
+     "+1 Stamina",
+     "w"
+    ],
+    [
+     "Durability 20 / 20",
+     "w"
+    ],
+    [
+     "Requires Level 5",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 277003,
    "name": "Cloudy Gustwoven Boots",
    "type": "product",
@@ -94892,6 +95104,117 @@
     ],
     [
      "Requires Level 6",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 276999,
+   "name": "Cloudy Gustwoven Bracers",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 10,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Wrist",
+     "w",
+     "Leather"
+    ],
+    [
+     "24 Armor",
+     "w"
+    ],
+    [
+     "+1 Strength",
+     "w"
+    ],
+    [
+     "Durability 20 / 20",
+     "w"
+    ],
+    [
+     "Requires Level 5",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 277000,
+   "name": "Cloudy Gustwoven Gloves",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 11,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Hands",
+     "w",
+     "Leather"
+    ],
+    [
+     "36 Armor",
+     "w"
+    ],
+    [
+     "+1 Agility",
+     "w"
+    ],
+    [
+     "Durability 20 / 20",
+     "w"
+    ],
+    [
+     "Requires Level 6",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 276998,
+   "name": "Cloudy Gustwoven Harness",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 12,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "62 Armor",
+     "w"
+    ],
+    [
+     "+2 Strength",
+     "w"
+    ],
+    [
+     "Durability 60 / 60",
+     "w"
+    ],
+    [
+     "Requires Level 7",
      "w"
     ]
    ]
@@ -94974,6 +95297,43 @@
     ],
     [
      "Requires Level 30",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 277002,
+   "name": "Cloudy Gustwoven Trousers",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 12,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Leather"
+    ],
+    [
+     "54 Armor",
+     "w"
+    ],
+    [
+     "+2 Stamina",
+     "w"
+    ],
+    [
+     "Durability 45 / 45",
+     "w"
+    ],
+    [
+     "Requires Level 7",
      "w"
     ]
    ]
@@ -142291,6 +142651,41 @@
    ]
   },
   {
+   "id": 276937,
+   "name": "Pattern: Cloudy Gustwoven Belt",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 237,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (50)",
+     "w"
+    ],
+    [
+     "Requires Nightclaw Druids - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Gustwoven Belt.",
+     "y"
+    ],
+    [
+     "Requires Light Leather (5), Coarse Thread (3)",
+     "w"
+    ],
+    [
+     "237",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 276939,
    "name": "Pattern: Cloudy Gustwoven Boots",
    "type": "recipe",
@@ -142321,6 +142716,111 @@
     ],
     [
      "275",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276935,
+   "name": "Pattern: Cloudy Gustwoven Bracers",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 237,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (50)",
+     "w"
+    ],
+    [
+     "Requires Nightclaw Druids - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Gustwoven Bracers.",
+     "y"
+    ],
+    [
+     "Requires Light Leather (4), Coarse Thread (3)",
+     "w"
+    ],
+    [
+     "237",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276936,
+   "name": "Pattern: Cloudy Gustwoven Gloves",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 275,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (55)",
+     "w"
+    ],
+    [
+     "Requires Nightclaw Druids - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Gustwoven Gloves.",
+     "y"
+    ],
+    [
+     "Requires Light Leather (6), Coarse Thread (4)",
+     "w"
+    ],
+    [
+     "275",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276934,
+   "name": "Pattern: Cloudy Gustwoven Harness",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 312,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (60)",
+     "w"
+    ],
+    [
+     "Requires Nightclaw Druids - Honored",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Gustwoven Harness.",
+     "y"
+    ],
+    [
+     "Requires Light Leather (7), Cured Light Hide, Coarse Thread (2)",
+     "w"
+    ],
+    [
+     "312",
      "s"
     ]
    ]
@@ -142391,6 +142891,41 @@
     ],
     [
      "25000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276938,
+   "name": "Pattern: Cloudy Gustwoven Trousers",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 312,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (60)",
+     "w"
+    ],
+    [
+     "Requires Nightclaw Druids - Honored",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Gustwoven Trousers.",
+     "y"
+    ],
+    [
+     "Requires Light Leather (7), Coarse Thread (2)",
+     "w"
+    ],
+    [
+     "312",
      "s"
     ]
    ]
@@ -209219,21 +209754,16 @@
   "Grovekeeper Legguards",
   "Grovekeeper Leggings",
   "Grimstitch Pants",
-  "Cloudy Gustwoven Trousers",
-  "Cloudy Gustwoven Harness",
   "Grovekeeper Grips",
   "Grovekeeper Mitts",
   "Grovekeeper Handguards",
   "Grovekeeper Gauntlets",
   "Grimstitch Gloves",
-  "Cloudy Gustwoven Gloves",
-  "Cloudy Gustwoven Belt",
   "Grovekeeper Shoulderpads",
   "Grovekeeper Mantle",
   "Grovekeeper Pauldrons",
   "Grovekeeper Spaulders",
   "Grimstitch Spaulders",
-  "Cloudy Gustwoven Bracers",
   "Wildstalker's Gauntlets",
   "Spiritcaller Grips",
   "Spiritcaller Gauntlets",

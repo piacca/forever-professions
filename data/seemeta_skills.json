@@ -2201,6 +2201,19 @@
    },
    {
     "kind": "item",
+    "id": 266144,
+    "name": "Blessed Moonwell Water",
+    "colors": [
+     300,
+     315,
+     315,
+     315
+    ],
+    "skill": 300,
+    "source": "Recipe: Blessed Moonwell Water skill 300"
+   },
+   {
+    "kind": "item",
     "id": 13513,
     "name": "Flask of Chromatic Resistance",
     "colors": [
@@ -7013,6 +7026,19 @@
    },
    {
     "kind": "item",
+    "id": 266145,
+    "name": "Dark Iron Brazier",
+    "colors": [
+     300,
+     315,
+     315,
+     315
+    ],
+    "skill": 300,
+    "source": "Plans: Dark Iron Brazier skill 300"
+   },
+   {
+    "kind": "item",
     "id": 22197,
     "name": "Heavy Obsidian Belt",
     "colors": [
@@ -10080,6 +10106,19 @@
     ],
     "skill": 295,
     "source": "Formula: Enchant Weapon - Unholy Weapon skill 295"
+   },
+   {
+    "kind": "item",
+    "id": 266146,
+    "name": "Wisplight Lantern",
+    "colors": [
+     300,
+     315,
+     315,
+     315
+    ],
+    "skill": 300,
+    "source": "Formula: Wisplight Lantern skill 300"
    },
    {
     "kind": "item",
@@ -13306,6 +13345,19 @@
     ],
     "skill": 300,
     "source": "Schematic: Swiftstrike Shot skill 300"
+   },
+   {
+    "kind": "item",
+    "id": 266147,
+    "name": "Moongazer's Lens",
+    "colors": [
+     300,
+     315,
+     315,
+     315
+    ],
+    "skill": 300,
+    "source": "Schematic: Moongazer's Lens skill 300"
    },
    {
     "kind": "item",
@@ -19317,6 +19369,19 @@
    },
    {
     "kind": "item",
+    "id": 266149,
+    "name": "Drums of Glory",
+    "colors": [
+     300,
+     315,
+     315,
+     315
+    ],
+    "skill": 300,
+    "source": "Pattern: Drums of Glory skill 300"
+   },
+   {
+    "kind": "item",
     "id": 22761,
     "name": "Bramblewood Belt",
     "colors": [
@@ -24958,6 +25023,19 @@
     ],
     "skill": 300,
     "source": "Pattern: Gaea's Embrace skill 300, Revered with Cenarion Circle"
+   },
+   {
+    "kind": "item",
+    "id": 266150,
+    "name": "Shroud of Stars",
+    "colors": [
+     300,
+     315,
+     315,
+     315
+    ],
+    "skill": 300,
+    "source": "Pattern: Shroud of Stars skill 300"
    },
    {
     "kind": "item",
