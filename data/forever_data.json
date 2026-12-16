@@ -14540,15 +14540,7 @@
    "output_id": 254091,
    "yield": 1.0,
    "req": 47,
-   "learn": {
-    "item": "Pattern: Radiant Waistcord",
-    "item_id": 254092,
-    "skill": 215,
-    "profession": "Tailoring",
-    "vbuy": 5375,
-    "vsell": 1075,
-    "quality": "Rare"
-   },
+   "learn": null,
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -22122,15 +22114,7 @@
    "output_id": 275612,
    "yield": 1.0,
    "req": 53,
-   "learn": {
-    "item": "Pattern: Bileblister Boots",
-    "item_id": 275588,
-    "skill": 295,
-    "profession": "Leatherworking",
-    "vbuy": 75000,
-    "vsell": 18750,
-    "quality": "Rare"
-   },
+   "learn": null,
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -23313,15 +23297,7 @@
    "output_id": 252478,
    "yield": 1.0,
    "req": 51,
-   "learn": {
-    "item": "Pattern: Blue Suede Pants",
-    "item_id": 252878,
-    "skill": 255,
-    "profession": "Leatherworking",
-    "vbuy": 20000,
-    "vsell": 5000,
-    "quality": "Uncommon"
-   },
+   "learn": null,
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -37197,15 +37173,7 @@
    "output_id": 252582,
    "yield": 1.0,
    "req": 50,
-   "learn": {
-    "item": "Pattern: Supple Scorpid Bracers",
-    "item_id": 252916,
-    "skill": 250,
-    "profession": "Leatherworking",
-    "vbuy": 16000,
-    "vsell": 4000,
-    "quality": "Uncommon"
-   },
+   "learn": null,
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -71349,15 +71317,7 @@
    "output_id": 260825,
    "yield": 1.0,
    "req": 0,
-   "learn": {
-    "item": "Schematic: Ultralight Goblin Glider",
-    "item_id": 264235,
-    "skill": 300,
-    "profession": "Engineering",
-    "vbuy": 7500,
-    "vsell": 1500,
-    "quality": "Common"
-   },
+   "learn": null,
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -75743,7 +75703,7 @@
      "id": 3819
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Gromsblood",
      "id": 8846
     },
@@ -75850,7 +75810,7 @@
      "id": 13463
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Gromsblood",
      "id": 8846
     },
@@ -75895,7 +75855,7 @@
      "id": 13464
     },
     {
-     "qty": 4,
+     "qty": 2,
      "item": "Sungrass",
      "id": 8838
     },
@@ -76067,7 +76027,7 @@
    },
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Arthas' Tears",
      "id": 8836
     },
@@ -76151,7 +76111,7 @@
    },
    "reagents": [
     {
-     "qty": 4,
+     "qty": 3,
      "item": "Sungrass",
      "id": 8838
     },
@@ -76196,7 +76156,7 @@
      "id": 13464
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Dreamfoil",
      "id": 13463
     },
@@ -76236,7 +76196,7 @@
    },
    "reagents": [
     {
-     "qty": 4,
+     "qty": 3,
      "item": "Dreamfoil",
      "id": 13463
     },
@@ -76247,8 +76207,8 @@
     },
     {
      "qty": 1,
-     "item": "Imbued Vial",
-     "id": 18256
+     "item": "Crystal Vial",
+     "id": 8925
     }
    ]
   },
@@ -76281,7 +76241,7 @@
    },
    "reagents": [
     {
-     "qty": 4,
+     "qty": 3,
      "item": "Dreamfoil",
      "id": 13463
     },
@@ -76292,8 +76252,8 @@
     },
     {
      "qty": 1,
-     "item": "Imbued Vial",
-     "id": 18256
+     "item": "Crystal Vial",
+     "id": 8925
     }
    ]
   },
@@ -76404,12 +76364,12 @@
    },
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Blindweed",
      "id": 8839
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Arthas' Tears",
      "id": 8836
     },
@@ -76488,12 +76448,12 @@
    },
    "reagents": [
     {
-     "qty": 4,
+     "qty": 3,
      "item": "Golden Sansam",
      "id": 13464
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Sungrass",
      "id": 8838
     },
@@ -76665,7 +76625,7 @@
    },
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Arthas' Tears",
      "id": 8836
     },
@@ -76710,7 +76670,7 @@
    },
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Dreamfoil",
      "id": 13463
     },
@@ -76799,7 +76759,7 @@
    },
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Gromsblood",
      "id": 8846
     },
@@ -76844,7 +76804,7 @@
    },
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Gromsblood",
      "id": 8846
     },
@@ -77314,12 +77274,12 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Sungrass",
      "id": 8838
     },
     {
-     "qty": 2,
+     "qty": 1,
      "item": "Blindweed",
      "id": 8839
     },
@@ -78335,7 +78295,7 @@
    "wowhead": null,
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Gromsblood",
      "id": 8846
     },
@@ -79003,8 +78963,8 @@
     },
     {
      "qty": 1,
-     "item": "Imbued Vial",
-     "id": 18256
+     "item": "Crystal Vial",
+     "id": 8925
     }
    ]
   },
@@ -79259,7 +79219,7 @@
    },
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Plaguebloom",
      "id": 13466
     },
@@ -79270,8 +79230,8 @@
     },
     {
      "qty": 1,
-     "item": "Imbued Vial",
-     "id": 18256
+     "item": "Crystal Vial",
+     "id": 8925
     }
    ]
   },
@@ -79524,7 +79484,7 @@
    },
    "reagents": [
     {
-     "qty": 3,
+     "qty": 2,
      "item": "Dreamfoil",
      "id": 13463
     },
@@ -79535,8 +79495,8 @@
     },
     {
      "qty": 1,
-     "item": "Imbued Vial",
-     "id": 18256
+     "item": "Crystal Vial",
+     "id": 8925
     }
    ]
   },
@@ -83560,7 +83520,7 @@
      "w"
     ],
     [
-     "Use: Increases spell damage by up to 20 for 30 min. (3 Sec Cooldown)",
+     "Use: Increases spell damage by up to 20 for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -94862,7 +94822,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase healing done by spells and effects by up to 30. Lasts 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase healing done by spells and effects by up to 30. Lasts 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -101983,7 +101943,7 @@
      "w"
     ],
     [
-     "Use: Increases your melee attack power by 35 and size for 20 min. (1 Min Cooldown)",
+     "Use: Increases your melee attack power by 35 and size for 30 min. (1 Min Cooldown)",
      "g"
     ],
     [
@@ -104697,7 +104657,7 @@
      "w"
     ],
     [
-     "Use: Drink to gain 25 Agility and Intellect. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to gain 25 Agility and Intellect. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -104745,7 +104705,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Strength and Agility by 18. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Strength and Agility by 18. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -104769,7 +104729,7 @@
      "w"
     ],
     [
-     "Use: Increases spell fire damage by up to 10 for 30 min. (3 Sec Cooldown)",
+     "Use: Increases spell fire damage by up to 10 for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -104793,7 +104753,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your maximum health by 200. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your maximum health by 200. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -104817,7 +104777,7 @@
      "w"
     ],
     [
-     "Use: Increases spell frost damage by up to 15 for 30 min. (3 Sec Cooldown)",
+     "Use: Increases spell frost damage by up to 15 for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -104913,7 +104873,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your maximum health by 400. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your maximum health by 400. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -104961,7 +104921,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Spirit by 18. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Spirit by 18. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105009,7 +104969,7 @@
      "w"
     ],
     [
-     "Use: Increases spell Holy damage by up to 40 for 30 min. (3 Sec Cooldown)",
+     "Use: Increases spell Holy damage by up to 40 for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105033,7 +104993,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Intellect by 10. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Intellect by 10. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105129,7 +105089,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Intellect by 6. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Intellect by 6. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105153,7 +105113,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Spirit by 6. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Spirit by 6. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105217,7 +105177,7 @@
    "q": 1,
    "tt": [
     [
-     "Use: Increases Physical damage by 1 for 30 min. (3 Sec Cooldown)",
+     "Use: Increases Physical damage by 1 for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105265,7 +105225,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Spirit by 3. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Spirit by 3. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105309,7 +105269,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase nature spell damage by up to 40. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase nature spell damage by up to 40. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105357,7 +105317,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Spirit by 25 and chance to critically hit by 2%. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Spirit by 25 and chance to critically hit by 2%. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105381,7 +105341,7 @@
      "w"
     ],
     [
-     "Use: Increases spell shadow damage by up to 40 for 30 min. (3 Sec Cooldown)",
+     "Use: Increases spell shadow damage by up to 40 for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105405,7 +105365,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Spirit by 10. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Spirit by 10. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105429,7 +105389,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Strength by 10. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Strength by 10. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105453,7 +105413,7 @@
      "w"
     ],
     [
-     "Use: Drink to restore 9 health and 10 mana every 5 sec. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to restore 9 health and 10 mana every 5 sec. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105477,7 +105437,7 @@
      "w"
     ],
     [
-     "Use: Increases Intellect by 3 for 30 min. (3 Sec Cooldown)",
+     "Use: Increases Intellect by 3 for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105501,7 +105461,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Strength by 25 and chance to critically hit by 2%. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Strength by 25 and chance to critically hit by 2%. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105525,7 +105485,7 @@
      "w"
     ],
     [
-     "Use: Increases Agility by 25 and chance to get a critical hit by 2%. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Increases Agility by 25 and chance to get a critical hit by 2%. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105549,7 +105509,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Intellect by 25 and chance to critically hit by 2%. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Intellect by 25 and chance to critically hit by 2%. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105573,7 +105533,7 @@
      "w"
     ],
     [
-     "Use: Drink to gain 400 Maximum Health and 500 Armor. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to gain 400 Maximum Health and 500 Armor. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -105621,7 +105581,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase your Spirit by 25 and chance to critically hit by 2%. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase your Spirit by 25 and chance to critically hit by 2%. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -116448,7 +116408,7 @@
      "w"
     ],
     [
-     "Use: Increases resistance to shadow by 10.  If an enemy strikes the imbiber, the attacker has a 30% chance of being inflicted with disease that increases their damage taken by 8 for 3 min.  Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Increases resistance to shadow by 10.  If an enemy strikes the imbiber, the attacker has a 30% chance of being inflicted with disease that increases their damage taken by 8 for 3 min.  Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -119929,7 +119889,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase healing done by spells and effects by up to 40. Lasts 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase healing done by spells and effects by up to 40. Lasts 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -120187,7 +120147,7 @@
      "w"
     ],
     [
-     "Use: Drink to regenerate 20 mana every 5 sec. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to regenerate 20 mana every 5 sec. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -129625,7 +129585,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase spell damage by up to 15. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase spell damage by up to 15. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -129669,7 +129629,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase healing done by spells and effects by up to 20. Lasts 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase healing done by spells and effects by up to 20. Lasts 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -129855,7 +129815,7 @@
      "w"
     ],
     [
-     "Use: Drink to regenerate 6 mana every 5 sec. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to regenerate 6 mana every 5 sec. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -133851,7 +133811,7 @@
    "q": 1,
    "tt": [
     [
-     "Use: Increases spell damage by up to 5 for 30 min. (3 Sec Cooldown)",
+     "Use: Increases spell damage by up to 5 for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -133875,7 +133835,7 @@
      "w"
     ],
     [
-     "Use: Drink to increase healing done by spells and effects by up to 10. Lasts 30 min. (3 Sec Cooldown)",
+     "Use: Drink to increase healing done by spells and effects by up to 10. Lasts 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -133967,7 +133927,7 @@
      "w"
     ],
     [
-     "Use: Drink to regenerate 3 mana every 5 sec. Lasts for 30 min. (3 Sec Cooldown)",
+     "Use: Drink to regenerate 3 mana every 5 sec. Lasts for 1 hour. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -140284,41 +140244,6 @@
    ]
   },
   {
-   "id": 275588,
-   "name": "Pattern: Bileblister Boots",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 18750,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Leatherworking (295)",
-     "w"
-    ],
-    [
-     "Requires Cenarion Circle - Honored",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Bileblister Boots.",
-     "y"
-    ],
-    [
-     "Requires Rugged Leather (15), Enchanted Leather (3), Essence of Air (3), Rune Thread (6)",
-     "w"
-    ],
-    [
-     "18750",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 275586,
    "name": "Pattern: Bileblister Claws",
    "type": "recipe",
@@ -141316,33 +141241,6 @@
     ],
     [
      "7500",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 252878,
-   "name": "Pattern: Blue Suede Pants",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 5000,
-   "q": 2,
-   "tt": [
-    [
-     "Requires Leatherworking (255)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Blue Suede Pants.",
-     "y"
-    ],
-    [
-     "Requires Rugged Leather (14), Rune Thread, Blue Dye (3), Cured Rugged Hide",
-     "w"
-    ],
-    [
-     "5000",
      "s"
     ]
    ]
@@ -152040,37 +151938,6 @@
    ]
   },
   {
-   "id": 254092,
-   "name": "Pattern: Radiant Waistcord",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 1075,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Tailoring (215)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Radiant Waistcord.",
-     "y"
-    ],
-    [
-     "Requires Bolt of Runecloth (4), Heavy Silken Thread (4), Magenta Dye (4), Cerulean Dye (4), Large Radiant Shard (2)",
-     "w"
-    ],
-    [
-     "1075",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 13288,
    "name": "Pattern: Raptor Hide Belt",
    "type": "recipe",
@@ -156211,33 +156078,6 @@
     ],
     [
      "3000",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 252916,
-   "name": "Pattern: Supple Scorpid Bracers",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 4000,
-   "q": 2,
-   "tt": [
-    [
-     "Requires Leatherworking (250)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Supple Scorpid Bracers.",
-     "y"
-    ],
-    [
-     "Requires Rugged Leather (7), Heavy Scorpid Scale (2), Rune Thread",
-     "w"
-    ],
-    [
-     "4000",
      "s"
     ]
    ]
@@ -174769,7 +174609,7 @@
      "y"
     ],
     [
-     "Requires Wintersbite (4), Gromsblood (2), Leaded Vial",
+     "Requires Wintersbite (4), Gromsblood, Leaded Vial",
      "w"
     ],
     [
@@ -174939,7 +174779,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (3), Gromsblood (2), Crystal Vial",
+     "Requires Dreamfoil (3), Gromsblood, Crystal Vial",
      "w"
     ],
     [
@@ -174997,7 +174837,7 @@
      "y"
     ],
     [
-     "Requires Gromsblood (3), Ghost Mushroom, Crystal Vial",
+     "Requires Gromsblood (2), Ghost Mushroom, Crystal Vial",
      "w"
     ],
     [
@@ -175132,7 +174972,7 @@
      "y"
     ],
     [
-     "Requires Sungrass (4), Crystal Vial",
+     "Requires Sungrass (3), Crystal Vial",
      "w"
     ],
     [
@@ -175163,7 +175003,7 @@
      "y"
     ],
     [
-     "Requires Arthas' Tears (3), Purple Lotus (2), Crystal Vial",
+     "Requires Arthas' Tears (2), Purple Lotus (2), Crystal Vial",
      "w"
     ],
     [
@@ -175410,7 +175250,7 @@
      "y"
     ],
     [
-     "Requires Golden Sansam (4), Sungrass (2), Crystal Vial",
+     "Requires Golden Sansam (3), Sungrass, Crystal Vial",
      "w"
     ],
     [
@@ -175468,7 +175308,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (4), Golden Sansam (2), Imbued Vial",
+     "Requires Dreamfoil (3), Golden Sansam (2), Crystal Vial",
      "w"
     ],
     [
@@ -175495,7 +175335,7 @@
      "y"
     ],
     [
-     "Requires Ghost Mushroom (3), Crystal Vial",
+     "Requires Ghost Mushroom (2), Crystal Vial",
      "w"
     ],
     [
@@ -175599,7 +175439,7 @@
      "y"
     ],
     [
-     "Requires Golden Sansam (3), Dreamfoil (2), Crystal Vial",
+     "Requires Golden Sansam (3), Dreamfoil, Crystal Vial",
      "w"
     ],
     [
@@ -175630,7 +175470,7 @@
      "y"
     ],
     [
-     "Requires Gromsblood (3), Blindweed, Crystal Vial",
+     "Requires Gromsblood (2), Blindweed, Crystal Vial",
      "w"
     ],
     [
@@ -175688,7 +175528,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (4), Mountain Silversage (2), Imbued Vial",
+     "Requires Dreamfoil (3), Mountain Silversage (2), Crystal Vial",
      "w"
     ],
     [
@@ -175719,7 +175559,7 @@
      "y"
     ],
     [
-     "Requires Golden Sansam (2), Sungrass (4), Crystal Vial",
+     "Requires Golden Sansam (2), Sungrass (2), Crystal Vial",
      "w"
     ],
     [
@@ -175777,7 +175617,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (3), Gromsblood, Crystal Vial",
+     "Requires Dreamfoil (2), Gromsblood, Crystal Vial",
      "w"
     ],
     [
@@ -175916,7 +175756,7 @@
      "y"
     ],
     [
-     "Requires Icecap (30), Mountain Silversage (10), Black Lotus, Crystal Vial",
+     "Requires Icecap (20), Mountain Silversage (6), Black Lotus, Crystal Vial",
      "w"
     ],
     [
@@ -175943,7 +175783,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (30), Icecap (10), Black Lotus, Crystal Vial",
+     "Requires Dreamfoil (20), Icecap (6), Black Lotus, Crystal Vial",
      "w"
     ],
     [
@@ -176105,7 +175945,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (30), Mountain Silversage (10), Black Lotus, Crystal Vial",
+     "Requires Dreamfoil (20), Mountain Silversage (6), Black Lotus, Crystal Vial",
      "w"
     ],
     [
@@ -176132,7 +175972,7 @@
      "y"
     ],
     [
-     "Requires Gromsblood (30), Stonescale Oil (10), Black Lotus, Crystal Vial",
+     "Requires Gromsblood (20), Stonescale Oil (6), Black Lotus, Crystal Vial",
      "w"
     ],
     [
@@ -176554,7 +176394,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (3), Mountain Silversage, Crystal Vial",
+     "Requires Dreamfoil (2), Mountain Silversage, Crystal Vial",
      "w"
     ],
     [
@@ -176612,7 +176452,7 @@
      "y"
     ],
     [
-     "Requires Arthas' Tears (3), Purple Lotus, Crystal Vial",
+     "Requires Arthas' Tears (2), Purple Lotus, Crystal Vial",
      "w"
     ],
     [
@@ -176786,7 +176626,7 @@
      "y"
     ],
     [
-     "Requires Blindweed (3), Arthas' Tears (2), Crystal Vial",
+     "Requires Blindweed (2), Arthas' Tears, Crystal Vial",
      "w"
     ],
     [
@@ -177733,7 +177573,7 @@
      "y"
     ],
     [
-     "Requires Plaguebloom (3), Blindweed (2), Imbued Vial",
+     "Requires Plaguebloom (2), Blindweed (2), Crystal Vial",
      "w"
     ],
     [
@@ -177764,7 +177604,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (3), Icecap (2), Crystal Vial",
+     "Requires Dreamfoil (2), Icecap, Crystal Vial",
      "w"
     ],
     [
@@ -177795,7 +177635,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (3), Sungrass, Imbued Vial",
+     "Requires Dreamfoil (2), Sungrass, Crystal Vial",
      "w"
     ],
     [
@@ -177853,7 +177693,7 @@
      "y"
     ],
     [
-     "Requires Dreamfoil (2), Mountain Silversage, Imbued Vial",
+     "Requires Dreamfoil (2), Mountain Silversage, Crystal Vial",
      "w"
     ],
     [
@@ -177973,7 +177813,7 @@
      "y"
     ],
     [
-     "Requires Gromsblood (3), Crystal Vial",
+     "Requires Gromsblood (2), Crystal Vial",
      "w"
     ],
     [
@@ -179823,7 +179663,7 @@
      "y"
     ],
     [
-     "Requires Sungrass (2), Blindweed (2), Crystal Vial",
+     "Requires Sungrass, Blindweed, Crystal Vial",
      "w"
     ],
     [
@@ -189973,37 +189813,6 @@
     ],
     [
      "6000",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 264235,
-   "name": "Schematic: Ultralight Goblin Glider",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 1500,
-   "q": 1,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Engineering (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to make an Ultralight Goblin Glider.",
-     "y"
-    ],
-    [
-     "Requires Viridian Dye (2), Azerothium Bar (2), Pristine Scale (8), Thorium Bar (6)",
-     "w"
-    ],
-    [
-     "1500",
      "s"
     ]
    ]
