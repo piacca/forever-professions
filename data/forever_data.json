@@ -63980,55 +63980,6 @@
    ]
   },
   {
-   "id": 54787,
-   "name": "Justicar's Waistguard",
-   "prof": "Blacksmithing",
-   "cat": "Plate Belts",
-   "output": "Justicar's Waistguard",
-   "output_id": 250575,
-   "yield": 1.0,
-   "req": 50,
-   "learn": {
-    "item": "Plans: Justicar's Waistguard",
-    "item_id": 251427,
-    "skill": 250,
-    "profession": "Blacksmithing",
-    "vbuy": 6250,
-    "vsell": 1250,
-    "quality": "Rare"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 16,
-     "item": "Thorium Bar",
-     "id": 12359
-    },
-    {
-     "qty": 4,
-     "item": "Solid Grinding Stone",
-     "id": 7966
-    },
-    {
-     "qty": 6,
-     "item": "Sandpaper",
-     "id": 249432
-    },
-    {
-     "qty": 6,
-     "item": "Sulfuric Acid",
-     "id": 249410
-    },
-    {
-     "qty": 5,
-     "item": "Globe of Water",
-     "id": 7079
-    }
-   ]
-  },
-  {
    "id": 54804,
    "name": "Blessed Plate Belt",
    "prof": "Blacksmithing",
@@ -128705,55 +128656,6 @@
    ]
   },
   {
-   "id": 250575,
-   "name": "Justicar's Waistguard",
-   "type": "product",
-   "class": "Plate",
-   "vbuy": null,
-   "vsell": 13726,
-   "ilvl": 55,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Waist",
-     "w",
-     "Plate"
-    ],
-    [
-     "324 Armor",
-     "w"
-    ],
-    [
-     "+10 Strength",
-     "w"
-    ],
-    [
-     "+13 Stamina",
-     "w"
-    ],
-    [
-     "+16 Spell Power",
-     "g"
-    ],
-    [
-     "Durability 45 / 45",
-     "w"
-    ],
-    [
-     "Requires Level 50",
-     "w"
-    ],
-    [
-     "13726",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 250585,
    "name": "Justicar's Wristguards",
    "type": "product",
@@ -166018,37 +165920,6 @@
     ],
     [
      "1200",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 251427,
-   "name": "Plans: Justicar's Waistguard",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 1250,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (250)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Justicar's Waistguard.",
-     "y"
-    ],
-    [
-     "Requires Thorium Bar (16), Solid Grinding Stone (4), Sandpaper (6), Sulfuric Acid (6), Globe of Water (5)",
-     "w"
-    ],
-    [
-     "1250",
      "s"
     ]
    ]
@@ -209798,6 +209669,7 @@
   "Greaves of Glory",
   "Sabatons of Glory",
   "Ironvine Belt",
+  "Justicar's Waistguard",
   "Gnomish Ham Radio",
   "Serrated Strap",
   "9-60 Battery Pack",
