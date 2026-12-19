@@ -5328,6 +5328,40 @@
    ]
   },
   {
+   "id": 58762,
+   "name": "Azure Stormsewn Shoes",
+   "prof": "Tailoring",
+   "cat": "Shoes",
+   "output": "Azure Stormsewn Shoes",
+   "output_id": 277039,
+   "yield": 1.0,
+   "req": 6,
+   "learn": {
+    "item": "Pattern: Azure Stormsewn Shoes",
+    "item_id": 276975,
+    "skill": 55,
+    "profession": "Tailoring",
+    "vbuy": 1100,
+    "vsell": 275,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 4,
+     "item": "Bolt of Linen Cloth",
+     "id": 2996
+    },
+    {
+     "qty": 3,
+     "item": "Coarse Thread",
+     "id": 2320
+    }
+   ]
+  },
+  {
    "id": 58899,
    "name": "Rime-encrusted Boots",
    "prof": "Tailoring",
@@ -10356,6 +10390,40 @@
    "learn": {
     "item": "Pattern: Cloudy Stormsewn Leggings",
     "item_id": 276950,
+    "skill": 60,
+    "profession": "Tailoring",
+    "vbuy": 1250,
+    "vsell": 312,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 5,
+     "item": "Bolt of Linen Cloth",
+     "id": 2996
+    },
+    {
+     "qty": 2,
+     "item": "Coarse Thread",
+     "id": 2320
+    }
+   ]
+  },
+  {
+   "id": 58761,
+   "name": "Azure Stormsewn Leggings",
+   "prof": "Tailoring",
+   "cat": "Leggings",
+   "output": "Azure Stormsewn Leggings",
+   "output_id": 277038,
+   "yield": 1.0,
+   "req": 7,
+   "learn": {
+    "item": "Pattern: Azure Stormsewn Leggings",
+    "item_id": 276974,
     "skill": 60,
     "profession": "Tailoring",
     "vbuy": 1250,
@@ -15439,6 +15507,130 @@
    ]
   },
   {
+   "id": 13422,
+   "name": "Festival Dress",
+   "prof": "Tailoring",
+   "cat": "Dressed for the Occasion",
+   "output": "Festival Dress",
+   "output_id": 21154,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Pattern: Festival Dress",
+    "item_id": 21722,
+    "skill": 205,
+    "profession": "Tailoring",
+    "vbuy": 5000,
+    "vsell": 1250,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 4,
+     "item": "Bolt of Runecloth",
+     "id": 14048
+    },
+    {
+     "qty": 2,
+     "item": "Firebloom",
+     "id": 4625
+    },
+    {
+     "qty": 2,
+     "item": "Red Dye",
+     "id": 2604
+    },
+    {
+     "qty": 1,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
+   "id": 13423,
+   "name": "Festival Suit",
+   "prof": "Tailoring",
+   "cat": "Dressed for the Occasion",
+   "output": "Festival Suit",
+   "output_id": 21542,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Pattern: Festival Suit",
+    "item_id": 21723,
+    "skill": 205,
+    "profession": "Tailoring",
+    "vbuy": 5000,
+    "vsell": 1250,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 4,
+     "item": "Bolt of Runecloth",
+     "id": 14048
+    },
+    {
+     "qty": 2,
+     "item": "Firebloom",
+     "id": 4625
+    },
+    {
+     "qty": 2,
+     "item": "Red Dye",
+     "id": 2604
+    },
+    {
+     "qty": 1,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
+   "id": 12325,
+   "name": "Gordok Ogre Suit",
+   "prof": "Tailoring",
+   "cat": "Miscellaneous",
+   "output": "Gordok Ogre Suit",
+   "output_id": 18258,
+   "yield": 1.0,
+   "req": 55,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Bolt of Runecloth",
+     "id": 14048
+    },
+    {
+     "qty": 4,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 1,
+     "item": "Ogre Tannin",
+     "id": 18240
+    },
+    {
+     "qty": 1,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
    "id": 13397,
    "name": "Soul Pouch",
    "prof": "Tailoring",
@@ -17844,6 +18036,40 @@
    ]
   },
   {
+   "id": 2499,
+   "name": "Barbecued Buzzard Wing",
+   "prof": "Cooking",
+   "cat": "Intellect Food",
+   "output": "Barbecued Buzzard Wing",
+   "output_id": 4457,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Recipe: Barbecued Buzzard Wing",
+    "item_id": 4609,
+    "skill": 175,
+    "profession": "Cooking",
+    "vbuy": 1000,
+    "vsell": 250,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Buzzard Wing",
+     "id": 3404
+    },
+    {
+     "qty": 1,
+     "item": "Hot Spices",
+     "id": 2692
+    }
+   ]
+  },
+  {
    "id": 3930,
    "name": "Strider Stew",
    "prof": "Cooking",
@@ -18781,6 +19007,142 @@
     },
     {
      "qty": 4,
+     "item": "Mild Spices",
+     "id": 2678
+    }
+   ]
+  },
+  {
+   "id": 54506,
+   "name": "Clam Linguine",
+   "prof": "Cooking",
+   "cat": "Stamina Food",
+   "output": "Clam Linguine",
+   "output_id": 250081,
+   "yield": 1.0,
+   "req": 45,
+   "learn": {
+    "item": "Recipe: Clam Linguine",
+    "item_id": 250189,
+    "skill": 275,
+    "profession": "Cooking",
+    "vbuy": 2000,
+    "vsell": 500,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 3,
+     "item": "Zesty Clam Meat",
+     "id": 7974
+    },
+    {
+     "qty": 4,
+     "item": "Soothing Spices",
+     "id": 3713
+    }
+   ]
+  },
+  {
+   "id": 56881,
+   "name": "Skywall Souffle",
+   "prof": "Cooking",
+   "cat": "Stamina Food",
+   "output": "Skywall Souffle",
+   "output_id": 263509,
+   "yield": 1.0,
+   "req": 5,
+   "learn": {
+    "item": "Recipe: Skywall Souffle",
+    "item_id": 263511,
+    "skill": 25,
+    "profession": "Cooking",
+    "vbuy": 200,
+    "vsell": 50,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Small Egg",
+     "id": 6889
+    },
+    {
+     "qty": 1,
+     "item": "Mild Spices",
+     "id": 2678
+    }
+   ]
+  },
+  {
+   "id": 3929,
+   "name": "Fillet of Frenzy",
+   "prof": "Cooking",
+   "cat": "Fisherman's Delights",
+   "output": "Fillet of Frenzy",
+   "output_id": 5476,
+   "yield": 2.0,
+   "req": 5,
+   "learn": {
+    "item": "Recipe: Fillet of Frenzy",
+    "item_id": 5485,
+    "skill": 50,
+    "profession": "Cooking",
+    "vbuy": 400,
+    "vsell": 100,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Soft Frenzy Flesh",
+     "id": 5468
+    },
+    {
+     "qty": 1,
+     "item": "Mild Spices",
+     "id": 2678
+    }
+   ]
+  },
+  {
+   "id": 4356,
+   "name": "Loch Frenzy Delight",
+   "prof": "Cooking",
+   "cat": "Fisherman's Delights",
+   "output": "Loch Frenzy Delight",
+   "output_id": 6316,
+   "yield": 1.0,
+   "req": 5,
+   "learn": {
+    "item": "Recipe: Loch Frenzy Delight",
+    "item_id": 6329,
+    "skill": 50,
+    "profession": "Cooking",
+    "vbuy": 400,
+    "vsell": 100,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Raw Loch Frenzy",
+     "id": 6317
+    },
+    {
+     "qty": 1,
      "item": "Mild Spices",
      "id": 2678
     }
@@ -22251,6 +22613,40 @@
    ]
   },
   {
+   "id": 4991,
+   "name": "Rugged Leather Pants",
+   "prof": "Leatherworking",
+   "cat": "Leather Legguards",
+   "output": "Rugged Leather Pants",
+   "output_id": 7280,
+   "yield": 1.0,
+   "req": 6,
+   "learn": {
+    "item": "Pattern: Rugged Leather Pants",
+    "item_id": 7288,
+    "skill": 30,
+    "profession": "Leatherworking",
+    "vbuy": 500,
+    "vsell": 125,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 5,
+     "item": "Light Leather",
+     "id": 2318
+    },
+    {
+     "qty": 5,
+     "item": "Coarse Thread",
+     "id": 2320
+    }
+   ]
+  },
+  {
    "id": 4993,
    "name": "Light Leather Pants",
    "prof": "Leatherworking",
@@ -22278,6 +22674,193 @@
      "qty": 1,
      "item": "Fine Thread",
      "id": 2321
+    }
+   ]
+  },
+  {
+   "id": 5049,
+   "name": "Dusky Leather Leggings",
+   "prof": "Leatherworking",
+   "cat": "Leather Legguards",
+   "output": "Dusky Leather Leggings",
+   "output_id": 7373,
+   "yield": 1.0,
+   "req": 28,
+   "learn": {
+    "item": "Pattern: Dusky Leather Leggings",
+    "item_id": 7449,
+    "skill": 140,
+    "profession": "Leatherworking",
+    "vbuy": 2500,
+    "vsell": 625,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 1,
+     "item": "Black Dye",
+     "id": 2325
+    },
+    {
+     "qty": 2,
+     "item": "Fine Thread",
+     "id": 2321
+    }
+   ]
+  },
+  {
+   "id": 5685,
+   "name": "Nightscape Pants",
+   "prof": "Leatherworking",
+   "cat": "Leather Legguards",
+   "output": "Nightscape Pants",
+   "output_id": 8193,
+   "yield": 1.0,
+   "req": 41,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 14,
+     "item": "Thick Leather",
+     "id": 4304
+    },
+    {
+     "qty": 4,
+     "item": "Silken Thread",
+     "id": 4291
+    }
+   ]
+  },
+  {
+   "id": 5692,
+   "name": "Big Voodoo Pants",
+   "prof": "Leatherworking",
+   "cat": "Leather Legguards",
+   "output": "Big Voodoo Pants",
+   "output_id": 8202,
+   "yield": 1.0,
+   "req": 42,
+   "learn": {
+    "item": "Pattern: Big Voodoo Pants",
+    "item_id": 8389,
+    "skill": 215,
+    "profession": "Leatherworking",
+    "vbuy": 5000,
+    "vsell": 1250,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Thick Leather",
+     "id": 4304
+    },
+    {
+     "qty": 6,
+     "item": "Flask of Big Mojo",
+     "id": 8152
+    },
+    {
+     "qty": 2,
+     "item": "Heavy Silken Thread",
+     "id": 8343
+    }
+   ]
+  },
+  {
+   "id": 5698,
+   "name": "Wild Leather Leggings",
+   "prof": "Leatherworking",
+   "cat": "Leather Legguards",
+   "output": "Wild Leather Leggings",
+   "output_id": 8212,
+   "yield": 1.0,
+   "req": 45,
+   "learn": {
+    "item": "Pattern: Wild Leather Leggings",
+    "item_id": 8407,
+    "skill": 225,
+    "profession": "Leatherworking",
+    "vbuy": null,
+    "vsell": null,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 16,
+     "item": "Thick Leather",
+     "id": 4304
+    },
+    {
+     "qty": 2,
+     "item": "Wildvine",
+     "id": 8153
+    },
+    {
+     "qty": 2,
+     "item": "Cured Thick Hide",
+     "id": 8172
+    }
+   ]
+  },
+  {
+   "id": 10766,
+   "name": "Volcanic Leggings",
+   "prof": "Leatherworking",
+   "cat": "Leather Legguards",
+   "output": "Volcanic Leggings",
+   "output_id": 15054,
+   "yield": 1.0,
+   "req": 49,
+   "learn": {
+    "item": "Pattern: Volcanic Leggings",
+    "item_id": 15732,
+    "skill": 245,
+    "profession": "Leatherworking",
+    "vbuy": 14000,
+    "vsell": 3500,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 6,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 1,
+     "item": "Essence of Fire",
+     "id": 7078
+    },
+    {
+     "qty": 1,
+     "item": "Core of Earth",
+     "id": 7075
+    },
+    {
+     "qty": 1,
+     "item": "Rune Thread",
+     "id": 14341
     }
    ]
   },
@@ -24787,6 +25370,89 @@
    ]
   },
   {
+   "id": 2181,
+   "name": "Green Leather Armor",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Green Leather Armor",
+   "output_id": 4255,
+   "yield": 1.0,
+   "req": 26,
+   "learn": {
+    "item": "Pattern: Green Leather Armor",
+    "item_id": 7613,
+    "skill": 130,
+    "profession": "Leatherworking",
+    "vbuy": 2000,
+    "vsell": 500,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 9,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 2,
+     "item": "Green Dye",
+     "id": 2605
+    },
+    {
+     "qty": 4,
+     "item": "Fine Thread",
+     "id": 2321
+    }
+   ]
+  },
+  {
+   "id": 2182,
+   "name": "Guardian Armor",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Guardian Armor",
+   "output_id": 4256,
+   "yield": 1.0,
+   "req": 30,
+   "learn": {
+    "item": "Pattern: Guardian Armor",
+    "item_id": 4299,
+    "skill": 150,
+    "profession": "Leatherworking",
+    "vbuy": 2000,
+    "vsell": 500,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Cured Heavy Hide",
+     "id": 4236
+    },
+    {
+     "qty": 12,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 1,
+     "item": "Shadow Oil",
+     "id": 3824
+    },
+    {
+     "qty": 2,
+     "item": "Fine Thread",
+     "id": 2321
+    }
+   ]
+  },
+  {
    "id": 2502,
    "name": "Raptor Hide Harness",
    "prof": "Leatherworking",
@@ -25146,6 +25812,45 @@
      "qty": 1,
      "item": "Heavy Silken Thread",
      "id": 8343
+    }
+   ]
+  },
+  {
+   "id": 5681,
+   "name": "Wild Leather Vest",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Wild Leather Vest",
+   "output_id": 8211,
+   "yield": 1.0,
+   "req": 40,
+   "learn": {
+    "item": "Pattern: Wild Leather Vest",
+    "item_id": 8404,
+    "skill": 200,
+    "profession": "Leatherworking",
+    "vbuy": null,
+    "vsell": null,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Thick Leather",
+     "id": 4304
+    },
+    {
+     "qty": 2,
+     "item": "Wildvine",
+     "id": 8153
+    },
+    {
+     "qty": 1,
+     "item": "Cured Thick Hide",
+     "id": 8172
     }
    ]
   },
@@ -25942,6 +26647,300 @@
    ]
   },
   {
+   "id": 55085,
+   "name": "Blue Suede Armor",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Blue Suede Armor",
+   "output_id": 252480,
+   "yield": 1.0,
+   "req": 53,
+   "learn": {
+    "item": "Pattern: Blue Suede Armor",
+    "item_id": 252883,
+    "skill": 265,
+    "profession": "Leatherworking",
+    "vbuy": 22000,
+    "vsell": 5500,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 14,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 2,
+     "item": "Cured Rugged Hide",
+     "id": 15407
+    },
+    {
+     "qty": 2,
+     "item": "Rune Thread",
+     "id": 14341
+    },
+    {
+     "qty": 4,
+     "item": "Blue Dye",
+     "id": 6260
+    },
+    {
+     "qty": 6,
+     "item": "Blue Dragonscale",
+     "id": 15415
+    }
+   ]
+  },
+  {
+   "id": 55091,
+   "name": "Tooled Leather Armor",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Tooled Leather Armor",
+   "output_id": 252552,
+   "yield": 1.0,
+   "req": 51,
+   "learn": {
+    "item": "Pattern: Tooled Leather Armor",
+    "item_id": 252877,
+    "skill": 255,
+    "profession": "Leatherworking",
+    "vbuy": 100000,
+    "vsell": 25000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 16,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 1,
+     "item": "Rune Thread",
+     "id": 14341
+    },
+    {
+     "qty": 3,
+     "item": "Orange Dye",
+     "id": 6261
+    },
+    {
+     "qty": 2,
+     "item": "Cured Rugged Hide",
+     "id": 15407
+    },
+    {
+     "qty": 6,
+     "item": "Stonescale Oil",
+     "id": 13423
+    }
+   ]
+  },
+  {
+   "id": 55158,
+   "name": "Wisdom's Leather Tunic",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Wisdom's Leather Tunic",
+   "output_id": 252511,
+   "yield": 1.0,
+   "req": 22,
+   "learn": {
+    "item": "Pattern: Wisdom's Leather Tunic",
+    "item_id": 252810,
+    "skill": 110,
+    "profession": "Leatherworking",
+    "vbuy": 2750,
+    "vsell": 550,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 3,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 6,
+     "item": "Pristine Leather",
+     "id": 249427
+    },
+    {
+     "qty": 3,
+     "item": "Fine Thread",
+     "id": 2321
+    },
+    {
+     "qty": 6,
+     "item": "Small Lustrous Pearl",
+     "id": 5498
+    }
+   ]
+  },
+  {
+   "id": 55159,
+   "name": "Stormrider's Leather Tunic",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Stormrider's Leather Tunic",
+   "output_id": 252510,
+   "yield": 1.0,
+   "req": 22,
+   "learn": {
+    "item": "Pattern: Stormrider's Leather Tunic",
+    "item_id": 252809,
+    "skill": 110,
+    "profession": "Leatherworking",
+    "vbuy": 2750,
+    "vsell": 550,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 3,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 6,
+     "item": "Pristine Leather",
+     "id": 249427
+    },
+    {
+     "qty": 3,
+     "item": "Fine Thread",
+     "id": 2321
+    },
+    {
+     "qty": 1,
+     "item": "Cerulean Dye",
+     "id": 249409
+    }
+   ]
+  },
+  {
+   "id": 55160,
+   "name": "Totemic Leather Tunic",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Totemic Leather Tunic",
+   "output_id": 252451,
+   "yield": 1.0,
+   "req": 22,
+   "learn": {
+    "item": "Pattern: Totemic Leather Tunic",
+    "item_id": 252808,
+    "skill": 110,
+    "profession": "Leatherworking",
+    "vbuy": 2750,
+    "vsell": 550,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 3,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 6,
+     "item": "Pristine Leather",
+     "id": 249427
+    },
+    {
+     "qty": 3,
+     "item": "Fine Thread",
+     "id": 2321
+    },
+    {
+     "qty": 3,
+     "item": "Sulfuric Acid",
+     "id": 249410
+    }
+   ]
+  },
+  {
+   "id": 55161,
+   "name": "Defender's Leather Tunic",
+   "prof": "Leatherworking",
+   "cat": "Leather Chestguards",
+   "output": "Defender's Leather Tunic",
+   "output_id": 252450,
+   "yield": 1.0,
+   "req": 22,
+   "learn": {
+    "item": "Pattern: Defender's Leather Tunic",
+    "item_id": 252807,
+    "skill": 110,
+    "profession": "Leatherworking",
+    "vbuy": 2750,
+    "vsell": 550,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 3,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 6,
+     "item": "Pristine Leather",
+     "id": 249427
+    },
+    {
+     "qty": 3,
+     "item": "Fine Thread",
+     "id": 2321
+    },
+    {
+     "qty": 6,
+     "item": "Elixir of Minor Fortitude",
+     "id": 2458
+    }
+   ]
+  },
+  {
    "id": 55162,
    "name": "Trapper's Leather Tunic",
    "prof": "Leatherworking",
@@ -26600,6 +27599,45 @@
     },
     {
      "qty": 2,
+     "item": "Fine Thread",
+     "id": 2321
+    }
+   ]
+  },
+  {
+   "id": 2180,
+   "name": "Barbaric Gloves",
+   "prof": "Leatherworking",
+   "cat": "Leather Gauntlets",
+   "output": "Barbaric Gloves",
+   "output_id": 4254,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Pattern: Barbaric Gloves",
+    "item_id": 4297,
+    "skill": 125,
+    "profession": "Leatherworking",
+    "vbuy": 2000,
+    "vsell": 500,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 6,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 2,
+     "item": "Large Fang",
+     "id": 5637
+    },
+    {
+     "qty": 1,
      "item": "Fine Thread",
      "id": 2321
     }
@@ -28942,6 +29980,91 @@
    ]
   },
   {
+   "id": 2183,
+   "name": "Green Leather Belt",
+   "prof": "Leatherworking",
+   "cat": "Leather Belts",
+   "output": "Green Leather Belt",
+   "output_id": 4257,
+   "yield": 1.0,
+   "req": 27,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Cured Heavy Hide",
+     "id": 4236
+    },
+    {
+     "qty": 5,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 1,
+     "item": "Fine Thread",
+     "id": 2321
+    },
+    {
+     "qty": 1,
+     "item": "Green Dye",
+     "id": 2605
+    },
+    {
+     "qty": 1,
+     "item": "Iron Buckle",
+     "id": 7071
+    }
+   ]
+  },
+  {
+   "id": 2184,
+   "name": "Guardian Belt",
+   "prof": "Leatherworking",
+   "cat": "Leather Belts",
+   "output": "Guardian Belt",
+   "output_id": 4258,
+   "yield": 1.0,
+   "req": 29,
+   "learn": {
+    "item": "Pattern: Guardian Belt",
+    "item_id": 4298,
+    "skill": 145,
+    "profession": "Leatherworking",
+    "vbuy": 650,
+    "vsell": 162,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Cured Heavy Hide",
+     "id": 4236
+    },
+    {
+     "qty": 4,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 1,
+     "item": "Fine Thread",
+     "id": 2321
+    },
+    {
+     "qty": 1,
+     "item": "Iron Buckle",
+     "id": 7071
+    }
+   ]
+  },
+  {
    "id": 2187,
    "name": "Gem-studded Leather Belt",
    "prof": "Leatherworking",
@@ -29041,6 +30164,45 @@
      "qty": 1,
      "item": "Iron Buckle",
      "id": 7071
+    }
+   ]
+  },
+  {
+   "id": 2500,
+   "name": "Raptor Hide Belt",
+   "prof": "Leatherworking",
+   "cat": "Leather Belts",
+   "output": "Raptor Hide Belt",
+   "output_id": 4456,
+   "yield": 1.0,
+   "req": 28,
+   "learn": {
+    "item": "Pattern: Raptor Hide Belt",
+    "item_id": 13288,
+    "skill": 140,
+    "profession": "Leatherworking",
+    "vbuy": 2500,
+    "vsell": 625,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 4,
+     "item": "Raptor Hide",
+     "id": 4461
+    },
+    {
+     "qty": 4,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 2,
+     "item": "Fine Thread",
+     "id": 2321
     }
    ]
   },
@@ -29488,6 +30650,60 @@
    ]
   },
   {
+   "id": 55092,
+   "name": "Mender's Leather Waistguard",
+   "prof": "Leatherworking",
+   "cat": "Leather Belts",
+   "output": "Mender's Leather Waistguard",
+   "output_id": 252477,
+   "yield": 1.0,
+   "req": 50,
+   "learn": {
+    "item": "Pattern: Mender's Leather Waistguard",
+    "item_id": 252876,
+    "skill": 250,
+    "profession": "Leatherworking",
+    "vbuy": 6250,
+    "vsell": 1250,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 4,
+     "item": "Cured Thick Hide",
+     "id": 8172
+    },
+    {
+     "qty": 10,
+     "item": "Pristine Hide",
+     "id": 249428
+    },
+    {
+     "qty": 2,
+     "item": "Heavy Silken Thread",
+     "id": 8343
+    },
+    {
+     "qty": 8,
+     "item": "Iridescent Pearl",
+     "id": 5500
+    },
+    {
+     "qty": 5,
+     "item": "Pristine Leather",
+     "id": 249427
+    }
+   ]
+  },
+  {
    "id": 55093,
    "name": "Skycaller's Leather Waistguard",
    "prof": "Leatherworking",
@@ -29533,6 +30749,114 @@
      "qty": 3,
      "item": "Elemental Water",
      "id": 7070
+    },
+    {
+     "qty": 5,
+     "item": "Pristine Leather",
+     "id": 249427
+    }
+   ]
+  },
+  {
+   "id": 55094,
+   "name": "Warden's Leather Waistguard",
+   "prof": "Leatherworking",
+   "cat": "Leather Belts",
+   "output": "Warden's Leather Waistguard",
+   "output_id": 252475,
+   "yield": 1.0,
+   "req": 50,
+   "learn": {
+    "item": "Pattern: Warden's Leather Waistguard",
+    "item_id": 252874,
+    "skill": 250,
+    "profession": "Leatherworking",
+    "vbuy": 6250,
+    "vsell": 1250,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 4,
+     "item": "Cured Thick Hide",
+     "id": 8172
+    },
+    {
+     "qty": 10,
+     "item": "Pristine Hide",
+     "id": 249428
+    },
+    {
+     "qty": 2,
+     "item": "Heavy Silken Thread",
+     "id": 8343
+    },
+    {
+     "qty": 3,
+     "item": "Elemental Earth",
+     "id": 7067
+    },
+    {
+     "qty": 5,
+     "item": "Pristine Leather",
+     "id": 249427
+    }
+   ]
+  },
+  {
+   "id": 55095,
+   "name": "Skulker's Leather Waistguard",
+   "prof": "Leatherworking",
+   "cat": "Leather Belts",
+   "output": "Skulker's Leather Waistguard",
+   "output_id": 252474,
+   "yield": 1.0,
+   "req": 50,
+   "learn": {
+    "item": "Pattern: Skulker's Leather Waistguard",
+    "item_id": 252873,
+    "skill": 250,
+    "profession": "Leatherworking",
+    "vbuy": 6250,
+    "vsell": 1250,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 4,
+     "item": "Cured Thick Hide",
+     "id": 8172
+    },
+    {
+     "qty": 10,
+     "item": "Pristine Hide",
+     "id": 249428
+    },
+    {
+     "qty": 2,
+     "item": "Heavy Silken Thread",
+     "id": 8343
+    },
+    {
+     "qty": 8,
+     "item": "Spider's Silk",
+     "id": 3182
     },
     {
      "qty": 5,
@@ -30649,6 +31973,45 @@
    ]
   },
   {
+   "id": 5677,
+   "name": "Wild Leather Shoulders",
+   "prof": "Leatherworking",
+   "cat": "Leather Pauldrons",
+   "output": "Wild Leather Shoulders",
+   "output_id": 8210,
+   "yield": 1.0,
+   "req": 39,
+   "learn": {
+    "item": "Pattern: Wild Leather Shoulders",
+    "item_id": 8403,
+    "skill": 195,
+    "profession": "Leatherworking",
+    "vbuy": null,
+    "vsell": null,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Thick Leather",
+     "id": 4304
+    },
+    {
+     "qty": 1,
+     "item": "Wildvine",
+     "id": 8153
+    },
+    {
+     "qty": 1,
+     "item": "Cured Thick Hide",
+     "id": 8172
+    }
+   ]
+  },
+  {
    "id": 10768,
    "name": "Living Shoulders",
    "prof": "Leatherworking",
@@ -31360,6 +32723,50 @@
      "qty": 2,
      "item": "Pristine Leather",
      "id": 249427
+    }
+   ]
+  },
+  {
+   "id": 58744,
+   "name": "Cloudy Gustwoven Spaulders",
+   "prof": "Leatherworking",
+   "cat": "Leather Pauldrons",
+   "output": "Cloudy Gustwoven Spaulders",
+   "output_id": 277043,
+   "yield": 1.0,
+   "req": 30,
+   "learn": {
+    "item": "Pattern: Cloudy Gustwoven Spaulders",
+    "item_id": 276979,
+    "skill": 175,
+    "profession": "Leatherworking",
+    "vbuy": 100000,
+    "vsell": 25000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 2,
+     "item": "Cured Heavy Hide",
+     "id": 4236
+    },
+    {
+     "qty": 1,
+     "item": "Heavy Silken Thread",
+     "id": 8343
+    },
+    {
+     "qty": 6,
+     "item": "Bleach",
+     "id": 2324
     }
    ]
   },
@@ -33344,6 +34751,45 @@
    ]
   },
   {
+   "id": 55151,
+   "name": "Totemic Leather Helm",
+   "prof": "Leatherworking",
+   "cat": "Leather Helmets",
+   "output": "Totemic Leather Helm",
+   "output_id": 252456,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Pattern: Totemic Leather Helm",
+    "item_id": 252817,
+    "skill": 125,
+    "profession": "Leatherworking",
+    "vbuy": 2000,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 2,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 3,
+     "item": "Sulfuric Acid",
+     "id": 249410
+    }
+   ]
+  },
+  {
    "id": 55152,
    "name": "Defender's Leather Helm",
    "prof": "Leatherworking",
@@ -33379,6 +34825,231 @@
      "qty": 3,
      "item": "Elixir of Minor Fortitude",
      "id": 2458
+    }
+   ]
+  },
+  {
+   "id": 55153,
+   "name": "Trapper's Leather Helm",
+   "prof": "Leatherworking",
+   "cat": "Leather Helmets",
+   "output": "Trapper's Leather Helm",
+   "output_id": 252513,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Pattern: Trapper's Leather Helm",
+    "item_id": 252815,
+    "skill": 125,
+    "profession": "Leatherworking",
+    "vbuy": 2000,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 2,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 3,
+     "item": "Deviate Scale",
+     "id": 6470
+    }
+   ]
+  },
+  {
+   "id": 55154,
+   "name": "Brawler's Leather Helm",
+   "prof": "Leatherworking",
+   "cat": "Leather Helmets",
+   "output": "Brawler's Leather Helm",
+   "output_id": 252512,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Pattern: Brawler's Leather Helm",
+    "item_id": 252814,
+    "skill": 125,
+    "profession": "Leatherworking",
+    "vbuy": 2000,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 2,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 3,
+     "item": "Shadowgem",
+     "id": 1210
+    }
+   ]
+  },
+  {
+   "id": 55165,
+   "name": "Wisdom's Leather Hood",
+   "prof": "Leatherworking",
+   "cat": "Leather Helmets",
+   "output": "Wisdom's Leather Hood",
+   "output_id": 252507,
+   "yield": 1.0,
+   "req": 20,
+   "learn": {
+    "item": "Pattern: Wisdom's Leather Hood",
+    "item_id": 252803,
+    "skill": 100,
+    "profession": "Leatherworking",
+    "vbuy": 2500,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 2,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 4,
+     "item": "Pristine Leather",
+     "id": 249427
+    },
+    {
+     "qty": 2,
+     "item": "Fine Thread",
+     "id": 2321
+    },
+    {
+     "qty": 4,
+     "item": "Small Lustrous Pearl",
+     "id": 5498
+    }
+   ]
+  },
+  {
+   "id": 55166,
+   "name": "Stormrider's Leather Hood",
+   "prof": "Leatherworking",
+   "cat": "Leather Helmets",
+   "output": "Stormrider's Leather Hood",
+   "output_id": 252506,
+   "yield": 1.0,
+   "req": 20,
+   "learn": {
+    "item": "Pattern: Stormrider's Leather Hood",
+    "item_id": 252802,
+    "skill": 100,
+    "profession": "Leatherworking",
+    "vbuy": 2500,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 2,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 4,
+     "item": "Pristine Leather",
+     "id": 249427
+    },
+    {
+     "qty": 2,
+     "item": "Fine Thread",
+     "id": 2321
+    },
+    {
+     "qty": 1,
+     "item": "Cerulean Dye",
+     "id": 249409
+    }
+   ]
+  },
+  {
+   "id": 55167,
+   "name": "Totemic Leather Hood",
+   "prof": "Leatherworking",
+   "cat": "Leather Helmets",
+   "output": "Totemic Leather Hood",
+   "output_id": 252448,
+   "yield": 1.0,
+   "req": 20,
+   "learn": {
+    "item": "Pattern: Totemic Leather Hood",
+    "item_id": 252801,
+    "skill": 100,
+    "profession": "Leatherworking",
+    "vbuy": 2500,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Medium Leather",
+     "id": 2319
+    },
+    {
+     "qty": 2,
+     "item": "Cured Medium Hide",
+     "id": 4233
+    },
+    {
+     "qty": 4,
+     "item": "Pristine Leather",
+     "id": 249427
+    },
+    {
+     "qty": 2,
+     "item": "Fine Thread",
+     "id": 2321
+    },
+    {
+     "qty": 2,
+     "item": "Sulfuric Acid",
+     "id": 249410
     }
    ]
   },
@@ -33526,6 +35197,94 @@
      "qty": 4,
      "item": "Shadowgem",
      "id": 1210
+    }
+   ]
+  },
+  {
+   "id": 58743,
+   "name": "Cloudy Gustwoven Hood",
+   "prof": "Leatherworking",
+   "cat": "Leather Helmets",
+   "output": "Cloudy Gustwoven Hood",
+   "output_id": 277042,
+   "yield": 1.0,
+   "req": 30,
+   "learn": {
+    "item": "Pattern: Cloudy Gustwoven Hood",
+    "item_id": 276978,
+    "skill": 175,
+    "profession": "Leatherworking",
+    "vbuy": 100000,
+    "vsell": 25000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 15,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 3,
+     "item": "Cured Heavy Hide",
+     "id": 4236
+    },
+    {
+     "qty": 1,
+     "item": "Heavy Silken Thread",
+     "id": 8343
+    },
+    {
+     "qty": 8,
+     "item": "Bleach",
+     "id": 2324
+    }
+   ]
+  },
+  {
+   "id": 58745,
+   "name": "Cloudy Windraveled Cover",
+   "prof": "Leatherworking",
+   "cat": "Leather Helmets",
+   "output": "Cloudy Windraveled Cover",
+   "output_id": 277044,
+   "yield": 1.0,
+   "req": 30,
+   "learn": {
+    "item": "Pattern: Cloudy Windraveled Cover",
+    "item_id": 276980,
+    "skill": 175,
+    "profession": "Leatherworking",
+    "vbuy": 100000,
+    "vsell": 25000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 15,
+     "item": "Heavy Leather",
+     "id": 4234
+    },
+    {
+     "qty": 3,
+     "item": "Cured Heavy Hide",
+     "id": 4236
+    },
+    {
+     "qty": 1,
+     "item": "Heavy Silken Thread",
+     "id": 8343
+    },
+    {
+     "qty": 8,
+     "item": "Bleach",
+     "id": 2324
     }
    ]
   },
@@ -36089,6 +37848,45 @@
      "qty": 1,
      "item": "Rune Thread",
      "id": 14341
+    }
+   ]
+  },
+  {
+   "id": 5689,
+   "name": "Tough Scorpid Boots",
+   "prof": "Leatherworking",
+   "cat": "Mail Boots",
+   "output": "Tough Scorpid Boots",
+   "output_id": 8209,
+   "yield": 1.0,
+   "req": 42,
+   "learn": {
+    "item": "Pattern: Tough Scorpid Boots",
+    "item_id": 8399,
+    "skill": 210,
+    "profession": "Leatherworking",
+    "vbuy": 5000,
+    "vsell": 1250,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Thick Leather",
+     "id": 4304
+    },
+    {
+     "qty": 12,
+     "item": "Scorpid Scale",
+     "id": 8154
+    },
+    {
+     "qty": 6,
+     "item": "Silken Thread",
+     "id": 4291
     }
    ]
   },
@@ -40500,6 +42298,100 @@
    ]
   },
   {
+   "id": 7504,
+   "name": "Enchant Cloak - Defense",
+   "prof": "Enchanting",
+   "cat": "Cloak Enchants",
+   "output": null,
+   "output_id": null,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": "Permanently enchant a cloak to give 30 additional armor.",
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Small Glowing Shard",
+     "id": 11138
+    },
+    {
+     "qty": 1,
+     "item": "Soul Dust",
+     "id": 11083
+    }
+   ]
+  },
+  {
+   "id": 7513,
+   "name": "Enchant Cloak - Fire Resistance",
+   "prof": "Enchanting",
+   "cat": "Cloak Enchants",
+   "output": null,
+   "output_id": null,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": "Permanently enchant a cloak to give 12 Fire Resistance.",
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Lesser Mystic Essence",
+     "id": 11134
+    },
+    {
+     "qty": 1,
+     "item": "Elemental Fire",
+     "id": 7068
+    }
+   ]
+  },
+  {
+   "id": 7657,
+   "name": "Enchant Cloak - Greater Defense",
+   "prof": "Enchanting",
+   "cat": "Cloak Enchants",
+   "output": null,
+   "output_id": null,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": "Permanently enchant a cloak to give 60 additional armor.",
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Vision Dust",
+     "id": 11137
+    }
+   ]
+  },
+  {
+   "id": 7658,
+   "name": "Enchant Cloak - Resistance",
+   "prof": "Enchanting",
+   "cat": "Cloak Enchants",
+   "output": null,
+   "output_id": null,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": "Permanently enchant a cloak to give 3 to all resistances.",
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Lesser Nether Essence",
+     "id": 11174
+    }
+   ]
+  },
+  {
    "id": 7667,
    "name": "Enchant Cloak - Lesser Agility",
    "prof": "Enchanting",
@@ -43999,6 +45891,167 @@
      "qty": 2,
      "item": "Lesser Magic Essence",
      "id": 10938
+    }
+   ]
+  },
+  {
+   "id": 8001,
+   "name": "Lesser Mystic Wand",
+   "prof": "Enchanting",
+   "cat": "Wands",
+   "output": "Lesser Mystic Wand",
+   "output_id": 11289,
+   "yield": 1.0,
+   "req": 26,
+   "learn": null,
+   "desc": "Creates a lesser mystic wand.",
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Star Wood",
+     "id": 11291
+    },
+    {
+     "qty": 1,
+     "item": "Lesser Mystic Essence",
+     "id": 11134
+    }
+   ]
+  },
+  {
+   "id": 8002,
+   "name": "Greater Mystic Wand",
+   "prof": "Enchanting",
+   "cat": "Wands",
+   "output": "Greater Mystic Wand",
+   "output_id": 217287,
+   "yield": 1.0,
+   "req": 30,
+   "learn": null,
+   "desc": "Creates a greater mystic wand.",
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Star Wood",
+     "id": 11291
+    },
+    {
+     "qty": 1,
+     "item": "Lesser Mystic Essence",
+     "id": 11134
+    },
+    {
+     "qty": 1,
+     "item": "Vision Dust",
+     "id": 11137
+    }
+   ]
+  },
+  {
+   "id": 54214,
+   "name": "Novice's Practice Wand",
+   "prof": "Enchanting",
+   "cat": "Wands",
+   "output": "Novice's Practice Wand",
+   "output_id": 247789,
+   "yield": 1.0,
+   "req": 1,
+   "learn": null,
+   "desc": "Creates a lesser magic wand.",
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Simple Wood",
+     "id": 4470
+    },
+    {
+     "qty": 1,
+     "item": "Mote of Magic",
+     "id": 247786
+    }
+   ]
+  },
+  {
+   "id": 54413,
+   "name": "Twisted Nether Wand",
+   "prof": "Enchanting",
+   "cat": "Wands",
+   "output": "Twisted Nether Wand",
+   "output_id": 249144,
+   "yield": 1.0,
+   "req": 37,
+   "learn": {
+    "item": "Formula: Twisted Nether Wand",
+    "item_id": 249487,
+    "skill": 185,
+    "profession": "Enchanting",
+    "vbuy": 10000,
+    "vsell": 2000,
+    "quality": "Uncommon"
+   },
+   "desc": "Creates a twisted nether wand.",
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Lesser Nether Essence",
+     "id": 11174
+    },
+    {
+     "qty": 1,
+     "item": "Dream Dust",
+     "id": 11176
+    },
+    {
+     "qty": 1,
+     "item": "Star Wood",
+     "id": 11291
+    }
+   ]
+  },
+  {
+   "id": 54430,
+   "name": "Dreambough Wand",
+   "prof": "Enchanting",
+   "cat": "Wands",
+   "output": "Dreambough Wand",
+   "output_id": 249234,
+   "yield": 1.0,
+   "req": 43,
+   "learn": {
+    "item": "Formula: Dreambough Wand",
+    "item_id": 249512,
+    "skill": 215,
+    "profession": "Enchanting",
+    "vbuy": 10000,
+    "vsell": 2000,
+    "quality": "Uncommon"
+   },
+   "desc": "Creates a dreambough wand.",
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Lesser Nether Essence",
+     "id": 11174
+    },
+    {
+     "qty": 1,
+     "item": "Vision Dust",
+     "id": 11137
+    },
+    {
+     "qty": 1,
+     "item": "Star Wood",
+     "id": 11291
     }
    ]
   },
@@ -47563,6 +49616,212 @@
      "qty": 1,
      "item": "Green Dye",
      "id": 2605
+    }
+   ]
+  },
+  {
+   "id": 1999,
+   "name": "Golden Scale Leggings",
+   "prof": "Blacksmithing",
+   "cat": "Mail Legguards",
+   "output": "Golden Scale Leggings",
+   "output_id": 3843,
+   "yield": 1.0,
+   "req": 29,
+   "learn": {
+    "item": "Plans: Golden Scale Leggings",
+    "item_id": 3872,
+    "skill": 145,
+    "profession": "Blacksmithing",
+    "vbuy": 3200,
+    "vsell": 800,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Iron Bar",
+     "id": 3575
+    },
+    {
+     "qty": 2,
+     "item": "Gold Bar",
+     "id": 3577
+    },
+    {
+     "qty": 1,
+     "item": "Heavy Grinding Stone",
+     "id": 3486
+    }
+   ]
+  },
+  {
+   "id": 5317,
+   "name": "Mithril Plate Pants",
+   "prof": "Blacksmithing",
+   "cat": "Mail Legguards",
+   "output": "Mithril Plate Pants",
+   "output_id": 7920,
+   "yield": 1.0,
+   "req": 40,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Mithril Bar",
+     "id": 3860
+    }
+   ]
+  },
+  {
+   "id": 5327,
+   "name": "Orcish War Leggings",
+   "prof": "Blacksmithing",
+   "cat": "Mail Legguards",
+   "output": "Orcish War Leggings",
+   "output_id": 7929,
+   "yield": 1.0,
+   "req": 40,
+   "learn": {
+    "item": "Plans: Orcish War Leggings",
+    "item_id": 7994,
+    "skill": 205,
+    "profession": "Blacksmithing",
+    "vbuy": 500,
+    "vsell": 100,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Mithril Bar",
+     "id": 3860
+    },
+    {
+     "qty": 1,
+     "item": "Elemental Earth",
+     "id": 7067
+    }
+   ]
+  },
+  {
+   "id": 6637,
+   "name": "Silvered Bronze Leggings",
+   "prof": "Blacksmithing",
+   "cat": "Mail Legguards",
+   "output": "Silvered Bronze Leggings",
+   "output_id": 10423,
+   "yield": 1.0,
+   "req": 26,
+   "learn": {
+    "item": "Plans: Silvered Bronze Leggings",
+    "item_id": 10424,
+    "skill": 130,
+    "profession": "Blacksmithing",
+    "vbuy": 3000,
+    "vsell": 750,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Bronze Bar",
+     "id": 2841
+    },
+    {
+     "qty": 4,
+     "item": "Silver Bar",
+     "id": 2842
+    },
+    {
+     "qty": 2,
+     "item": "Coarse Grinding Stone",
+     "id": 3478
+    }
+   ]
+  },
+  {
+   "id": 9322,
+   "name": "Radiant Leggings",
+   "prof": "Blacksmithing",
+   "cat": "Mail Legguards",
+   "output": "Radiant Leggings",
+   "output_id": 12420,
+   "yield": 1.0,
+   "req": 56,
+   "learn": {
+    "item": "Plans: Radiant Leggings",
+    "item_id": 12713,
+    "skill": 280,
+    "profession": "Blacksmithing",
+    "vbuy": 40000,
+    "vsell": 10000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 20,
+     "item": "Thorium Bar",
+     "id": 12359
+    },
+    {
+     "qty": 4,
+     "item": "Heart of Fire",
+     "id": 7077
+    }
+   ]
+  },
+  {
+   "id": 54696,
+   "name": "Sterling Silver Leggings",
+   "prof": "Blacksmithing",
+   "cat": "Mail Legguards",
+   "output": "Sterling Silver Leggings",
+   "output_id": 250484,
+   "yield": 1.0,
+   "req": 21,
+   "learn": {
+    "item": "Plans: Sterling Silver Leggings",
+    "item_id": 251336,
+    "skill": 105,
+    "profession": "Blacksmithing",
+    "vbuy": 1500,
+    "vsell": 300,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Silver Bar",
+     "id": 2842
+    },
+    {
+     "qty": 3,
+     "item": "Copper Bar",
+     "id": 2840
+    },
+    {
+     "qty": 3,
+     "item": "Coarse Grinding Stone",
+     "id": 3478
     }
    ]
   },
@@ -51606,6 +53865,313 @@
    ]
   },
   {
+   "id": 9451,
+   "name": "Arcanite Champion",
+   "prof": "Blacksmithing",
+   "cat": "Two-Handed Swords",
+   "output": "Arcanite Champion",
+   "output_id": 12790,
+   "yield": 1.0,
+   "req": 58,
+   "learn": {
+    "item": "Plans: Arcanite Champion",
+    "item_id": 12834,
+    "skill": 300,
+    "profession": "Blacksmithing",
+    "vbuy": 80000,
+    "vsell": 20000,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 15,
+     "item": "Arcanite Bar",
+     "id": 12360
+    },
+    {
+     "qty": 8,
+     "item": "Azerothian Diamond",
+     "id": 12800
+    },
+    {
+     "qty": 1,
+     "item": "Righteous Orb",
+     "id": 12811
+    },
+    {
+     "qty": 4,
+     "item": "Large Opal",
+     "id": 12799
+    },
+    {
+     "qty": 8,
+     "item": "Enchanted Leather",
+     "id": 12810
+    },
+    {
+     "qty": 2,
+     "item": "Dense Grinding Stone",
+     "id": 12644
+    }
+   ]
+  },
+  {
+   "id": 54822,
+   "name": "Mithril Claymore",
+   "prof": "Blacksmithing",
+   "cat": "Two-Handed Swords",
+   "output": "Mithril Claymore",
+   "output_id": 250610,
+   "yield": 1.0,
+   "req": 40,
+   "learn": {
+    "item": "Plans: Mithril Claymore",
+    "item_id": 251462,
+    "skill": 195,
+    "profession": "Blacksmithing",
+    "vbuy": 10000,
+    "vsell": 2000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 16,
+     "item": "Mithril Bar",
+     "id": 3860
+    },
+    {
+     "qty": 6,
+     "item": "Gold Bar",
+     "id": 3577
+    },
+    {
+     "qty": 2,
+     "item": "Solid Grinding Stone",
+     "id": 7966
+    },
+    {
+     "qty": 4,
+     "item": "Heavy Leather",
+     "id": 4234
+    }
+   ]
+  },
+  {
+   "id": 1850,
+   "name": "Copper Battle Axe",
+   "prof": "Blacksmithing",
+   "cat": "Two-Handed Axes",
+   "output": "Copper Battle Axe",
+   "output_id": 3488,
+   "yield": 1.0,
+   "req": 8,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Copper Bar",
+     "id": 2840
+    },
+    {
+     "qty": 2,
+     "item": "Weak Flux",
+     "id": 2880
+    },
+    {
+     "qty": 2,
+     "item": "Malachite",
+     "id": 774
+    },
+    {
+     "qty": 2,
+     "item": "Rough Grinding Stone",
+     "id": 3470
+    },
+    {
+     "qty": 2,
+     "item": "Light Leather",
+     "id": 2318
+    }
+   ]
+  },
+  {
+   "id": 1991,
+   "name": "Massive Iron Axe",
+   "prof": "Blacksmithing",
+   "cat": "Two-Handed Axes",
+   "output": "Massive Iron Axe",
+   "output_id": 3855,
+   "yield": 1.0,
+   "req": 32,
+   "learn": {
+    "item": "Plans: Massive Iron Axe",
+    "item_id": 12164,
+    "skill": 160,
+    "profession": "Blacksmithing",
+    "vbuy": 4400,
+    "vsell": 1100,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 14,
+     "item": "Iron Bar",
+     "id": 3575
+    },
+    {
+     "qty": 2,
+     "item": "Strong Flux",
+     "id": 3466
+    },
+    {
+     "qty": 2,
+     "item": "Heavy Grinding Stone",
+     "id": 3486
+    },
+    {
+     "qty": 4,
+     "item": "Gold Bar",
+     "id": 3577
+    },
+    {
+     "qty": 2,
+     "item": "Heavy Leather",
+     "id": 4234
+    }
+   ]
+  },
+  {
+   "id": 1992,
+   "name": "Shadow Crescent Axe",
+   "prof": "Blacksmithing",
+   "cat": "Two-Handed Axes",
+   "output": "Shadow Crescent Axe",
+   "output_id": 3856,
+   "yield": 1.0,
+   "req": 35,
+   "learn": {
+    "item": "Plans: Shadow Crescent Axe",
+    "item_id": 3869,
+    "skill": 175,
+    "profession": "Blacksmithing",
+    "vbuy": 5000,
+    "vsell": 1250,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Steel Bar",
+     "id": 3859
+    },
+    {
+     "qty": 2,
+     "item": "Strong Flux",
+     "id": 3466
+    },
+    {
+     "qty": 3,
+     "item": "Heavy Grinding Stone",
+     "id": 3486
+    },
+    {
+     "qty": 2,
+     "item": "Citrine",
+     "id": 3864
+    },
+    {
+     "qty": 1,
+     "item": "Shadow Oil",
+     "id": 3824
+    },
+    {
+     "qty": 3,
+     "item": "Heavy Leather",
+     "id": 4234
+    }
+   ]
+  },
+  {
+   "id": 5341,
+   "name": "Bronze Battle Axe",
+   "prof": "Blacksmithing",
+   "cat": "Two-Handed Axes",
+   "output": "Bronze Battle Axe",
+   "output_id": 7958,
+   "yield": 1.0,
+   "req": 22,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 14,
+     "item": "Bronze Bar",
+     "id": 2841
+    },
+    {
+     "qty": 1,
+     "item": "Strong Flux",
+     "id": 3466
+    },
+    {
+     "qty": 2,
+     "item": "Medium Leather",
+     "id": 2319
+    }
+   ]
+  },
+  {
+   "id": 8219,
+   "name": "Dark Iron Sunderer",
+   "prof": "Blacksmithing",
+   "cat": "Two-Handed Axes",
+   "output": "Dark Iron Sunderer",
+   "output_id": 11607,
+   "yield": 1.0,
+   "req": 52,
+   "learn": {
+    "item": "Plans: Dark Iron Sunderer",
+    "item_id": 11611,
+    "skill": 250,
+    "profession": "Blacksmithing",
+    "vbuy": 12000,
+    "vsell": 3000,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 26,
+     "item": "Dark Iron Bar",
+     "id": 11371
+    },
+    {
+     "qty": 4,
+     "item": "Heart of Fire",
+     "id": 7077
+    }
+   ]
+  },
+  {
    "id": 9437,
    "name": "Bleakwood Hew",
    "prof": "Blacksmithing",
@@ -54783,6 +57349,45 @@
    ]
   },
   {
+   "id": 58716,
+   "name": "Cloudy Skyforged Pauldrons",
+   "prof": "Blacksmithing",
+   "cat": "Mail Pauldrons",
+   "output": "Cloudy Skyforged Pauldrons",
+   "output_id": 277041,
+   "yield": 1.0,
+   "req": 30,
+   "learn": {
+    "item": "Plans: Cloudy Skyforged Pauldrons",
+    "item_id": 276977,
+    "skill": 175,
+    "profession": "Blacksmithing",
+    "vbuy": 100000,
+    "vsell": 25000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 14,
+     "item": "Iron Bar",
+     "id": 3575
+    },
+    {
+     "qty": 3,
+     "item": "Heavy Grinding Stone",
+     "id": 3486
+    },
+    {
+     "qty": 1,
+     "item": "Small Lustrous Pearl",
+     "id": 5498
+    }
+   ]
+  },
+  {
    "id": 58718,
    "name": "Azure Skyforged Pauldrons",
    "prof": "Blacksmithing",
@@ -55520,6 +58125,162 @@
    ]
   },
   {
+   "id": 54711,
+   "name": "Guard's Chain Helm",
+   "prof": "Blacksmithing",
+   "cat": "Mail Helmets",
+   "output": "Guard's Chain Helm",
+   "output_id": 250499,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Plans: Guard's Chain Helm",
+    "item_id": 251351,
+    "skill": 125,
+    "profession": "Blacksmithing",
+    "vbuy": 2500,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Bronze Bar",
+     "id": 2841
+    },
+    {
+     "qty": 2,
+     "item": "Coarse Grinding Stone",
+     "id": 3478
+    },
+    {
+     "qty": 6,
+     "item": "Shadowgem",
+     "id": 1210
+    }
+   ]
+  },
+  {
+   "id": 54712,
+   "name": "Protector's Chain Helm",
+   "prof": "Blacksmithing",
+   "cat": "Mail Helmets",
+   "output": "Protector's Chain Helm",
+   "output_id": 250500,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Plans: Protector's Chain Helm",
+    "item_id": 251352,
+    "skill": 125,
+    "profession": "Blacksmithing",
+    "vbuy": 2500,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Bronze Bar",
+     "id": 2841
+    },
+    {
+     "qty": 2,
+     "item": "Coarse Grinding Stone",
+     "id": 3478
+    },
+    {
+     "qty": 6,
+     "item": "Tigerseye",
+     "id": 818
+    }
+   ]
+  },
+  {
+   "id": 54713,
+   "name": "Acolyte's Chain Helm",
+   "prof": "Blacksmithing",
+   "cat": "Mail Helmets",
+   "output": "Acolyte's Chain Helm",
+   "output_id": 250501,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Plans: Acolyte's Chain Helm",
+    "item_id": 251353,
+    "skill": 125,
+    "profession": "Blacksmithing",
+    "vbuy": 2500,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Bronze Bar",
+     "id": 2841
+    },
+    {
+     "qty": 2,
+     "item": "Coarse Grinding Stone",
+     "id": 3478
+    },
+    {
+     "qty": 6,
+     "item": "Strange Dust",
+     "id": 10940
+    }
+   ]
+  },
+  {
+   "id": 54714,
+   "name": "Crusader's Chain Helm",
+   "prof": "Blacksmithing",
+   "cat": "Mail Helmets",
+   "output": "Crusader's Chain Helm",
+   "output_id": 250502,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Plans: Crusader's Chain Helm",
+    "item_id": 251354,
+    "skill": 125,
+    "profession": "Blacksmithing",
+    "vbuy": 2500,
+    "vsell": 500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Bronze Bar",
+     "id": 2841
+    },
+    {
+     "qty": 2,
+     "item": "Coarse Grinding Stone",
+     "id": 3478
+    },
+    {
+     "qty": 6,
+     "item": "Lesser Magic Essence",
+     "id": 10938
+    }
+   ]
+  },
+  {
    "id": 54740,
    "name": "Veteran's Silvered Chain Helm",
    "prof": "Blacksmithing",
@@ -55800,6 +58561,45 @@
      "qty": 2,
      "item": "Heavy Grinding Stone",
      "id": 3486
+    }
+   ]
+  },
+  {
+   "id": 58715,
+   "name": "Cloudy Skyforged Helm",
+   "prof": "Blacksmithing",
+   "cat": "Mail Helmets",
+   "output": "Cloudy Skyforged Helm",
+   "output_id": 277040,
+   "yield": 1.0,
+   "req": 30,
+   "learn": {
+    "item": "Plans: Cloudy Skyforged Helm",
+    "item_id": 276976,
+    "skill": 175,
+    "profession": "Blacksmithing",
+    "vbuy": 100000,
+    "vsell": 25000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 18,
+     "item": "Iron Bar",
+     "id": 3575
+    },
+    {
+     "qty": 5,
+     "item": "Heavy Grinding Stone",
+     "id": 3486
+    },
+    {
+     "qty": 1,
+     "item": "Small Lustrous Pearl",
+     "id": 5498
     }
    ]
   },
@@ -58816,6 +61616,190 @@
      "qty": 1,
      "item": "Core of Earth",
      "id": 7075
+    }
+   ]
+  },
+  {
+   "id": 54805,
+   "name": "Blessed Plate Helm",
+   "prof": "Blacksmithing",
+   "cat": "Plate Helmets",
+   "output": "Blessed Plate Helm",
+   "output_id": 250593,
+   "yield": 1.0,
+   "req": 55,
+   "learn": {
+    "item": "Plans: Blessed Plate Helm",
+    "item_id": 251445,
+    "skill": 275,
+    "profession": "Blacksmithing",
+    "vbuy": 25000,
+    "vsell": 5000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 30,
+     "item": "Thorium Bar",
+     "id": 12359
+    },
+    {
+     "qty": 2,
+     "item": "Blue Sapphire",
+     "id": 12361
+    }
+   ]
+  },
+  {
+   "id": 54809,
+   "name": "Enriched Thorium Helm",
+   "prof": "Blacksmithing",
+   "cat": "Plate Helmets",
+   "output": "Enriched Thorium Helm",
+   "output_id": 250597,
+   "yield": 1.0,
+   "req": 58,
+   "learn": {
+    "item": "Plans: Enriched Thorium Helm",
+    "item_id": 251449,
+    "skill": 300,
+    "profession": "Blacksmithing",
+    "vbuy": 7500,
+    "vsell": 1500,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 6,
+     "item": "Legionite Bar",
+     "id": 251290
+    },
+    {
+     "qty": 10,
+     "item": "Heavy Thorium Bar",
+     "id": 251291
+    },
+    {
+     "qty": 6,
+     "item": "Essence of Fire",
+     "id": 7078
+    },
+    {
+     "qty": 3,
+     "item": "Azerothium Bar",
+     "id": 249726
+    }
+   ]
+  },
+  {
+   "id": 54811,
+   "name": "Stalwart Helm",
+   "prof": "Blacksmithing",
+   "cat": "Plate Helmets",
+   "output": "Stalwart Helm",
+   "output_id": 250599,
+   "yield": 1.0,
+   "req": 56,
+   "learn": {
+    "item": "Plans: Stalwart Helm",
+    "item_id": 251451,
+    "skill": 300,
+    "profession": "Blacksmithing",
+    "vbuy": 25000,
+    "vsell": 5000,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Legionite Bar",
+     "id": 251290
+    },
+    {
+     "qty": 80,
+     "item": "Thorium Bar",
+     "id": 12359
+    },
+    {
+     "qty": 10,
+     "item": "Star Ruby",
+     "id": 7910
+    },
+    {
+     "qty": 4,
+     "item": "Azerothian Diamond",
+     "id": 12800
+    },
+    {
+     "qty": 20,
+     "item": "Black Pearl",
+     "id": 7971
+    }
+   ]
+  },
+  {
+   "id": 5328,
+   "name": "Heavy Mithril Breastplate",
+   "prof": "Blacksmithing",
+   "cat": "Plate Chestguards",
+   "output": "Heavy Mithril Breastplate",
+   "output_id": 7930,
+   "yield": 1.0,
+   "req": 41,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 16,
+     "item": "Mithril Bar",
+     "id": 3860
+    }
+   ]
+  },
+  {
+   "id": 5334,
+   "name": "Ornate Mithril Breastplate",
+   "prof": "Blacksmithing",
+   "cat": "Plate Chestguards",
+   "output": "Ornate Mithril Breastplate",
+   "output_id": 7935,
+   "yield": 1.0,
+   "req": 43,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 16,
+     "item": "Mithril Bar",
+     "id": 3860
+    },
+    {
+     "qty": 6,
+     "item": "Truesilver Bar",
+     "id": 6037
+    },
+    {
+     "qty": 1,
+     "item": "Heart of Fire",
+     "id": 7077
+    },
+    {
+     "qty": 1,
+     "item": "Solid Grinding Stone",
+     "id": 7966
     }
    ]
   },
@@ -62526,6 +65510,142 @@
      "qty": 6,
      "item": "Copper Bar",
      "id": 2840
+    }
+   ]
+  },
+  {
+   "id": 6857,
+   "name": "Gold Power Core",
+   "prof": "Engineering",
+   "cat": "Parts",
+   "output": "Gold Power Core",
+   "output_id": 10558,
+   "yield": 3.0,
+   "req": 0,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Gold Bar",
+     "id": 3577
+    }
+   ]
+  },
+  {
+   "id": 6858,
+   "name": "Solid Blasting Powder",
+   "prof": "Engineering",
+   "cat": "Parts",
+   "output": "Solid Blasting Powder",
+   "output_id": 10505,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Solid Stone",
+     "id": 7912
+    }
+   ]
+  },
+  {
+   "id": 6861,
+   "name": "Gyromatic Micro-Adjustor",
+   "prof": "Engineering",
+   "cat": "Parts",
+   "output": "Gyromatic Micro-Adjustor",
+   "output_id": 10498,
+   "yield": 1.0,
+   "req": 1,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 4,
+     "item": "Steel Bar",
+     "id": 3859
+    }
+   ]
+  },
+  {
+   "id": 6862,
+   "name": "Mithril Tube",
+   "prof": "Engineering",
+   "cat": "Parts",
+   "output": "Mithril Tube",
+   "output_id": 10559,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 3,
+     "item": "Mithril Bar",
+     "id": 3860
+    }
+   ]
+  },
+  {
+   "id": 6863,
+   "name": "Unstable Trigger",
+   "prof": "Engineering",
+   "cat": "Parts",
+   "output": "Unstable Trigger",
+   "output_id": 10560,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Mithril Bar",
+     "id": 3860
+    },
+    {
+     "qty": 1,
+     "item": "Mageweave Cloth",
+     "id": 4338
+    },
+    {
+     "qty": 1,
+     "item": "Solid Blasting Powder",
+     "id": 10505
+    }
+   ]
+  },
+  {
+   "id": 6868,
+   "name": "Mithril Casing",
+   "prof": "Engineering",
+   "cat": "Parts",
+   "output": "Mithril Casing",
+   "output_id": 10561,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 3,
+     "item": "Mithril Bar",
+     "id": 3860
     }
    ]
   },
@@ -66267,6 +69387,372 @@
      "qty": 2,
      "item": "Star Ruby",
      "id": 7910
+    }
+   ]
+  },
+  {
+   "id": 7066,
+   "name": "Mobile Alarm",
+   "prof": "Engineering",
+   "cat": "Pets and Guardians",
+   "output": "Mobile Alarm",
+   "output_id": 10719,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Mithril Tube",
+     "id": 10559
+    },
+    {
+     "qty": 1,
+     "item": "Unstable Trigger",
+     "id": 10560
+    },
+    {
+     "qty": 4,
+     "item": "Mithril Bar",
+     "id": 3860
+    }
+   ]
+  },
+  {
+   "id": 8464,
+   "name": "Lil' Smoky",
+   "prof": "Engineering",
+   "cat": "Pets and Guardians",
+   "output": "Lil' Smoky",
+   "output_id": 11826,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Lil' Smoky",
+    "item_id": 11827,
+    "skill": 205,
+    "profession": "Engineering",
+    "vbuy": 2700,
+    "vsell": 675,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Core of Earth",
+     "id": 7075
+    },
+    {
+     "qty": 2,
+     "item": "Gyrochronatom",
+     "id": 4389
+    },
+    {
+     "qty": 1,
+     "item": "Fused Wiring",
+     "id": 7191
+    },
+    {
+     "qty": 2,
+     "item": "Mithril Bar",
+     "id": 3860
+    },
+    {
+     "qty": 1,
+     "item": "Truesilver Bar",
+     "id": 6037
+    }
+   ]
+  },
+  {
+   "id": 8465,
+   "name": "Pet Bombling",
+   "prof": "Engineering",
+   "cat": "Pets and Guardians",
+   "output": "Pet Bombling",
+   "output_id": 11825,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Pet Bombling",
+    "item_id": 11828,
+    "skill": 205,
+    "profession": "Engineering",
+    "vbuy": 2700,
+    "vsell": 675,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Big Iron Bomb",
+     "id": 4394
+    },
+    {
+     "qty": 1,
+     "item": "Heart of Fire",
+     "id": 7077
+    },
+    {
+     "qty": 1,
+     "item": "Fused Wiring",
+     "id": 7191
+    },
+    {
+     "qty": 6,
+     "item": "Mithril Bar",
+     "id": 3860
+    }
+   ]
+  },
+  {
+   "id": 11232,
+   "name": "Lifelike Mechanical Toad",
+   "prof": "Engineering",
+   "cat": "Pets and Guardians",
+   "output": "Lifelike Mechanical Toad",
+   "output_id": 15996,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Lifelike Mechanical Toad",
+    "item_id": 16044,
+    "skill": 265,
+    "profession": "Engineering",
+    "vbuy": 16000,
+    "vsell": 4000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Living Essence",
+     "id": 12803
+    },
+    {
+     "qty": 4,
+     "item": "Thorium Widget",
+     "id": 15994
+    },
+    {
+     "qty": 1,
+     "item": "Gold Power Core",
+     "id": 10558
+    },
+    {
+     "qty": 1,
+     "item": "Rugged Leather",
+     "id": 8170
+    }
+   ]
+  },
+  {
+   "id": 11235,
+   "name": "Masterwork Target Dummy",
+   "prof": "Engineering",
+   "cat": "Pets and Guardians",
+   "output": "Masterwork Target Dummy",
+   "output_id": 16023,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Masterwork Target Dummy",
+    "item_id": 16046,
+    "skill": 275,
+    "profession": "Engineering",
+    "vbuy": 16000,
+    "vsell": 4000,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Mithril Casing",
+     "id": 10561
+    },
+    {
+     "qty": 1,
+     "item": "Thorium Tube",
+     "id": 16000
+    },
+    {
+     "qty": 2,
+     "item": "Thorium Widget",
+     "id": 15994
+    },
+    {
+     "qty": 1,
+     "item": "Truesilver Bar",
+     "id": 6037
+    },
+    {
+     "qty": 2,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 4,
+     "item": "Runecloth",
+     "id": 14047
+    }
+   ]
+  },
+  {
+   "id": 11242,
+   "name": "Arcanite Dragonling",
+   "prof": "Engineering",
+   "cat": "Pets and Guardians",
+   "output": "Arcanite Dragonling",
+   "output_id": 16022,
+   "yield": 1.0,
+   "req": 50,
+   "learn": {
+    "item": "Schematic: Arcanite Dragonling",
+    "item_id": 16054,
+    "skill": 300,
+    "profession": "Engineering",
+    "vbuy": 24000,
+    "vsell": 6000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Mithril Mechanical Dragonling",
+     "id": 10576
+    },
+    {
+     "qty": 8,
+     "item": "Delicate Arcanite Converter",
+     "id": 16006
+    },
+    {
+     "qty": 10,
+     "item": "Enchanted Thorium Bar",
+     "id": 12655
+    },
+    {
+     "qty": 6,
+     "item": "Thorium Widget",
+     "id": 15994
+    },
+    {
+     "qty": 4,
+     "item": "Gold Power Core",
+     "id": 10558
+    },
+    {
+     "qty": 6,
+     "item": "Enchanted Leather",
+     "id": 12810
+    }
+   ]
+  },
+  {
+   "id": 12432,
+   "name": "Alarm-O-Bot",
+   "prof": "Engineering",
+   "cat": "Pets and Guardians",
+   "output": "Gnomish Alarm-O-Bot",
+   "output_id": 18645,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Gnomish Alarm-O-Bot",
+    "item_id": 18654,
+    "skill": 265,
+    "profession": "Engineering",
+    "vbuy": 16000,
+    "vsell": 4000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 4,
+     "item": "Thorium Bar",
+     "id": 12359
+    },
+    {
+     "qty": 2,
+     "item": "Thorium Widget",
+     "id": 15994
+    },
+    {
+     "qty": 4,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 1,
+     "item": "Star Ruby",
+     "id": 7910
+    },
+    {
+     "qty": 1,
+     "item": "Fused Wiring",
+     "id": 7191
+    }
+   ]
+  },
+  {
+   "id": 13381,
+   "name": "Tranquil Mechanical Yeti",
+   "prof": "Engineering",
+   "cat": "Pets and Guardians",
+   "output": "Tranquil Mechanical Yeti",
+   "output_id": 21277,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Cured Rugged Hide",
+     "id": 15407
+    },
+    {
+     "qty": 4,
+     "item": "Thorium Widget",
+     "id": 15994
+    },
+    {
+     "qty": 2,
+     "item": "Globe of Water",
+     "id": 7079
+    },
+    {
+     "qty": 2,
+     "item": "Truesilver Transformer",
+     "id": 18631
+    },
+    {
+     "qty": 1,
+     "item": "Gold Power Core",
+     "id": 10558
     }
    ]
   },
@@ -70029,6 +73515,230 @@
    ]
   },
   {
+   "id": 13436,
+   "name": "Firework Launcher",
+   "prof": "Engineering",
+   "cat": "Fireworks",
+   "output": "Firework Launcher",
+   "output_id": 21569,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Firework Launcher",
+    "item_id": 21738,
+    "skill": 225,
+    "profession": "Engineering",
+    "vbuy": 3500,
+    "vsell": 875,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Inlaid Mithril Cylinder",
+     "id": 9060
+    },
+    {
+     "qty": 2,
+     "item": "Goblin Rocket Fuel",
+     "id": 9061
+    },
+    {
+     "qty": 2,
+     "item": "Unstable Trigger",
+     "id": 10560
+    },
+    {
+     "qty": 1,
+     "item": "Mithril Casing",
+     "id": 10561
+    }
+   ]
+  },
+  {
+   "id": 13437,
+   "name": "Firework Cluster Launcher",
+   "prof": "Engineering",
+   "cat": "Fireworks",
+   "output": "Cluster Launcher",
+   "output_id": 21570,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Cluster Launcher",
+    "item_id": 21737,
+    "skill": 275,
+    "profession": "Engineering",
+    "vbuy": 16000,
+    "vsell": 4000,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 3,
+     "item": "Inlaid Mithril Cylinder",
+     "id": 9060
+    },
+    {
+     "qty": 3,
+     "item": "Goblin Rocket Fuel",
+     "id": 9061
+    },
+    {
+     "qty": 1,
+     "item": "Truesilver Transformer",
+     "id": 18631
+    },
+    {
+     "qty": 1,
+     "item": "Mithril Casing",
+     "id": 10561
+    }
+   ]
+  },
+  {
+   "id": 59502,
+   "name": "Small Purple Rocket",
+   "prof": "Engineering",
+   "cat": "Fireworks",
+   "output": "Small Purple Rocket",
+   "output_id": 21560,
+   "yield": 5.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Small Purple Rocket",
+    "item_id": 286076,
+    "skill": 125,
+    "profession": "Engineering",
+    "vbuy": 700,
+    "vsell": 175,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Coarse Blasting Powder",
+     "id": 4364
+    },
+    {
+     "qty": 1,
+     "item": "Medium Leather",
+     "id": 2319
+    }
+   ]
+  },
+  {
+   "id": 59503,
+   "name": "Small White Rocket",
+   "prof": "Engineering",
+   "cat": "Fireworks",
+   "output": "Small White Rocket",
+   "output_id": 21561,
+   "yield": 5.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Small White Rocket",
+    "item_id": 286077,
+    "skill": 125,
+    "profession": "Engineering",
+    "vbuy": 700,
+    "vsell": 175,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Coarse Blasting Powder",
+     "id": 4364
+    },
+    {
+     "qty": 1,
+     "item": "Medium Leather",
+     "id": 2319
+    }
+   ]
+  },
+  {
+   "id": 59504,
+   "name": "Small Yellow Rocket",
+   "prof": "Engineering",
+   "cat": "Fireworks",
+   "output": "Small Yellow Rocket",
+   "output_id": 21562,
+   "yield": 5.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Small Yellow Rocket",
+    "item_id": 286078,
+    "skill": 125,
+    "profession": "Engineering",
+    "vbuy": 700,
+    "vsell": 175,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Coarse Blasting Powder",
+     "id": 4364
+    },
+    {
+     "qty": 1,
+     "item": "Medium Leather",
+     "id": 2319
+    }
+   ]
+  },
+  {
+   "id": 59505,
+   "name": "Large Purple Rocket",
+   "prof": "Engineering",
+   "cat": "Fireworks",
+   "output": "Large Purple Rocket",
+   "output_id": 21591,
+   "yield": 5.0,
+   "req": 0,
+   "learn": {
+    "item": "Schematic: Large Purple Rocket",
+    "item_id": 286079,
+    "skill": 175,
+    "profession": "Engineering",
+    "vbuy": 1100,
+    "vsell": 275,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Heavy Blasting Powder",
+     "id": 4377
+    },
+    {
+     "qty": 1,
+     "item": "Heavy Leather",
+     "id": 4234
+    }
+   ]
+  },
+  {
    "id": 59506,
    "name": "Large White Rocket",
    "prof": "Engineering",
@@ -70794,6 +74504,178 @@
      "qty": 1,
      "item": "Bruiseweed",
      "id": 2453
+    },
+    {
+     "qty": 1,
+     "item": "Leaded Vial",
+     "id": 3372
+    }
+   ]
+  },
+  {
+   "id": 1819,
+   "name": "Lesser Troll's Blood Elixir",
+   "prof": "Alchemy",
+   "cat": "Elixirs",
+   "output": "Lesser Troll's Blood Elixir",
+   "output_id": 3388,
+   "yield": 1.0,
+   "req": 15,
+   "learn": null,
+   "desc": null,
+   "trainer": {
+    "profession": "Alchemy",
+    "skill": 125,
+    "colors": [
+     125,
+     150,
+     170,
+     190
+    ],
+    "source": "Trainer",
+    "wowhead_spell": 3176,
+    "trainers": [
+     "Rogvar",
+     "Doctor Herbert Halsey",
+     "Yelmak"
+    ]
+   },
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Bruiseweed",
+     "id": 2453
+    },
+    {
+     "qty": 2,
+     "item": "Briarthorn",
+     "id": 2450
+    },
+    {
+     "qty": 1,
+     "item": "Leaded Vial",
+     "id": 3372
+    }
+   ]
+  },
+  {
+   "id": 1820,
+   "name": "Elixir of Lesser Defense",
+   "prof": "Alchemy",
+   "cat": "Elixirs",
+   "output": "Elixir of Lesser Defense",
+   "output_id": 3389,
+   "yield": 1.0,
+   "req": 16,
+   "learn": null,
+   "desc": null,
+   "trainer": {
+    "profession": "Alchemy",
+    "skill": 130,
+    "colors": [
+     130,
+     155,
+     175,
+     195
+    ],
+    "source": "Trainer",
+    "wowhead_spell": 3177,
+    "trainers": [
+     "Rogvar",
+     "Doctor Herbert Halsey",
+     "Yelmak"
+    ]
+   },
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Wild Steelbloom",
+     "id": 3355
+    },
+    {
+     "qty": 1,
+     "item": "Stranglekelp",
+     "id": 3820
+    },
+    {
+     "qty": 1,
+     "item": "Leaded Vial",
+     "id": 3372
+    }
+   ]
+  },
+  {
+   "id": 1821,
+   "name": "Elixir of Lesser Agility",
+   "prof": "Alchemy",
+   "cat": "Elixirs",
+   "output": "Elixir of Lesser Agility",
+   "output_id": 3390,
+   "yield": 1.0,
+   "req": 18,
+   "learn": {
+    "item": "Recipe: Elixir of Lesser Agility",
+    "item_id": 3396,
+    "skill": 140,
+    "profession": "Alchemy",
+    "vbuy": 1000,
+    "vsell": 250,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Wild Steelbloom",
+     "id": 3355
+    },
+    {
+     "qty": 1,
+     "item": "Swiftthistle",
+     "id": 2452
+    },
+    {
+     "qty": 1,
+     "item": "Leaded Vial",
+     "id": 3372
+    }
+   ]
+  },
+  {
+   "id": 1822,
+   "name": "Elixir of Ogre Strength",
+   "prof": "Alchemy",
+   "cat": "Elixirs",
+   "output": "Elixir of Ogre Strength",
+   "output_id": 3391,
+   "yield": 1.0,
+   "req": 20,
+   "learn": {
+    "item": "Recipe: Elixir of Ogre's Strength",
+    "item_id": 6211,
+    "skill": 150,
+    "profession": "Alchemy",
+    "vbuy": 1800,
+    "vsell": 450,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Earthroot",
+     "id": 2449
+    },
+    {
+     "qty": 1,
+     "item": "Kingsblood",
+     "id": 3356
     },
     {
      "qty": 1,
@@ -73903,6 +77785,201 @@
      "qty": 1,
      "item": "Mithril Ore",
      "id": 3858
+    },
+    {
+     "qty": 1,
+     "item": "Goldthorn",
+     "id": 3821
+    },
+    {
+     "qty": 1,
+     "item": "Leaded Vial",
+     "id": 3372
+    }
+   ]
+  },
+  {
+   "id": 4004,
+   "name": "Free Action Potion",
+   "prof": "Alchemy",
+   "cat": "Potions",
+   "output": "Free Action Potion",
+   "output_id": 5634,
+   "yield": 1.0,
+   "req": 20,
+   "learn": {
+    "item": "Recipe: Free Action Potion",
+    "item_id": 5642,
+    "skill": 150,
+    "profession": "Alchemy",
+    "vbuy": 1800,
+    "vsell": 450,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Blackmouth Oil",
+     "id": 6370
+    },
+    {
+     "qty": 1,
+     "item": "Stranglekelp",
+     "id": 3820
+    },
+    {
+     "qty": 1,
+     "item": "Leaded Vial",
+     "id": 3372
+    }
+   ]
+  },
+  {
+   "id": 4006,
+   "name": "Great Rage Potion",
+   "prof": "Alchemy",
+   "cat": "Potions",
+   "output": "Great Rage Potion",
+   "output_id": 5633,
+   "yield": 1.0,
+   "req": 25,
+   "learn": {
+    "item": "Recipe: Great Rage Potion",
+    "item_id": 5643,
+    "skill": 175,
+    "profession": "Alchemy",
+    "vbuy": 2000,
+    "vsell": 500,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Large Fang",
+     "id": 5637
+    },
+    {
+     "qty": 1,
+     "item": "Kingsblood",
+     "id": 3356
+    },
+    {
+     "qty": 1,
+     "item": "Leaded Vial",
+     "id": 3372
+    }
+   ]
+  },
+  {
+   "id": 4007,
+   "name": "Rage Potion",
+   "prof": "Alchemy",
+   "cat": "Potions",
+   "output": "Rage Potion",
+   "output_id": 5631,
+   "yield": 1.0,
+   "req": 4,
+   "learn": {
+    "item": "Recipe: Rage Potion",
+    "item_id": 5640,
+    "skill": 60,
+    "profession": "Alchemy",
+    "vbuy": 100,
+    "vsell": 25,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Sharp Claw",
+     "id": 5635
+    },
+    {
+     "qty": 1,
+     "item": "Briarthorn",
+     "id": 2450
+    },
+    {
+     "qty": 1,
+     "item": "Empty Vial",
+     "id": 3371
+    }
+   ]
+  },
+  {
+   "id": 4209,
+   "name": "Fire Protection Potion",
+   "prof": "Alchemy",
+   "cat": "Potions",
+   "output": "Fire Protection Potion",
+   "output_id": 6049,
+   "yield": 1.0,
+   "req": 23,
+   "learn": {
+    "item": "Recipe: Fire Protection Potion",
+    "item_id": 6055,
+    "skill": 165,
+    "profession": "Alchemy",
+    "vbuy": 1500,
+    "vsell": 375,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Small Flame Sac",
+     "id": 4402
+    },
+    {
+     "qty": 1,
+     "item": "Fire Oil",
+     "id": 6371
+    },
+    {
+     "qty": 1,
+     "item": "Leaded Vial",
+     "id": 3372
+    }
+   ]
+  },
+  {
+   "id": 4210,
+   "name": "Frost Protection Potion",
+   "prof": "Alchemy",
+   "cat": "Potions",
+   "output": "Frost Protection Potion",
+   "output_id": 6050,
+   "yield": 1.0,
+   "req": 28,
+   "learn": {
+    "item": "Recipe: Frost Protection Potion",
+    "item_id": 6056,
+    "skill": 190,
+    "profession": "Alchemy",
+    "vbuy": 2000,
+    "vsell": 500,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Wintersbite",
+     "id": 3819
     },
     {
      "qty": 1,
@@ -77780,6 +81857,56 @@
    ]
   },
   {
+   "id": 4414,
+   "name": "Silk Bandage",
+   "prof": "First Aid",
+   "cat": "Bandages",
+   "output": "Silk Bandage",
+   "output_id": 6450,
+   "yield": 1.0,
+   "req": 0,
+   "learn": null,
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Silk Cloth",
+     "id": 4306
+    }
+   ]
+  },
+  {
+   "id": 4415,
+   "name": "Heavy Silk Bandage",
+   "prof": "First Aid",
+   "cat": "Bandages",
+   "output": "Heavy Silk Bandage",
+   "output_id": 6451,
+   "yield": 1.0,
+   "req": 0,
+   "learn": {
+    "item": "Manual: Heavy Silk Bandage",
+    "item_id": 16112,
+    "skill": 180,
+    "profession": "First Aid",
+    "vbuy": 2200,
+    "vsell": 550,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Silk Cloth",
+     "id": 4306
+    }
+   ]
+  },
+  {
    "id": 5767,
    "name": "Mageweave Bandage",
    "prof": "First Aid",
@@ -78728,6 +82855,55 @@
    ]
   },
   {
+   "id": 250501,
+   "name": "Acolyte's Chain Helm",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 1262,
+   "ilvl": 30,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Mail"
+    ],
+    [
+     "177 Armor",
+     "w"
+    ],
+    [
+     "+11 Stamina",
+     "w"
+    ],
+    [
+     "+8 Spell Damage",
+     "g"
+    ],
+    [
+     "+25 Spell Healing",
+     "g"
+    ],
+    [
+     "Durability 70 / 70",
+     "w"
+    ],
+    [
+     "Requires Level 25",
+     "w"
+    ],
+    [
+     "1262",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250496,
    "name": "Acolyte's Chain Leggings",
    "type": "product",
@@ -79507,6 +83683,93 @@
     ],
     [
      "26186",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 12790,
+   "name": "Arcanite Champion",
+   "type": "product",
+   "class": "Sword",
+   "vbuy": null,
+   "vsell": 74619,
+   "ilvl": 63,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Two-Hand",
+     "w",
+     "Sword"
+    ],
+    [
+     "146 - 220 Damage",
+     "w",
+     "Speed 3.40"
+    ],
+    [
+     "(53.8 damage per second)",
+     "w"
+    ],
+    [
+     "Durability 100 / 100",
+     "w"
+    ],
+    [
+     "Requires Level 58",
+     "w"
+    ],
+    [
+     "Chance on hit: Heal yourself for 270 to 450 and increase your Strength by 120 for 30 sec.",
+     "g"
+    ],
+    [
+     "74619",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 16022,
+   "name": "Arcanite Dragonling",
+   "type": "product",
+   "class": "Miscellaneous",
+   "vbuy": null,
+   "vsell": 40000,
+   "ilvl": 60,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Unique-Equipped",
+     "w"
+    ],
+    [
+     "Trinket",
+     "w",
+     ""
+    ],
+    [
+     "Requires Level 50",
+     "w"
+    ],
+    [
+     "Requires Engineering (300)",
+     "w"
+    ],
+    [
+     "Use: Activates your Arcanite Dragonling to fight for you for 1 min. (1 Hr Cooldown)",
+     "g"
+    ],
+    [
+     "40000",
      "s"
     ]
    ]
@@ -80951,6 +85214,80 @@
    ]
   },
   {
+   "id": 277038,
+   "name": "Azure Stormsewn Leggings",
+   "type": "product",
+   "class": "Cloth",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 12,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Cloth"
+    ],
+    [
+     "20 Armor",
+     "w"
+    ],
+    [
+     "+2 Stamina",
+     "w"
+    ],
+    [
+     "Durability 35 / 35",
+     "w"
+    ],
+    [
+     "Requires Level 7",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 277039,
+   "name": "Azure Stormsewn Shoes",
+   "type": "product",
+   "class": "Cloth",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 11,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Feet",
+     "w",
+     "Cloth"
+    ],
+    [
+     "14 Armor",
+     "w"
+    ],
+    [
+     "+1 Spirit",
+     "g"
+    ],
+    [
+     "Durability 25 / 25",
+     "w"
+    ],
+    [
+     "Requires Level 6",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 277034,
    "name": "Azure Stormsewn Vest",
    "type": "product",
@@ -81460,6 +85797,55 @@
    ]
   },
   {
+   "id": 4254,
+   "name": "Barbaric Gloves",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 1071,
+   "ilvl": 30,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Hands",
+     "w",
+     "Leather"
+    ],
+    [
+     "58 Armor",
+     "w"
+    ],
+    [
+     "+4 Agility",
+     "w"
+    ],
+    [
+     "+4 Strength",
+     "w"
+    ],
+    [
+     "+5 Stamina",
+     "w"
+    ],
+    [
+     "Durability 30 / 30",
+     "w"
+    ],
+    [
+     "Requires Level 25",
+     "w"
+    ],
+    [
+     "1071",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 5739,
    "name": "Barbaric Harness",
    "type": "product",
@@ -81864,6 +86250,30 @@
     ],
     [
      "2609",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 4457,
+   "name": "Barbecued Buzzard Wing",
+   "type": "product",
+   "class": "Food & Drink",
+   "vbuy": null,
+   "vsell": 300,
+   "ilvl": 35,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 25",
+     "w"
+    ],
+    [
+     "Use: Restores 1,054 health over 27 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 10 Intellect for 15 min. Additionally, experience gained from kills is increased by 5%. (1 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "300",
      "s"
     ]
    ]
@@ -82396,6 +86806,51 @@
     ],
     [
      "5350",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 8202,
+   "name": "Big Voodoo Pants",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 9022,
+   "ilvl": 47,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Leather"
+    ],
+    [
+     "110 Armor",
+     "w"
+    ],
+    [
+     "+10 Intellect",
+     "w"
+    ],
+    [
+     "+15 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 65 / 65",
+     "w"
+    ],
+    [
+     "Requires Level 42",
+     "w"
+    ],
+    [
+     "9022",
      "s"
     ]
    ]
@@ -84378,6 +88833,59 @@
    ]
   },
   {
+   "id": 250593,
+   "name": "Blessed Plate Helm",
+   "type": "product",
+   "class": "Plate",
+   "vbuy": null,
+   "vsell": 22196,
+   "ilvl": 60,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Plate"
+    ],
+    [
+     "463 Armor",
+     "w"
+    ],
+    [
+     "+11 Strength",
+     "w"
+    ],
+    [
+     "+7 Stamina",
+     "w"
+    ],
+    [
+     "+23 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 70 / 70",
+     "w"
+    ],
+    [
+     "Requires Level 55",
+     "w"
+    ],
+    [
+     "Blessed Plate (0/8)",
+     "y"
+    ],
+    [
+     "22196",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250591,
    "name": "Blessed Plate Leggings",
    "type": "product",
@@ -85715,6 +90223,51 @@
     [
      "7000",
      "s"
+    ]
+   ]
+  },
+  {
+   "id": 252480,
+   "name": "Blue Suede Armor",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 58,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "150 Armor",
+     "w"
+    ],
+    [
+     "+8 Agility",
+     "w"
+    ],
+    [
+     "+16 Strength",
+     "w"
+    ],
+    [
+     "+12 Stamina",
+     "w"
+    ],
+    [
+     "Durability 85 / 85",
+     "w"
+    ],
+    [
+     "Requires Level 53",
+     "w"
     ]
    ]
   },
@@ -87307,6 +91860,51 @@
    ]
   },
   {
+   "id": 252512,
+   "name": "Brawler's Leather Helm",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 1008,
+   "ilvl": 30,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Leather"
+    ],
+    [
+     "84 Armor",
+     "w"
+    ],
+    [
+     "+10 Agility",
+     "w"
+    ],
+    [
+     "+13 Stamina",
+     "w"
+    ],
+    [
+     "Durability 60 / 60",
+     "w"
+    ],
+    [
+     "Requires Level 25",
+     "w"
+    ],
+    [
+     "1008",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 252504,
    "name": "Brawler's Leather Hood",
    "type": "product",
@@ -88105,6 +92703,52 @@
    "tt": [
     [
      "50",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 7958,
+   "name": "Bronze Battle Axe",
+   "type": "product",
+   "class": "Axe",
+   "vbuy": null,
+   "vsell": 2435,
+   "ilvl": 27,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Two-Hand",
+     "w",
+     "Axe"
+    ],
+    [
+     "48 - 73 Damage",
+     "w",
+     "Speed 3.30"
+    ],
+    [
+     "(18.3 damage per second)",
+     "w"
+    ],
+    [
+     "+10 Strength",
+     "w"
+    ],
+    [
+     "Durability 80 / 80",
+     "w"
+    ],
+    [
+     "Requires Level 22",
+     "w"
+    ],
+    [
+     "2435",
      "s"
     ]
    ]
@@ -90123,6 +94767,30 @@
    ]
   },
   {
+   "id": 250081,
+   "name": "Clam Linguine",
+   "type": "product",
+   "class": "Food & Drink",
+   "vbuy": null,
+   "vsell": 10,
+   "ilvl": 55,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 45",
+     "w"
+    ],
+    [
+     "Use: Restores 2,584 health over 30 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 20 Stamina for 15 min. Additionally, experience gained from kills is increased by 5%. (1 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "10",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 5503,
    "name": "Clam Meat",
    "type": "reagent",
@@ -90552,6 +95220,88 @@
    ]
   },
   {
+   "id": 277042,
+   "name": "Cloudy Gustwoven Hood",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 35,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Leather"
+    ],
+    [
+     "83 Armor",
+     "w"
+    ],
+    [
+     "+9 Strength",
+     "w"
+    ],
+    [
+     "+9 Stamina",
+     "w"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 30",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 277043,
+   "name": "Cloudy Gustwoven Spaulders",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 35,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Shoulder",
+     "w",
+     "Leather"
+    ],
+    [
+     "76 Armor",
+     "w"
+    ],
+    [
+     "+7 Agility",
+     "w"
+    ],
+    [
+     "+7 Stamina",
+     "w"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 30",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 277002,
    "name": "Cloudy Gustwoven Trousers",
    "type": "product",
@@ -90737,6 +95487,47 @@
    ]
   },
   {
+   "id": 277040,
+   "name": "Cloudy Skyforged Helm",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 35,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Mail"
+    ],
+    [
+     "173 Armor",
+     "w"
+    ],
+    [
+     "+9 Strength",
+     "w"
+    ],
+    [
+     "+9 Stamina",
+     "w"
+    ],
+    [
+     "Durability 60 / 60",
+     "w"
+    ],
+    [
+     "Requires Level 30",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 276996,
    "name": "Cloudy Skyforged Legguards",
    "type": "product",
@@ -90769,6 +95560,47 @@
     ],
     [
      "Requires Level 7",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 277041,
+   "name": "Cloudy Skyforged Pauldrons",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 35,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Shoulder",
+     "w",
+     "Mail"
+    ],
+    [
+     "160 Armor",
+     "w"
+    ],
+    [
+     "+7 Agility",
+     "w"
+    ],
+    [
+     "+7 Stamina",
+     "w"
+    ],
+    [
+     "Durability 60 / 60",
+     "w"
+    ],
+    [
+     "Requires Level 30",
      "w"
     ]
    ]
@@ -91152,6 +95984,47 @@
    ]
   },
   {
+   "id": 277044,
+   "name": "Cloudy Windraveled Cover",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 35,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Leather"
+    ],
+    [
+     "83 Armor",
+     "w"
+    ],
+    [
+     "+9 Intellect",
+     "w"
+    ],
+    [
+     "+9 Stamina",
+     "w"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 30",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 277045,
    "name": "Cloudy Windraveled Drapes",
    "type": "product",
@@ -91374,6 +96247,22 @@
     [
      "Requires Level 5",
      "w"
+    ]
+   ]
+  },
+  {
+   "id": 21570,
+   "name": "Cluster Launcher",
+   "type": "product",
+   "class": "Holiday",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Place on the ground to launch cluster rockets.  Lasts 30 minutes.",
+     "g"
     ]
    ]
   },
@@ -91956,6 +96845,52 @@
    "tt": [
     [
      "10",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 3488,
+   "name": "Copper Battle Axe",
+   "type": "product",
+   "class": "Axe",
+   "vbuy": null,
+   "vsell": 480,
+   "ilvl": 13,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Two-Hand",
+     "w",
+     "Axe"
+    ],
+    [
+     "25 - 38 Damage",
+     "w",
+     "Speed 3.50"
+    ],
+    [
+     "(9.0 damage per second)",
+     "w"
+    ],
+    [
+     "+3 Stamina",
+     "w"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 8",
+     "w"
+    ],
+    [
+     "480",
      "s"
     ]
    ]
@@ -93538,6 +98473,51 @@
    ]
   },
   {
+   "id": 250502,
+   "name": "Crusader's Chain Helm",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 1274,
+   "ilvl": 30,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Mail"
+    ],
+    [
+     "177 Armor",
+     "w"
+    ],
+    [
+     "+11 Strength",
+     "w"
+    ],
+    [
+     "+14 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 70 / 70",
+     "w"
+    ],
+    [
+     "Requires Level 25",
+     "w"
+    ],
+    [
+     "1274",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250497,
    "name": "Crusader's Chain Leggings",
    "type": "product",
@@ -94614,6 +99594,52 @@
     ],
     [
      "10776",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 11607,
+   "name": "Dark Iron Sunderer",
+   "type": "product",
+   "class": "Axe",
+   "vbuy": null,
+   "vsell": 51225,
+   "ilvl": 57,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Two-Hand",
+     "w",
+     "Axe"
+    ],
+    [
+     "101 - 153 Damage",
+     "w",
+     "Speed 2.60"
+    ],
+    [
+     "(48.8 damage per second)",
+     "w"
+    ],
+    [
+     "Durability 100 / 100",
+     "w"
+    ],
+    [
+     "Requires Level 52",
+     "w"
+    ],
+    [
+     "Chance on hit: Reduces targets armor by 300 for 20 sec.",
+     "g"
+    ],
+    [
+     "51225",
      "s"
     ]
    ]
@@ -96131,6 +101157,55 @@
    ]
   },
   {
+   "id": 252450,
+   "name": "Defender's Leather Tunic",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 27,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "98 Armor",
+     "w"
+    ],
+    [
+     "+6 Agility",
+     "w"
+    ],
+    [
+     "+6 Strength",
+     "w"
+    ],
+    [
+     "+8 Stamina",
+     "w"
+    ],
+    [
+     "+51 Bonus Armor",
+     "g"
+    ],
+    [
+     "Durability 95 / 95",
+     "w"
+    ],
+    [
+     "Requires Level 22",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 16006,
    "name": "Delicate Arcanite Converter",
    "type": "product",
@@ -97366,6 +102441,52 @@
    ]
   },
   {
+   "id": 249234,
+   "name": "Dreambough Wand",
+   "type": "product",
+   "class": "Wand",
+   "vbuy": null,
+   "vsell": 1500,
+   "ilvl": 48,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Ranged",
+     "w",
+     "Wand"
+    ],
+    [
+     "49 - 92 Nature Damage",
+     "w",
+     "Speed 1.80"
+    ],
+    [
+     "(39.2 damage per second)",
+     "w"
+    ],
+    [
+     "+7 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 55 / 55",
+     "w"
+    ],
+    [
+     "Requires Level 43",
+     "w"
+    ],
+    [
+     "1500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 13463,
    "name": "Dreamfoil",
    "type": "herb",
@@ -97867,6 +102988,47 @@
     ],
     [
      "3760",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 7373,
+   "name": "Dusky Leather Leggings",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 3097,
+   "ilvl": 33,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Leather"
+    ],
+    [
+     "86 Armor",
+     "w"
+    ],
+    [
+     "+13 Agility",
+     "w"
+    ],
+    [
+     "Durability 65 / 65",
+     "w"
+    ],
+    [
+     "Requires Level 28",
+     "w"
+    ],
+    [
+     "3097",
      "s"
     ]
    ]
@@ -99881,6 +105043,54 @@
    ]
   },
   {
+   "id": 3390,
+   "name": "Elixir of Lesser Agility",
+   "type": "product",
+   "class": "Elixirs",
+   "vbuy": null,
+   "vsell": 35,
+   "ilvl": 28,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 18",
+     "w"
+    ],
+    [
+     "Use: Increases Agility by 8 for 1 hour. (3 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "35",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 3389,
+   "name": "Elixir of Lesser Defense",
+   "type": "product",
+   "class": "Elixirs",
+   "vbuy": null,
+   "vsell": 40,
+   "ilvl": 26,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 16",
+     "w"
+    ],
+    [
+     "Use: Increases armor by 150 for 1 hour. (3 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "40",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 3825,
    "name": "Elixir of Lesser Fortitude",
    "type": "product",
@@ -100104,6 +105314,30 @@
     ],
     [
      "125",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 3391,
+   "name": "Elixir of Ogre Strength",
+   "type": "product",
+   "class": "Elixirs",
+   "vbuy": null,
+   "vsell": 20,
+   "ilvl": 30,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 20",
+     "w"
+    ],
+    [
+     "Use: Increases Strength by 8 for 1 hour. (3 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "20",
      "s"
     ]
    ]
@@ -101074,6 +106308,55 @@
    ]
   },
   {
+   "id": 250597,
+   "name": "Enriched Thorium Helm",
+   "type": "product",
+   "class": "Plate",
+   "vbuy": null,
+   "vsell": 31277,
+   "ilvl": 63,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Plate"
+    ],
+    [
+     "534 Armor",
+     "w"
+    ],
+    [
+     "+21 Stamina",
+     "w"
+    ],
+    [
+     "+8 Defense",
+     "g"
+    ],
+    [
+     "+23 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 80 / 80",
+     "w"
+    ],
+    [
+     "Requires Level 58",
+     "w"
+    ],
+    [
+     "31277",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250596,
    "name": "Enriched Thorium Leggings",
    "type": "product",
@@ -102015,6 +107298,48 @@
     [
      "Use: Places a fermenter that allows the creation of certain reagents, and provides all of the benefits of a Mana Well. Requires a Campfire nearby.\r\n\r\nMay be placed over a Mana Well to replace it. All camping features share a cooldown of 1 hour. (1 Hr Cooldown)",
      "g"
+    ]
+   ]
+  },
+  {
+   "id": 21154,
+   "name": "Festival Dress",
+   "type": "product",
+   "class": "Cosmetic",
+   "vbuy": null,
+   "vsell": 1,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Chest",
+     "w",
+     ""
+    ],
+    [
+     "1",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 21542,
+   "name": "Festival Suit",
+   "type": "product",
+   "class": "Cosmetic",
+   "vbuy": null,
+   "vsell": 1,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Chest",
+     "w",
+     ""
+    ],
+    [
+     "1",
+     "s"
     ]
    ]
   },
@@ -103474,6 +108799,30 @@
    ]
   },
   {
+   "id": 5476,
+   "name": "Fillet of Frenzy",
+   "type": "product",
+   "class": "Food & Drink",
+   "vbuy": null,
+   "vsell": 3,
+   "ilvl": 15,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 5",
+     "w"
+    ],
+    [
+     "Use: Restores 294 health over 21 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 5 Fishing Skill for 15 min. Additionally, experience gained from kills is increased by 5%. (1 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "3",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 4246,
    "name": "Fine Leather Belt",
    "type": "product",
@@ -103809,6 +109158,30 @@
    ]
   },
   {
+   "id": 6049,
+   "name": "Fire Protection Potion",
+   "type": "product",
+   "class": "Potions",
+   "vbuy": null,
+   "vsell": 170,
+   "ilvl": 33,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 23",
+     "w"
+    ],
+    [
+     "Use: Absorbs 975 to 1,625 fire damage.  Lasts 2 min. (2 Min Cooldown)",
+     "g"
+    ],
+    [
+     "170",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 4625,
    "name": "Firebloom",
    "type": "herb",
@@ -103837,6 +109210,22 @@
     [
      "5",
      "s"
+    ]
+   ]
+  },
+  {
+   "id": 21569,
+   "name": "Firework Launcher",
+   "type": "product",
+   "class": "Holiday",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Place on the ground to launch firework rockets.  Lasts 30 minutes.",
+     "g"
     ]
    ]
   },
@@ -105344,6 +110733,37 @@
     ],
     [
      "Requires Blood of the Mountain, Essence of Water, Small Brilliant Shard (3)",
+     "w"
+    ],
+    [
+     "2000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 249512,
+   "name": "Formula: Dreambough Wand",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 2000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Enchanting (215)",
+     "w"
+    ],
+    [
+     "Use: Teaches you how to craft a Dreambough Wand.",
+     "g"
+    ],
+    [
+     "Requires Lesser Nether Essence (2), Vision Dust, Star Wood",
      "w"
     ],
     [
@@ -109165,6 +114585,37 @@
    ]
   },
   {
+   "id": 249487,
+   "name": "Formula: Twisted Nether Wand",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 2000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Enchanting (185)",
+     "w"
+    ],
+    [
+     "Use: Teaches you how to craft a Twisted Nether Wand.",
+     "g"
+    ],
+    [
+     "Requires Lesser Nether Essence, Dream Dust, Star Wood",
+     "w"
+    ],
+    [
+     "2000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 249509,
    "name": "Formula: Twisting Essence Jar",
    "type": "recipe",
@@ -109235,6 +114686,30 @@
     [
      "Binds when picked up",
      "w"
+    ]
+   ]
+  },
+  {
+   "id": 5634,
+   "name": "Free Action Potion",
+   "type": "product",
+   "class": "Potions",
+   "vbuy": null,
+   "vsell": 75,
+   "ilvl": 30,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 20",
+     "w"
+    ],
+    [
+     "Use: Makes you immune to Stun and Movement Impairing effects for the next 30 sec.   Does not remove effects already on the imbiber. (2 Min Cooldown)",
+     "g"
+    ],
+    [
+     "75",
+     "s"
     ]
    ]
   },
@@ -109335,6 +114810,30 @@
     ],
     [
      "150",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 6050,
+   "name": "Frost Protection Potion",
+   "type": "product",
+   "class": "Potions",
+   "vbuy": null,
+   "vsell": 300,
+   "ilvl": 38,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 28",
+     "w"
+    ],
+    [
+     "Use: Absorbs 1,350 to 2,250 frost damage.  Lasts 2 min. (2 Min Cooldown)",
+     "g"
+    ],
+    [
+     "300",
      "s"
     ]
    ]
@@ -111981,6 +117480,30 @@
    ]
   },
   {
+   "id": 18645,
+   "name": "Gnomish Alarm-O-Bot",
+   "type": "product",
+   "class": "Device",
+   "vbuy": null,
+   "vsell": 1500,
+   "ilvl": 53,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Engineering (265)",
+     "w"
+    ],
+    [
+     "Use: Summons an Alarm-O-Bot for 10 minutes that occasionally sends out a pulse that detects nearby stealthy or invisible enemies. (10 Min Cooldown)",
+     "g"
+    ],
+    [
+     "1500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 260811,
    "name": "Gnomish Army Knife",
    "type": "product",
@@ -112947,7 +118470,7 @@
   {
    "id": 10558,
    "name": "Gold Power Core",
-   "type": "reagent",
+   "type": "product",
    "class": "Parts",
    "vbuy": null,
    "vsell": 250,
@@ -113536,6 +119059,51 @@
     ],
     [
      "3689",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 3843,
+   "name": "Golden Scale Leggings",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 3882,
+   "ilvl": 34,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Mail"
+    ],
+    [
+     "184 Armor",
+     "w"
+    ],
+    [
+     "+11 Strength",
+     "w"
+    ],
+    [
+     "+5 Stamina",
+     "w"
+    ],
+    [
+     "Durability 75 / 75",
+     "w"
+    ],
+    [
+     "Requires Level 29",
+     "w"
+    ],
+    [
+     "3882",
      "s"
     ]
    ]
@@ -114200,7 +119768,7 @@
   {
    "id": 5633,
    "name": "Great Rage Potion",
-   "type": "reagent",
+   "type": "product",
    "class": "Potions",
    "vbuy": null,
    "vsell": 150,
@@ -114754,6 +120322,52 @@
     ],
     [
      "1",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 217287,
+   "name": "Greater Mystic Wand",
+   "type": "product",
+   "class": "Wand",
+   "vbuy": null,
+   "vsell": 600,
+   "ilvl": 35,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Ranged",
+     "w",
+     "Wand"
+    ],
+    [
+     "40 - 76 Arcane Damage",
+     "w",
+     "Speed 2.00"
+    ],
+    [
+     "(29 damage per second)",
+     "w"
+    ],
+    [
+     "+5 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 55 / 55",
+     "w"
+    ],
+    [
+     "Requires Level 30",
+     "w"
+    ],
+    [
+     "600",
      "s"
     ]
    ]
@@ -115433,6 +121047,96 @@
     ],
     [
      "2571",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 4255,
+   "name": "Green Leather Armor",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 2366,
+   "ilvl": 31,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "95 Armor",
+     "w"
+    ],
+    [
+     "+8 Intellect",
+     "w"
+    ],
+    [
+     "+8 Agility",
+     "w"
+    ],
+    [
+     "Durability 85 / 85",
+     "w"
+    ],
+    [
+     "Requires Level 26",
+     "w"
+    ],
+    [
+     "2366",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 4257,
+   "name": "Green Leather Belt",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 1311,
+   "ilvl": 32,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Waist",
+     "w",
+     "Leather"
+    ],
+    [
+     "54 Armor",
+     "w"
+    ],
+    [
+     "+6 Intellect",
+     "w"
+    ],
+    [
+     "+6 Agility",
+     "w"
+    ],
+    [
+     "Durability 30 / 30",
+     "w"
+    ],
+    [
+     "Requires Level 27",
+     "w"
+    ],
+    [
+     "1311",
      "s"
     ]
    ]
@@ -116229,6 +121933,51 @@
    ]
   },
   {
+   "id": 250499,
+   "name": "Guard's Chain Helm",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 1262,
+   "ilvl": 30,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Mail"
+    ],
+    [
+     "177 Armor",
+     "w"
+    ],
+    [
+     "+12 Agility",
+     "w"
+    ],
+    [
+     "+11 Stamina",
+     "w"
+    ],
+    [
+     "Durability 70 / 70",
+     "w"
+    ],
+    [
+     "Requires Level 25",
+     "w"
+    ],
+    [
+     "1262",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250494,
    "name": "Guard's Chain Leggings",
    "type": "product",
@@ -116519,6 +122268,96 @@
    ]
   },
   {
+   "id": 4256,
+   "name": "Guardian Armor",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 3477,
+   "ilvl": 35,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "102 Armor",
+     "w"
+    ],
+    [
+     "+10 Intellect",
+     "w"
+    ],
+    [
+     "+9 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 85 / 85",
+     "w"
+    ],
+    [
+     "Requires Level 30",
+     "w"
+    ],
+    [
+     "3477",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 4258,
+   "name": "Guardian Belt",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 1592,
+   "ilvl": 34,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Waist",
+     "w",
+     "Leather"
+    ],
+    [
+     "56 Armor",
+     "w"
+    ],
+    [
+     "+7 Intellect",
+     "w"
+    ],
+    [
+     "+6 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 30 / 30",
+     "w"
+    ],
+    [
+     "Requires Level 29",
+     "w"
+    ],
+    [
+     "1592",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 5965,
    "name": "Guardian Cloak",
    "type": "product",
@@ -116783,6 +122622,22 @@
     ],
     [
      "12500",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 10498,
+   "name": "Gyromatic Micro-Adjustor",
+   "type": "product",
+   "class": "Parts",
+   "vbuy": null,
+   "vsell": 16,
+   "ilvl": 35,
+   "q": 1,
+   "tt": [
+    [
+     "16",
      "s"
     ]
    ]
@@ -118248,6 +124103,51 @@
    ]
   },
   {
+   "id": 7930,
+   "name": "Heavy Mithril Breastplate",
+   "type": "product",
+   "class": "Plate",
+   "vbuy": null,
+   "vsell": 7045,
+   "ilvl": 46,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Plate"
+    ],
+    [
+     "446 Armor",
+     "w"
+    ],
+    [
+     "+15 Stamina",
+     "w"
+    ],
+    [
+     "+90 Bonus Armor",
+     "g"
+    ],
+    [
+     "Durability 115 / 115",
+     "w"
+    ],
+    [
+     "Requires Level 41",
+     "w"
+    ],
+    [
+     "7045",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 7919,
    "name": "Heavy Mithril Gauntlet",
    "type": "product",
@@ -118928,6 +124828,30 @@
    "tt": [
     [
      "2000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 6451,
+   "name": "Heavy Silk Bandage",
+   "type": "product",
+   "class": "Bandages",
+   "vbuy": null,
+   "vsell": 400,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Requires First Aid (125)",
+     "w"
+    ],
+    [
+     "Use: Heals 800 damage over 8 sec.",
+     "g"
+    ],
+    [
+     "400",
      "s"
     ]
    ]
@@ -123167,6 +129091,26 @@
    ]
   },
   {
+   "id": 21591,
+   "name": "Large Purple Rocket",
+   "type": "product",
+   "class": "Holiday",
+   "vbuy": null,
+   "vsell": 12,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Throw into a firework launcher! (1 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "12",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 21717,
    "name": "Large Purple Rocket Cluster",
    "type": "product",
@@ -124091,6 +130035,52 @@
    ]
   },
   {
+   "id": 11289,
+   "name": "Lesser Mystic Wand",
+   "type": "product",
+   "class": "Wand",
+   "vbuy": null,
+   "vsell": 450,
+   "ilvl": 31,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Ranged",
+     "w",
+     "Wand"
+    ],
+    [
+     "23 - 43 Arcane Damage",
+     "w",
+     "Speed 1.30"
+    ],
+    [
+     "(25.4 damage per second)",
+     "w"
+    ],
+    [
+     "+4 Intellect",
+     "w"
+    ],
+    [
+     "Durability 55 / 55",
+     "w"
+    ],
+    [
+     "Requires Level 26",
+     "w"
+    ],
+    [
+     "450",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 11174,
    "name": "Lesser Nether Essence",
    "type": "reagent",
@@ -124154,6 +130144,30 @@
     ],
     [
      "375",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 3388,
+   "name": "Lesser Troll's Blood Elixir",
+   "type": "product",
+   "class": "Elixirs",
+   "vbuy": null,
+   "vsell": 40,
+   "ilvl": 25,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 15",
+     "w"
+    ],
+    [
+     "Use: Regenerate 6 health every 5 sec for 1 hour. (3 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "40",
      "s"
     ]
    ]
@@ -124338,6 +130352,26 @@
     ],
     [
      "5000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 15996,
+   "name": "Lifelike Mechanical Toad",
+   "type": "product",
+   "class": "Pet",
+   "vbuy": null,
+   "vsell": 2500,
+   "ilvl": 53,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Teaches you how to summon this companion.",
+     "g"
+    ],
+    [
+     "2500",
      "s"
     ]
    ]
@@ -124625,6 +130659,26 @@
    "tt": [
     [
      "2000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 11826,
+   "name": "Lil' Smoky",
+   "type": "product",
+   "class": "Device",
+   "vbuy": null,
+   "vsell": 2500,
+   "ilvl": 41,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Teaches you how to summon this companion.",
+     "g"
+    ],
+    [
+     "2500",
      "s"
     ]
    ]
@@ -125181,6 +131235,30 @@
     ],
     [
      "14",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 6316,
+   "name": "Loch Frenzy Delight",
+   "type": "product",
+   "class": "Food & Drink",
+   "vbuy": null,
+   "vsell": 3,
+   "ilvl": 15,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 5",
+     "w"
+    ],
+    [
+     "Use: Restores 72 health over 18 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 3 Fishing Skill for 15 min. Additionally, experience gained from kills is increased by 5%. (1 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "3",
      "s"
     ]
    ]
@@ -126085,6 +132163,33 @@
    ]
   },
   {
+   "id": 16112,
+   "name": "Manual: Heavy Silk Bandage",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 550,
+   "q": 1,
+   "tt": [
+    [
+     "Requires First Aid (180)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Heavy Silk Bandage.",
+     "y"
+    ],
+    [
+     "Requires Silk Cloth (2)",
+     "w"
+    ],
+    [
+     "550",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 255726,
    "name": "Manual: Leather Tourniquet",
    "type": "recipe",
@@ -126413,6 +132518,56 @@
    ]
   },
   {
+   "id": 3855,
+   "name": "Massive Iron Axe",
+   "type": "product",
+   "class": "Axe",
+   "vbuy": null,
+   "vsell": 11248,
+   "ilvl": 37,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Two-Hand",
+     "w",
+     "Axe"
+    ],
+    [
+     "71 - 108 Damage",
+     "w",
+     "Speed 3.50"
+    ],
+    [
+     "(25.6 damage per second)",
+     "w"
+    ],
+    [
+     "+11 Strength",
+     "w"
+    ],
+    [
+     "+7 Stamina",
+     "w"
+    ],
+    [
+     "Durability 85 / 85",
+     "w"
+    ],
+    [
+     "Requires Level 32",
+     "w"
+    ],
+    [
+     "11248",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 19943,
    "name": "Massive Mojo",
    "type": "reagent",
@@ -126539,6 +132694,30 @@
     ],
     [
      "56304",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 16023,
+   "name": "Masterwork Target Dummy",
+   "type": "product",
+   "class": "Device",
+   "vbuy": null,
+   "vsell": 10000,
+   "ilvl": 55,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Engineering (275)",
+     "w"
+    ],
+    [
+     "Use: Drops a target dummy on the ground that attracts nearby monsters to attack it. Lasts for 15 seconds or until killed. (2 Min Cooldown)",
+     "g"
+    ],
+    [
+     "10000",
      "s"
     ]
    ]
@@ -127095,6 +133274,55 @@
     ],
     [
      "Requires Level 42",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 252477,
+   "name": "Mender's Leather Waistguard",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 55,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Waist",
+     "w",
+     "Leather"
+    ],
+    [
+     "89 Armor",
+     "w"
+    ],
+    [
+     "+12 Intellect",
+     "w"
+    ],
+    [
+     "+10 Stamina",
+     "w"
+    ],
+    [
+     "+10 Spell Damage",
+     "g"
+    ],
+    [
+     "+30 Spell Healing",
+     "g"
+    ],
+    [
+     "Durability 35 / 35",
+     "w"
+    ],
+    [
+     "Requires Level 50",
      "w"
     ]
    ]
@@ -128088,7 +134316,7 @@
   {
    "id": 10561,
    "name": "Mithril Casing",
-   "type": "reagent",
+   "type": "product",
    "class": "Parts",
    "vbuy": null,
    "vsell": 1000,
@@ -128147,6 +134375,56 @@
     ],
     [
      "4079",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 250610,
+   "name": "Mithril Claymore",
+   "type": "product",
+   "class": "Sword",
+   "vbuy": null,
+   "vsell": 20470,
+   "ilvl": 45,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Two-Hand",
+     "w",
+     "Sword"
+    ],
+    [
+     "105 - 158 Damage",
+     "w",
+     "Speed 3.80"
+    ],
+    [
+     "(34.6 damage per second)",
+     "w"
+    ],
+    [
+     "+9 Strength",
+     "w"
+    ],
+    [
+     "+15 Stamina",
+     "w"
+    ],
+    [
+     "Durability 85 / 85",
+     "w"
+    ],
+    [
+     "Requires Level 40",
+     "w"
+    ],
+    [
+     "20470",
      "s"
     ]
    ]
@@ -128468,6 +134746,51 @@
    ]
   },
   {
+   "id": 7920,
+   "name": "Mithril Plate Pants",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 8053,
+   "ilvl": 42,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Mail"
+    ],
+    [
+     "208 Armor",
+     "w"
+    ],
+    [
+     "+12 Dodge",
+     "g"
+    ],
+    [
+     "+11 Spirit",
+     "g"
+    ],
+    [
+     "Durability 75 / 75",
+     "w"
+    ],
+    [
+     "Requires Level 40",
+     "w"
+    ],
+    [
+     "8053",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 7932,
    "name": "Mithril Plate Shoulders",
    "type": "product",
@@ -128655,7 +134978,7 @@
   {
    "id": 10559,
    "name": "Mithril Tube",
-   "type": "reagent",
+   "type": "product",
    "class": "Parts",
    "vbuy": null,
    "vsell": 750,
@@ -128714,6 +135037,30 @@
     ],
     [
      "4356",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 10719,
+   "name": "Mobile Alarm",
+   "type": "product",
+   "class": "Device",
+   "vbuy": null,
+   "vsell": 1500,
+   "ilvl": 41,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Engineering (205)",
+     "w"
+    ],
+    [
+     "Use: Summons an Explosive Sheep which will charge at a nearby enemy and explode for 135 to 165 damage. Lasts for 3 min or until it explodes. (1 Min Cooldown)",
+     "g"
+    ],
+    [
+     "1500",
      "s"
     ]
    ]
@@ -131083,6 +137430,51 @@
    ]
   },
   {
+   "id": 8193,
+   "name": "Nightscape Pants",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 8708,
+   "ilvl": 46,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Leather"
+    ],
+    [
+     "108 Armor",
+     "w"
+    ],
+    [
+     "+16 Agility",
+     "w"
+    ],
+    [
+     "+7 Stamina",
+     "w"
+    ],
+    [
+     "Durability 65 / 65",
+     "w"
+    ],
+    [
+     "Requires Level 41",
+     "w"
+    ],
+    [
+     "8708",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 8192,
    "name": "Nightscape Shoulders",
    "type": "product",
@@ -131335,6 +137727,44 @@
     ],
     [
      "176",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 247789,
+   "name": "Novice's Practice Wand",
+   "type": "product",
+   "class": "Wand",
+   "vbuy": null,
+   "vsell": 5,
+   "ilvl": 6,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Ranged",
+     "w",
+     "Wand"
+    ],
+    [
+     "4 - 8 Arcane Damage",
+     "w",
+     "Speed 1.50"
+    ],
+    [
+     "(4.0 damage per second)",
+     "w"
+    ],
+    [
+     "Durability 20 / 20",
+     "w"
+    ],
+    [
+     "5",
      "s"
     ]
    ]
@@ -132087,6 +138517,47 @@
    ]
   },
   {
+   "id": 7929,
+   "name": "Orcish War Leggings",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 7739,
+   "ilvl": 42,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Mail"
+    ],
+    [
+     "208 Armor",
+     "w"
+    ],
+    [
+     "+17 Strength",
+     "w"
+    ],
+    [
+     "Durability 75 / 75",
+     "w"
+    ],
+    [
+     "Requires Level 40",
+     "w"
+    ],
+    [
+     "7739",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 7936,
    "name": "Ornate Mithril Boots",
    "type": "product",
@@ -132127,6 +138598,51 @@
     ],
     [
      "6739",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 7935,
+   "name": "Ornate Mithril Breastplate",
+   "type": "product",
+   "class": "Plate",
+   "vbuy": null,
+   "vsell": 8368,
+   "ilvl": 48,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Plate"
+    ],
+    [
+     "463 Armor",
+     "w"
+    ],
+    [
+     "+12 Dodge",
+     "g"
+    ],
+    [
+     "+14 Critical Strike",
+     "g"
+    ],
+    [
+     "Durability 115 / 115",
+     "w"
+    ],
+    [
+     "Requires Level 43",
+     "w"
+    ],
+    [
+     "8368",
      "s"
     ]
    ]
@@ -133105,6 +139621,76 @@
    ]
   },
   {
+   "id": 276974,
+   "name": "Pattern: Azure Stormsewn Leggings",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 312,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Tailoring (60)",
+     "w"
+    ],
+    [
+     "Requires Nightclaw Druids - Honored",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Azure Stormsewn Leggings.",
+     "y"
+    ],
+    [
+     "Requires Bolt of Linen Cloth (5), Coarse Thread (2)",
+     "w"
+    ],
+    [
+     "312",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276975,
+   "name": "Pattern: Azure Stormsewn Shoes",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 275,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Tailoring (55)",
+     "w"
+    ],
+    [
+     "Requires Nightclaw Druids - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Azure Stormsewn Shoes.",
+     "y"
+    ],
+    [
+     "Requires Bolt of Linen Cloth (4), Coarse Thread (3)",
+     "w"
+    ],
+    [
+     "275",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 276970,
    "name": "Pattern: Azure Stormsewn Vest",
    "type": "recipe",
@@ -133474,6 +140060,33 @@
    ]
   },
   {
+   "id": 4297,
+   "name": "Pattern: Barbaric Gloves",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Leatherworking (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Barbaric Gloves.",
+     "y"
+    ],
+    [
+     "Requires Heavy Leather (6), Large Fang (2), Fine Thread",
+     "w"
+    ],
+    [
+     "500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 5973,
    "name": "Pattern: Barbaric Leggings",
    "type": "recipe",
@@ -133608,6 +140221,33 @@
     ],
     [
      "1000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 8389,
+   "name": "Pattern: Big Voodoo Pants",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1250,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Leatherworking (215)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Big Voodoo Pants.",
+     "y"
+    ],
+    [
+     "Requires Thick Leather (10), Flask of Big Mojo (6), Heavy Silken Thread (2)",
+     "w"
+    ],
+    [
+     "1250",
      "s"
     ]
    ]
@@ -134538,6 +141178,37 @@
    ]
   },
   {
+   "id": 252883,
+   "name": "Pattern: Blue Suede Armor",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 5500,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (265)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Blue Suede Armor.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (14), Cured Rugged Hide (2), Rune Thread (2), Blue Dye (4), Blue Dragonscale (6)",
+     "w"
+    ],
+    [
+     "5500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 252886,
    "name": "Pattern: Blue Suede Belt",
    "type": "recipe",
@@ -134923,6 +141594,33 @@
     ],
     [
      "375",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 252814,
+   "name": "Pattern: Brawler's Leather Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Requires Leatherworking (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Brawler's Leather Helm.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (12), Cured Medium Hide (2), Shadowgem (3)",
+     "w"
+    ],
+    [
+     "500",
      "s"
     ]
    ]
@@ -136124,6 +142822,76 @@
    ]
   },
   {
+   "id": 276978,
+   "name": "Pattern: Cloudy Gustwoven Hood",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 25000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (175)",
+     "w"
+    ],
+    [
+     "Requires Earthen Ring - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Gustwoven Hood.",
+     "y"
+    ],
+    [
+     "Requires Heavy Leather (15), Cured Heavy Hide (3), Heavy Silken Thread, Bleach (8)",
+     "w"
+    ],
+    [
+     "25000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276979,
+   "name": "Pattern: Cloudy Gustwoven Spaulders",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 25000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (175)",
+     "w"
+    ],
+    [
+     "Requires Earthen Ring - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Gustwoven Spaulders.",
+     "y"
+    ],
+    [
+     "Requires Heavy Leather (12), Cured Heavy Hide (2), Heavy Silken Thread, Bleach (6)",
+     "w"
+    ],
+    [
+     "25000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 276938,
    "name": "Pattern: Cloudy Gustwoven Trousers",
    "type": "recipe",
@@ -136469,6 +143237,41 @@
     ],
     [
      "237",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276980,
+   "name": "Pattern: Cloudy Windraveled Cover",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 25000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (175)",
+     "w"
+    ],
+    [
+     "Requires Earthen Ring - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Windraveled Cover.",
+     "y"
+    ],
+    [
+     "Requires Heavy Leather (15), Cured Heavy Hide (3), Heavy Silken Thread, Bleach (8)",
+     "w"
+    ],
+    [
+     "25000",
      "s"
     ]
    ]
@@ -137392,6 +144195,37 @@
    ]
   },
   {
+   "id": 252807,
+   "name": "Pattern: Defender's Leather Tunic",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 550,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (110)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Defender's Leather Tunic.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (10), Cured Medium Hide (3), Pristine Leather (6), Fine Thread (3), Elixir of Minor Fortitude (6)",
+     "w"
+    ],
+    [
+     "550",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 6476,
    "name": "Pattern: Deviate Scale Belt",
    "type": "recipe",
@@ -137549,6 +144383,33 @@
     ],
     [
      "875",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 7449,
+   "name": "Pattern: Dusky Leather Leggings",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 625,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Leatherworking (140)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Dusky Leather Leggings.",
+     "y"
+    ],
+    [
+     "Requires Heavy Leather (10), Black Dye, Fine Thread (2)",
+     "w"
+    ],
+    [
+     "625",
      "s"
     ]
    ]
@@ -138395,6 +145256,68 @@
     ],
     [
      "15000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 21722,
+   "name": "Pattern: Festival Dress",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1250,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Tailoring (205)",
+     "w"
+    ],
+    [
+     "Teaches you how to sew a Festive Red Dress.",
+     "y"
+    ],
+    [
+     "Requires Bolt of Runecloth (4), Firebloom (2), Red Dye (2), Rune Thread",
+     "w"
+    ],
+    [
+     "1250",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 21723,
+   "name": "Pattern: Festival Suit",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1250,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Tailoring (205)",
+     "w"
+    ],
+    [
+     "Teaches you how to sew a Festival Suit.",
+     "y"
+    ],
+    [
+     "Requires Bolt of Runecloth (4), Firebloom (2), Red Dye (2), Rune Thread",
+     "w"
+    ],
+    [
+     "1250",
      "s"
     ]
    ]
@@ -140877,6 +147800,37 @@
    ]
   },
   {
+   "id": 7613,
+   "name": "Pattern: Green Leather Armor",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (130)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Green Leather Armor.",
+     "y"
+    ],
+    [
+     "Requires Heavy Leather (9), Green Dye (2), Fine Thread (4)",
+     "w"
+    ],
+    [
+     "500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 7090,
    "name": "Pattern: Green Silk Armor",
    "type": "recipe",
@@ -141042,6 +147996,60 @@
     ],
     [
      "200",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 4299,
+   "name": "Pattern: Guardian Armor",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Leatherworking (150)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Guardian Armor.",
+     "y"
+    ],
+    [
+     "Requires Cured Heavy Hide (2), Heavy Leather (12), Shadow Oil, Fine Thread (2)",
+     "w"
+    ],
+    [
+     "500",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 4298,
+   "name": "Pattern: Guardian Belt",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 162,
+   "q": 3,
+   "tt": [
+    [
+     "Requires Leatherworking (145)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft a Guardian Belt.",
+     "y"
+    ],
+    [
+     "Requires Cured Heavy Hide (2), Heavy Leather (4), Fine Thread, Iron Buckle",
+     "w"
+    ],
+    [
+     "162",
      "s"
     ]
    ]
@@ -142542,6 +149550,37 @@
     ],
     [
      "1050",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 252876,
+   "name": "Pattern: Mender's Leather Waistguard",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1250,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (250)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Mender's Leather Waistguard.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Iridescent Pearl (8), Pristine Leather (5)",
+     "w"
+    ],
+    [
+     "1250",
      "s"
     ]
    ]
@@ -145028,6 +152067,33 @@
    ]
   },
   {
+   "id": 13288,
+   "name": "Pattern: Raptor Hide Belt",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 625,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Leatherworking (140)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft a Raptor Hide Belt.",
+     "y"
+    ],
+    [
+     "Requires Raptor Hide (4), Heavy Leather (4), Fine Thread (2)",
+     "w"
+    ],
+    [
+     "625",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 13287,
    "name": "Pattern: Raptor Hide Harness",
    "type": "recipe",
@@ -145664,6 +152730,33 @@
     ],
     [
      "125000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 7288,
+   "name": "Pattern: Rugged Leather Pants",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 125,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Leatherworking (30)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Rugged Leather Pants.",
+     "y"
+    ],
+    [
+     "Requires Light Leather (5), Coarse Thread (5)",
+     "w"
+    ],
+    [
+     "125",
      "s"
     ]
    ]
@@ -147542,6 +154635,37 @@
    ]
   },
   {
+   "id": 252873,
+   "name": "Pattern: Skulker's Leather Waistguard",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1250,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (250)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Skulker's Leather Waistguard.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Spider's Silk (8), Pristine Leather (5)",
+     "w"
+    ],
+    [
+     "1250",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 252831,
    "name": "Pattern: Skycaller's Leather Belt",
    "type": "recipe",
@@ -148748,6 +155872,37 @@
    ]
   },
   {
+   "id": 252802,
+   "name": "Pattern: Stormrider's Leather Hood",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (100)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Stormrider's Leather Hood.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (8), Cured Medium Hide (2), Pristine Leather (4), Fine Thread (2), Cerulean Dye",
+     "w"
+    ],
+    [
+     "500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 252824,
    "name": "Pattern: Stormrider's Leather Kilt",
    "type": "recipe",
@@ -148801,6 +155956,37 @@
     ],
     [
      "400",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 252809,
+   "name": "Pattern: Stormrider's Leather Tunic",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 550,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (110)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Stormrider's Leather Tunic.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (10), Cured Medium Hide (3), Pristine Leather (6), Fine Thread (3), Cerulean Dye",
+     "w"
+    ],
+    [
+     "550",
      "s"
     ]
    ]
@@ -149553,6 +156739,37 @@
    ]
   },
   {
+   "id": 252877,
+   "name": "Pattern: Tooled Leather Armor",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 25000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (255)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Tooled Leather Armor.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (16), Rune Thread, Orange Dye (3), Cured Rugged Hide (2), Stonescale Oil (6)",
+     "w"
+    ],
+    [
+     "25000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 252858,
    "name": "Pattern: Tooled Leather Belt",
    "type": "recipe",
@@ -149862,6 +157079,64 @@
    ]
   },
   {
+   "id": 252817,
+   "name": "Pattern: Totemic Leather Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Requires Leatherworking (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Totemic Leather Helm.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (12), Cured Medium Hide (2), Sulfuric Acid (3)",
+     "w"
+    ],
+    [
+     "500",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 252801,
+   "name": "Pattern: Totemic Leather Hood",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (100)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Totemic Leather Hood.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (8), Cured Medium Hide (2), Pristine Leather (4), Fine Thread (2), Sulfuric Acid (2)",
+     "w"
+    ],
+    [
+     "500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 252823,
    "name": "Pattern: Totemic Leather Leggings",
    "type": "recipe",
@@ -149915,6 +157190,64 @@
     ],
     [
      "400",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 252808,
+   "name": "Pattern: Totemic Leather Tunic",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 550,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (110)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Totemic Leather Tunic.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (10), Cured Medium Hide (3), Pristine Leather (6), Fine Thread (3), Sulfuric Acid (3)",
+     "w"
+    ],
+    [
+     "550",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 8399,
+   "name": "Pattern: Tough Scorpid Boots",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1250,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Leatherworking (210)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Tough Scorpid Boots.",
+     "y"
+    ],
+    [
+     "Requires Thick Leather (12), Scorpid Scale (12), Silken Thread (6)",
+     "w"
+    ],
+    [
+     "1250",
      "s"
     ]
    ]
@@ -150228,6 +157561,33 @@
     ],
     [
      "375",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 252815,
+   "name": "Pattern: Trapper's Leather Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Requires Leatherworking (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Trapper's Leather Helm.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (12), Cured Medium Hide (2), Deviate Scale (3)",
+     "w"
+    ],
+    [
+     "500",
      "s"
     ]
    ]
@@ -150651,6 +158011,33 @@
    ]
   },
   {
+   "id": 15732,
+   "name": "Pattern: Volcanic Leggings",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 3500,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Leatherworking (245)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Volcanic Leggings.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (6), Essence of Fire, Core of Earth, Rune Thread",
+     "w"
+    ],
+    [
+     "3500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 15775,
    "name": "Pattern: Volcanic Shoulders",
    "type": "recipe",
@@ -150975,6 +158362,37 @@
     ],
     [
      "1050",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 252874,
+   "name": "Pattern: Warden's Leather Waistguard",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1250,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (250)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Warden's Leather Waistguard.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (12), Cured Thick Hide (4), Pristine Hide (10), Heavy Silken Thread (2), Elemental Earth (3), Pristine Leather (5)",
+     "w"
+    ],
+    [
+     "1250",
      "s"
     ]
    ]
@@ -151393,6 +158811,87 @@
    ]
   },
   {
+   "id": 8407,
+   "name": "Pattern: Wild Leather Leggings",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (225)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Wild Leather Leggings.",
+     "y"
+    ],
+    [
+     "Requires Thick Leather (16), Wildvine (2), Cured Thick Hide (2)",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 8403,
+   "name": "Pattern: Wild Leather Shoulders",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (195)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Wild Leather Shoulders.",
+     "y"
+    ],
+    [
+     "Requires Thick Leather (10), Wildvine, Cured Thick Hide",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 8404,
+   "name": "Pattern: Wild Leather Vest",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (200)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft a Wild Leather Vest.",
+     "y"
+    ],
+    [
+     "Requires Thick Leather (12), Wildvine (2), Cured Thick Hide",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 12691,
    "name": "Pattern: Wildthorn Mail",
    "type": "recipe",
@@ -151633,6 +159132,37 @@
    ]
   },
   {
+   "id": 252803,
+   "name": "Pattern: Wisdom's Leather Hood",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (100)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Wisdom's Leather Hood.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (8), Cured Medium Hide (2), Pristine Leather (4), Fine Thread (2), Small Lustrous Pearl (4)",
+     "w"
+    ],
+    [
+     "500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 252825,
    "name": "Pattern: Wisdom's Leather Leggings",
    "type": "recipe",
@@ -151686,6 +159216,37 @@
     ],
     [
      "400",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 252810,
+   "name": "Pattern: Wisdom's Leather Tunic",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 550,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (110)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Wisdom's Leather Tunic.",
+     "y"
+    ],
+    [
+     "Requires Medium Leather (10), Cured Medium Hide (3), Pristine Leather (6), Fine Thread (3), Small Lustrous Pearl (6)",
+     "w"
+    ],
+    [
+     "550",
      "s"
     ]
    ]
@@ -152335,6 +159896,26 @@
    ]
   },
   {
+   "id": 11825,
+   "name": "Pet Bombling",
+   "type": "product",
+   "class": "Device",
+   "vbuy": null,
+   "vsell": 2500,
+   "ilvl": 41,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Teaches you how to summon this companion.",
+     "g"
+    ],
+    [
+     "2500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 7961,
    "name": "Phantom Blade",
    "type": "product",
@@ -152772,6 +160353,37 @@
    ]
   },
   {
+   "id": 251353,
+   "name": "Plans: Acolyte's Chain Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Acolyte's Chain Helm.",
+     "y"
+    ],
+    [
+     "Requires Bronze Bar (8), Coarse Grinding Stone (2), Strange Dust (6)",
+     "w"
+    ],
+    [
+     "500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 251348,
    "name": "Plans: Acolyte's Chain Leggings",
    "type": "recipe",
@@ -153011,6 +160623,33 @@
     ],
     [
      "1000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 12834,
+   "name": "Plans: Arcanite Champion",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 20000,
+   "q": 3,
+   "tt": [
+    [
+     "Requires Blacksmithing (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to make an Arcanite Champion.",
+     "y"
+    ],
+    [
+     "Requires Arcanite Bar (15), Azerothian Diamond (8), Righteous Orb, Large Opal (4), Enchanted Leather (8), Dense Grinding Stone (2)",
+     "w"
+    ],
+    [
+     "20000",
      "s"
     ]
    ]
@@ -153834,6 +161473,37 @@
    ]
   },
   {
+   "id": 251445,
+   "name": "Plans: Blessed Plate Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 5000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (275)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Blessed Plate Helm.",
+     "y"
+    ],
+    [
+     "Requires Thorium Bar (30), Blue Sapphire (2)",
+     "w"
+    ],
+    [
+     "5000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 251443,
    "name": "Plans: Blessed Plate Leggings",
    "type": "recipe",
@@ -154354,6 +162024,41 @@
    ]
   },
   {
+   "id": 276976,
+   "name": "Plans: Cloudy Skyforged Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 25000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (175)",
+     "w"
+    ],
+    [
+     "Requires Earthen Ring - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Skyforged Helm.",
+     "y"
+    ],
+    [
+     "Requires Iron Bar (18), Heavy Grinding Stone (5), Small Lustrous Pearl",
+     "w"
+    ],
+    [
+     "25000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 276932,
    "name": "Plans: Cloudy Skyforged Legguards",
    "type": "recipe",
@@ -154384,6 +162089,41 @@
     ],
     [
      "312",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276977,
+   "name": "Plans: Cloudy Skyforged Pauldrons",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 25000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (175)",
+     "w"
+    ],
+    [
+     "Requires Earthen Ring - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Skyforged Pauldrons.",
+     "y"
+    ],
+    [
+     "Requires Iron Bar (14), Heavy Grinding Stone (3), Small Lustrous Pearl",
+     "w"
+    ],
+    [
+     "25000",
      "s"
     ]
    ]
@@ -154671,6 +162411,37 @@
     ],
     [
      "225",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 251354,
+   "name": "Plans: Crusader's Chain Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Crusader's Chain Helm.",
+     "y"
+    ],
+    [
+     "Requires Bronze Bar (8), Coarse Grinding Stone (2), Lesser Magic Essence (6)",
+     "w"
+    ],
+    [
+     "500",
      "s"
     ]
    ]
@@ -155214,6 +162985,33 @@
     ],
     [
      "Requires Dark Iron Bar (6), Heart of Fire",
+     "w"
+    ],
+    [
+     "3000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 11611,
+   "name": "Plans: Dark Iron Sunderer",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 3000,
+   "q": 3,
+   "tt": [
+    [
+     "Requires Blacksmithing (250)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Dark Iron Sunderer.",
+     "y"
+    ],
+    [
+     "Requires Dark Iron Bar (26), Heart of Fire (4)",
      "w"
     ],
     [
@@ -155827,6 +163625,37 @@
    ]
   },
   {
+   "id": 251449,
+   "name": "Plans: Enriched Thorium Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1500,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Enriched Thorium Helm.",
+     "y"
+    ],
+    [
+     "Requires Legionite Bar (6), Heavy Thorium Bar (10), Essence of Fire (6), Azerothium Bar (3)",
+     "w"
+    ],
+    [
+     "1500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 251448,
    "name": "Plans: Enriched Thorium Leggings",
    "type": "recipe",
@@ -156373,6 +164202,33 @@
    ]
   },
   {
+   "id": 3872,
+   "name": "Plans: Golden Scale Leggings",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 800,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Blacksmithing (145)",
+     "w"
+    ],
+    [
+     "Teaches you how to make Golden Scale Leggings.",
+     "y"
+    ],
+    [
+     "Requires Iron Bar (10), Gold Bar (2), Heavy Grinding Stone",
+     "w"
+    ],
+    [
+     "800",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 3871,
    "name": "Plans: Golden Scale Shoulders",
    "type": "recipe",
@@ -156674,6 +164530,37 @@
     ],
     [
      "225",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 251351,
+   "name": "Plans: Guard's Chain Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Guard's Chain Helm.",
+     "y"
+    ],
+    [
+     "Requires Bronze Bar (8), Coarse Grinding Stone (2), Shadowgem (6)",
+     "w"
+    ],
+    [
+     "500",
      "s"
     ]
    ]
@@ -158287,6 +166174,37 @@
    ]
   },
   {
+   "id": 12164,
+   "name": "Plans: Massive Iron Axe",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1100,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (160)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Massive Iron Axe.",
+     "y"
+    ],
+    [
+     "Requires Iron Bar (14), Strong Flux (2), Heavy Grinding Stone (2), Gold Bar (4), Heavy Leather (2)",
+     "w"
+    ],
+    [
+     "1100",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 12837,
    "name": "Plans: Masterwork Stormhammer",
    "type": "recipe",
@@ -158394,6 +166312,37 @@
     ],
     [
      "Requires Mithril Bar (8), Jade, Solid Grinding Stone, Heavy Leather (2)",
+     "w"
+    ],
+    [
+     "2000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 251462,
+   "name": "Plans: Mithril Claymore",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 2000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (195)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Mithril Claymore.",
+     "y"
+    ],
+    [
+     "Requires Mithril Bar (16), Gold Bar (6), Solid Grinding Stone (2), Heavy Leather (4)",
      "w"
     ],
     [
@@ -158957,6 +166906,37 @@
    ]
   },
   {
+   "id": 7994,
+   "name": "Plans: Orcish War Leggings",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 100,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (205)",
+     "w"
+    ],
+    [
+     "Teaches you how to make Orcish War Leggings.",
+     "y"
+    ],
+    [
+     "Requires Mithril Bar (12), Elemental Earth",
+     "w"
+    ],
+    [
+     "100",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 7984,
    "name": "Plans: Ornate Mithril Gloves",
    "type": "recipe",
@@ -159445,6 +167425,37 @@
    ]
   },
   {
+   "id": 251352,
+   "name": "Plans: Protector's Chain Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Protector's Chain Helm.",
+     "y"
+    ],
+    [
+     "Requires Bronze Bar (8), Coarse Grinding Stone (2), Tigerseye (6)",
+     "w"
+    ],
+    [
+     "500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 251347,
    "name": "Plans: Protector's Chain Leggings",
    "type": "recipe",
@@ -159761,6 +167772,33 @@
     ],
     [
      "5000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 12713,
+   "name": "Plans: Radiant Leggings",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 10000,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Blacksmithing (280)",
+     "w"
+    ],
+    [
+     "Teaches you how to make Radiant Leggings.",
+     "y"
+    ],
+    [
+     "Requires Thorium Bar (20), Heart of Fire (4)",
+     "w"
+    ],
+    [
+     "10000",
      "s"
     ]
    ]
@@ -160335,6 +168373,33 @@
    ]
   },
   {
+   "id": 3869,
+   "name": "Plans: Shadow Crescent Axe",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1250,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Blacksmithing (175)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Shadow Crescent Axe.",
+     "y"
+    ],
+    [
+     "Requires Steel Bar (10), Strong Flux (2), Heavy Grinding Stone (3), Citrine (2), Shadow Oil, Heavy Leather (3)",
+     "w"
+    ],
+    [
+     "1250",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 251394,
    "name": "Plans: Shining Mithril Boots",
    "type": "recipe",
@@ -160548,6 +168613,33 @@
    ]
   },
   {
+   "id": 10424,
+   "name": "Plans: Silvered Bronze Leggings",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 750,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Blacksmithing (130)",
+     "w"
+    ],
+    [
+     "Teaches you how to make Silvered Bronze Leggings.",
+     "y"
+    ],
+    [
+     "Requires Bronze Bar (12), Silver Bar (4), Coarse Grinding Stone (2)",
+     "w"
+    ],
+    [
+     "750",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 2882,
    "name": "Plans: Silvered Bronze Shoulders",
    "type": "recipe",
@@ -160601,6 +168693,37 @@
     ],
     [
      "750",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 251451,
+   "name": "Plans: Stalwart Helm",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 5000,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Stalwart Helm.",
+     "y"
+    ],
+    [
+     "Requires Legionite Bar (12), Thorium Bar (80), Star Ruby (10), Azerothian Diamond (4), Black Pearl (20)",
+     "w"
+    ],
+    [
+     "5000",
      "s"
     ]
    ]
@@ -160748,6 +168871,37 @@
     ],
     [
      "Requires Silver Bar (6), Copper Bar (2), Coarse Grinding Stone (2)",
+     "w"
+    ],
+    [
+     "300",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 251336,
+   "name": "Plans: Sterling Silver Leggings",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 300,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (105)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Sterling Silver Leggings.",
+     "y"
+    ],
+    [
+     "Requires Silver Bar (10), Copper Bar (3), Coarse Grinding Stone (3)",
      "w"
     ],
     [
@@ -163573,6 +171727,51 @@
    ]
   },
   {
+   "id": 250500,
+   "name": "Protector's Chain Helm",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 1274,
+   "ilvl": 30,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Mail"
+    ],
+    [
+     "177 Armor",
+     "w"
+    ],
+    [
+     "+11 Stamina",
+     "w"
+    ],
+    [
+     "+7 Defense",
+     "g"
+    ],
+    [
+     "Durability 70 / 70",
+     "w"
+    ],
+    [
+     "Requires Level 25",
+     "w"
+    ],
+    [
+     "1274",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250495,
    "name": "Protector's Chain Leggings",
    "type": "product",
@@ -164771,6 +172970,55 @@
    ]
   },
   {
+   "id": 12420,
+   "name": "Radiant Leggings",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 25330,
+   "ilvl": 61,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Mail"
+    ],
+    [
+     "286 Armor",
+     "w"
+    ],
+    [
+     "+12 Stamina",
+     "w"
+    ],
+    [
+     "+18 Frost Resistance",
+     "w"
+    ],
+    [
+     "+18 Shadow Resistance",
+     "w"
+    ],
+    [
+     "Durability 75 / 75",
+     "w"
+    ],
+    [
+     "Requires Level 56",
+     "w"
+    ],
+    [
+     "25330",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 254117,
    "name": "Radiant Sandals",
    "type": "product",
@@ -164972,6 +173220,34 @@
    ]
   },
   {
+   "id": 5631,
+   "name": "Rage Potion",
+   "type": "product",
+   "class": "Potions",
+   "vbuy": null,
+   "vsell": 30,
+   "ilvl": 14,
+   "q": 1,
+   "tt": [
+    [
+     "Classes: Warrior, Druid",
+     "w"
+    ],
+    [
+     "Requires Level 4",
+     "w"
+    ],
+    [
+     "Use: Increases Rage by 20 to 40. (2 Min Cooldown)",
+     "g"
+    ],
+    [
+     "30",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250073,
    "name": "Raging Raptor Ribs",
    "type": "product",
@@ -165063,6 +173339,51 @@
    "tt": [
     [
      "208",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 4456,
+   "name": "Raptor Hide Belt",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 1553,
+   "ilvl": 33,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Waist",
+     "w",
+     "Leather"
+    ],
+    [
+     "55 Armor",
+     "w"
+    ],
+    [
+     "+6 Strength",
+     "w"
+    ],
+    [
+     "+6 Stamina",
+     "w"
+    ],
+    [
+     "Durability 30 / 30",
+     "w"
+    ],
+    [
+     "Requires Level 28",
+     "w"
+    ],
+    [
+     "1553",
      "s"
     ]
    ]
@@ -165697,6 +174018,37 @@
    ]
   },
   {
+   "id": 4609,
+   "name": "Recipe: Barbecued Buzzard Wing",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 250,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Cooking (175)",
+     "w"
+    ],
+    [
+     "Teaches you how to cook a Barbecued Buzzard Wing.",
+     "y"
+    ],
+    [
+     "Requires Buzzard Wing, Hot Spices",
+     "w"
+    ],
+    [
+     "250",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250175,
    "name": "Recipe: Bat Hachee",
    "type": "recipe",
@@ -166090,6 +174442,33 @@
     ],
     [
      "200",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 250189,
+   "name": "Recipe: Clam Linguine",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Cooking (275)",
+     "w"
+    ],
+    [
+     "Teaches you how to cook Clam Linguine.",
+     "y"
+    ],
+    [
+     "Requires Zesty Clam Meat (3), Soothing Spices (4)",
+     "w"
+    ],
+    [
+     "500",
      "s"
     ]
    ]
@@ -166840,6 +175219,33 @@
    ]
   },
   {
+   "id": 3396,
+   "name": "Recipe: Elixir of Lesser Agility",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 250,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Alchemy (140)",
+     "w"
+    ],
+    [
+     "Teaches you how to make an Elixir of Lesser Agility.",
+     "y"
+    ],
+    [
+     "Requires Wild Steelbloom, Swiftthistle, Leaded Vial",
+     "w"
+    ],
+    [
+     "250",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 3830,
    "name": "Recipe: Elixir of Lesser Fortitude",
    "type": "recipe",
@@ -167005,6 +175411,33 @@
     ],
     [
      "1425",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 6211,
+   "name": "Recipe: Elixir of Ogre's Strength",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 450,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Alchemy (150)",
+     "w"
+    ],
+    [
+     "Teaches you how to make an Elixir of Ogre's Strength.",
+     "y"
+    ],
+    [
+     "Requires Earthroot, Kingsblood, Leaded Vial",
+     "w"
+    ],
+    [
+     "450",
      "s"
     ]
    ]
@@ -167377,6 +175810,64 @@
    ]
   },
   {
+   "id": 5485,
+   "name": "Recipe: Fillet of Frenzy",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 100,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Cooking (50)",
+     "w"
+    ],
+    [
+     "Teaches you how to cook a Fillet of Frenzy.",
+     "y"
+    ],
+    [
+     "Requires Soft Frenzy Flesh, Mild Spices",
+     "w"
+    ],
+    [
+     "100",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 6055,
+   "name": "Recipe: Fire Protection Potion",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 375,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Alchemy (165)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Fire Protection Potion.",
+     "y"
+    ],
+    [
+     "Requires Small Flame Sac, Fire Oil, Leaded Vial",
+     "w"
+    ],
+    [
+     "375",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250177,
    "name": "Recipe: Flank au Poivre",
    "type": "recipe",
@@ -167647,6 +176138,33 @@
    ]
   },
   {
+   "id": 5642,
+   "name": "Recipe: Free Action Potion",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 450,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Alchemy (150)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Free Action Potion.",
+     "y"
+    ],
+    [
+     "Requires Blackmouth Oil (2), Stranglekelp, Leaded Vial",
+     "w"
+    ],
+    [
+     "450",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250984,
    "name": "Recipe: Frenzy Potion",
    "type": "recipe",
@@ -167704,6 +176222,37 @@
     ],
     [
      "625",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 6056,
+   "name": "Recipe: Frost Protection Potion",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Alchemy (190)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Frost Protection Potion.",
+     "y"
+    ],
+    [
+     "Requires Wintersbite, Goldthorn, Leaded Vial",
+     "w"
+    ],
+    [
+     "500",
      "s"
     ]
    ]
@@ -167952,6 +176501,33 @@
     ],
     [
      "100",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 5643,
+   "name": "Recipe: Great Rage Potion",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 500,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Alchemy (175)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Great Rage Potion.",
+     "y"
+    ],
+    [
+     "Requires Large Fang, Kingsblood, Leaded Vial",
+     "w"
+    ],
+    [
+     "500",
      "s"
     ]
    ]
@@ -168980,6 +177556,33 @@
     ],
     [
      "5000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 6329,
+   "name": "Recipe: Loch Frenzy Delight",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 100,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Cooking (50)",
+     "w"
+    ],
+    [
+     "Teaches you how to cook Loch Frenzy Delight.",
+     "y"
+    ],
+    [
+     "Requires Raw Loch Frenzy, Mild Spices",
+     "w"
+    ],
+    [
+     "100",
      "s"
     ]
    ]
@@ -170152,6 +178755,33 @@
    ]
   },
   {
+   "id": 5640,
+   "name": "Recipe: Rage Potion",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 25,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Alchemy (60)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Rage Potion.",
+     "y"
+    ],
+    [
+     "Requires Sharp Claw, Briarthorn, Empty Vial",
+     "w"
+    ],
+    [
+     "25",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 250181,
    "name": "Recipe: Raging Raptor Ribs",
    "type": "recipe",
@@ -170719,6 +179349,33 @@
     ],
     [
      "225",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 263511,
+   "name": "Recipe: Skywall Souffle",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 50,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Cooking (25)",
+     "w"
+    ],
+    [
+     "Teaches you how to cook Skywall Souffle.",
+     "y"
+    ],
+    [
+     "Requires Small Egg, Mild Spices",
+     "w"
+    ],
+    [
+     "50",
      "s"
     ]
    ]
@@ -174081,6 +182738,47 @@
    ]
   },
   {
+   "id": 7280,
+   "name": "Rugged Leather Pants",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 162,
+   "ilvl": 11,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Leather"
+    ],
+    [
+     "51 Armor",
+     "w"
+    ],
+    [
+     "+1 Stamina",
+     "w"
+    ],
+    [
+     "Durability 40 / 40",
+     "w"
+    ],
+    [
+     "Requires Level 6",
+     "w"
+    ],
+    [
+     "162",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 2934,
    "name": "Ruined Leather Scraps",
    "type": "reagent",
@@ -177042,6 +185740,33 @@
    ]
   },
   {
+   "id": 16054,
+   "name": "Schematic: Arcanite Dragonling",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 6000,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Engineering (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to make an Arcanite Dragonling.",
+     "y"
+    ],
+    [
+     "Requires Mithril Mechanical Dragonling, Delicate Arcanite Converter (8), Enchanted Thorium Bar (10), Thorium Widget (6), Gold Power Core (4), Enchanted Leather (6)",
+     "w"
+    ],
+    [
+     "6000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 280326,
    "name": "Schematic: Bent Goggles",
    "type": "recipe",
@@ -177343,6 +186068,37 @@
     ],
     [
      "875",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 21737,
+   "name": "Schematic: Cluster Launcher",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 4000,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (275)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Firework Cluster Launcher.",
+     "y"
+    ],
+    [
+     "Requires Inlaid Mithril Cylinder (3), Goblin Rocket Fuel (3), Truesilver Transformer, Mithril Casing",
+     "w"
+    ],
+    [
+     "4000",
      "s"
     ]
    ]
@@ -178140,6 +186896,37 @@
    ]
   },
   {
+   "id": 21738,
+   "name": "Schematic: Firework Launcher",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 875,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (225)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Firework Launcher.",
+     "y"
+    ],
+    [
+     "Requires Inlaid Mithril Cylinder (2), Goblin Rocket Fuel (2), Unstable Trigger (2), Mithril Casing",
+     "w"
+    ],
+    [
+     "875",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 4411,
    "name": "Schematic: Flame Deflector",
    "type": "recipe",
@@ -178309,6 +187096,33 @@
     ],
     [
      "875",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 18654,
+   "name": "Schematic: Gnomish Alarm-O-Bot",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 4000,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Engineering (265)",
+     "w"
+    ],
+    [
+     "Teaches you how to make an Alarm-O-Bot.",
+     "y"
+    ],
+    [
+     "Requires Thorium Bar (4), Thorium Widget (2), Rugged Leather (4), Star Ruby, Fused Wiring",
+     "w"
+    ],
+    [
+     "4000",
      "s"
     ]
    ]
@@ -178949,6 +187763,37 @@
    ]
   },
   {
+   "id": 286079,
+   "name": "Schematic: Large Purple Rocket",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 275,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (175)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Large Purple Rocket.",
+     "y"
+    ],
+    [
+     "Requires Heavy Blasting Powder, Heavy Leather",
+     "w"
+    ],
+    [
+     "275",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 286085,
    "name": "Schematic: Large Purple Rocket Cluster",
    "type": "recipe",
@@ -179193,6 +188038,64 @@
    ]
   },
   {
+   "id": 16044,
+   "name": "Schematic: Lifelike Mechanical Toad",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 4000,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Engineering (265)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Lifelike Mechanical Toad.",
+     "y"
+    ],
+    [
+     "Requires Living Essence, Thorium Widget (4), Gold Power Core, Rugged Leather",
+     "w"
+    ],
+    [
+     "4000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 11827,
+   "name": "Schematic: Lil' Smoky",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 675,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (205)",
+     "w"
+    ],
+    [
+     "Teaches you how to make your own Lil' Smoky robot.",
+     "y"
+    ],
+    [
+     "Requires Core of Earth, Gyrochronatom (2), Fused Wiring, Mithril Bar (2), Truesilver Bar",
+     "w"
+    ],
+    [
+     "675",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 264222,
    "name": "Schematic: Loot-A-Rang",
    "type": "recipe",
@@ -179304,6 +188207,37 @@
     ],
     [
      "5000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 16046,
+   "name": "Schematic: Masterwork Target Dummy",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 4000,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (275)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Masterwork Target Dummy.",
+     "y"
+    ],
+    [
+     "Requires Mithril Casing, Thorium Tube, Thorium Widget (2), Truesilver Bar, Rugged Leather (2), Runecloth (4)",
+     "w"
+    ],
+    [
+     "4000",
      "s"
     ]
    ]
@@ -179520,6 +188454,37 @@
     ],
     [
      "875",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 11828,
+   "name": "Schematic: Pet Bombling",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 675,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (205)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Pet Bombling.",
+     "y"
+    ],
+    [
+     "Requires Big Iron Bomb, Heart of Fire, Fused Wiring, Mithril Bar (6)",
+     "w"
+    ],
+    [
+     "675",
      "s"
     ]
    ]
@@ -180348,6 +189313,37 @@
    ]
   },
   {
+   "id": 286076,
+   "name": "Schematic: Small Purple Rocket",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 175,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Small Purple Rocket.",
+     "y"
+    ],
+    [
+     "Requires Coarse Blasting Powder, Medium Leather",
+     "w"
+    ],
+    [
+     "175",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 21726,
    "name": "Schematic: Small Red Rocket",
    "type": "recipe",
@@ -180401,6 +189397,68 @@
     ],
     [
      "200",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 286077,
+   "name": "Schematic: Small White Rocket",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 175,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Small White Rocket.",
+     "y"
+    ],
+    [
+     "Requires Coarse Blasting Powder, Medium Leather",
+     "w"
+    ],
+    [
+     "175",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 286078,
+   "name": "Schematic: Small Yellow Rocket",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 175,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (125)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Small Yellow Rocket.",
+     "y"
+    ],
+    [
+     "Requires Coarse Blasting Powder, Medium Leather",
+     "w"
+    ],
+    [
+     "175",
      "s"
     ]
    ]
@@ -181946,6 +191004,56 @@
    ]
   },
   {
+   "id": 3856,
+   "name": "Shadow Crescent Axe",
+   "type": "product",
+   "class": "Axe",
+   "vbuy": null,
+   "vsell": 10386,
+   "ilvl": 40,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Two-Hand",
+     "w",
+     "Axe"
+    ],
+    [
+     "76 - 115 Damage",
+     "w",
+     "Speed 3.30"
+    ],
+    [
+     "(28.9 damage per second)",
+     "w"
+    ],
+    [
+     "+11 Strength",
+     "w"
+    ],
+    [
+     "+10 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 85 / 85",
+     "w"
+    ],
+    [
+     "Requires Level 35",
+     "w"
+    ],
+    [
+     "10386",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 253919,
    "name": "Shadow Gloves",
    "type": "product",
@@ -183421,6 +192529,30 @@
    ]
   },
   {
+   "id": 6450,
+   "name": "Silk Bandage",
+   "type": "product",
+   "class": "Bandages",
+   "vbuy": null,
+   "vsell": 200,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Requires First Aid (100)",
+     "w"
+    ],
+    [
+     "Use: Heals 504 damage over 8 sec.",
+     "g"
+    ],
+    [
+     "200",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 4306,
    "name": "Silk Cloth",
    "type": "reagent",
@@ -184100,6 +193232,55 @@
     ],
     [
      "965",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 10423,
+   "name": "Silvered Bronze Leggings",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 2366,
+   "ilvl": 31,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Mail"
+    ],
+    [
+     "176 Armor",
+     "w"
+    ],
+    [
+     "+7 Strength",
+     "w"
+    ],
+    [
+     "+6 Stamina",
+     "w"
+    ],
+    [
+     "+6 Spirit",
+     "g"
+    ],
+    [
+     "Durability 75 / 75",
+     "w"
+    ],
+    [
+     "Requires Level 26",
+     "w"
+    ],
+    [
+     "2366",
      "s"
     ]
    ]
@@ -185166,6 +194347,51 @@
    ]
   },
   {
+   "id": 252474,
+   "name": "Skulker's Leather Waistguard",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 55,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Waist",
+     "w",
+     "Leather"
+    ],
+    [
+     "89 Armor",
+     "w"
+    ],
+    [
+     "+14 Agility",
+     "w"
+    ],
+    [
+     "+12 Strength",
+     "w"
+    ],
+    [
+     "+10 Stamina",
+     "w"
+    ],
+    [
+     "Durability 35 / 35",
+     "w"
+    ],
+    [
+     "Requires Level 50",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 252522,
    "name": "Skycaller's Leather Belt",
    "type": "product",
@@ -185852,6 +195078,30 @@
    ]
   },
   {
+   "id": 263509,
+   "name": "Skywall Souffle",
+   "type": "product",
+   "class": "Food & Drink",
+   "vbuy": null,
+   "vsell": 100,
+   "ilvl": 15,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Level 5",
+     "w"
+    ],
+    [
+     "Use: Restores 72 health over 18 sec.  Must remain seated while eating. If you spend at least 10 sec eating, you will become well fed and gain 1 Stamina for 15 min. Additionally, experience gained from kills is increased by 5%. (1 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "100",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 5784,
    "name": "Slimy Murloc Scale",
    "type": "reagent",
@@ -186112,6 +195362,26 @@
    ]
   },
   {
+   "id": 21560,
+   "name": "Small Purple Rocket",
+   "type": "product",
+   "class": "Holiday",
+   "vbuy": null,
+   "vsell": 2,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Throw into a firework launcher! (1 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "2",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 11177,
    "name": "Small Radiant Shard",
    "type": "reagent",
@@ -186219,6 +195489,46 @@
    "tt": [
     [
      "82",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 21561,
+   "name": "Small White Rocket",
+   "type": "product",
+   "class": "Holiday",
+   "vbuy": null,
+   "vsell": 6,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Throw into a firework launcher! (1 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "6",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 21562,
+   "name": "Small Yellow Rocket",
+   "type": "product",
+   "class": "Holiday",
+   "vbuy": null,
+   "vsell": 6,
+   "ilvl": 1,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Throw into a firework launcher! (1 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "6",
      "s"
     ]
    ]
@@ -186400,6 +195710,22 @@
    ]
   },
   {
+   "id": 5468,
+   "name": "Soft Frenzy Flesh",
+   "type": "reagent",
+   "class": "Cooking",
+   "vbuy": null,
+   "vsell": 12,
+   "ilvl": 15,
+   "q": 1,
+   "tt": [
+    [
+     "12",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 4312,
    "name": "Soft-soled Linen Boots",
    "type": "product",
@@ -186447,7 +195773,7 @@
   {
    "id": 10505,
    "name": "Solid Blasting Powder",
-   "type": "reagent",
+   "type": "product",
    "class": "Parts",
    "vbuy": null,
    "vsell": 250,
@@ -188025,6 +197351,55 @@
    ]
   },
   {
+   "id": 250599,
+   "name": "Stalwart Helm",
+   "type": "product",
+   "class": "Plate",
+   "vbuy": null,
+   "vsell": 38092,
+   "ilvl": 61,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Plate"
+    ],
+    [
+     "565 Armor",
+     "w"
+    ],
+    [
+     "+12 Strength",
+     "w"
+    ],
+    [
+     "+20 Hit",
+     "g"
+    ],
+    [
+     "+38 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 100 / 100",
+     "w"
+    ],
+    [
+     "Requires Level 56",
+     "w"
+    ],
+    [
+     "38092",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 4406,
    "name": "Standard Scope",
    "type": "product",
@@ -188557,6 +197932,55 @@
     ],
     [
      "957",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 250484,
+   "name": "Sterling Silver Leggings",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 1908,
+   "ilvl": 26,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Mail"
+    ],
+    [
+     "163 Armor",
+     "w"
+    ],
+    [
+     "+3 Strength",
+     "w"
+    ],
+    [
+     "+3 Stamina",
+     "w"
+    ],
+    [
+     "+4 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 70 / 70",
+     "w"
+    ],
+    [
+     "Requires Level 21",
+     "w"
+    ],
+    [
+     "1908",
      "s"
     ]
    ]
@@ -189313,6 +198737,47 @@
    ]
   },
   {
+   "id": 252506,
+   "name": "Stormrider's Leather Hood",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 25,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Leather"
+    ],
+    [
+     "76 Armor",
+     "w"
+    ],
+    [
+     "+10 Stamina",
+     "w"
+    ],
+    [
+     "+9 Spirit",
+     "g"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 20",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 252518,
    "name": "Stormrider's Leather Kilt",
    "type": "product",
@@ -189411,6 +198876,55 @@
     [
      "834",
      "s"
+    ]
+   ]
+  },
+  {
+   "id": 252510,
+   "name": "Stormrider's Leather Tunic",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 27,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "98 Armor",
+     "w"
+    ],
+    [
+     "+6 Intellect",
+     "w"
+    ],
+    [
+     "+6 Stamina",
+     "w"
+    ],
+    [
+     "+10 Spell Power",
+     "g"
+    ],
+    [
+     "+5 Spirit",
+     "g"
+    ],
+    [
+     "Durability 95 / 95",
+     "w"
+    ],
+    [
+     "Requires Level 22",
+     "w"
     ]
    ]
   },
@@ -192988,6 +202502,51 @@
    ]
   },
   {
+   "id": 252552,
+   "name": "Tooled Leather Armor",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 56,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "146 Armor",
+     "w"
+    ],
+    [
+     "+16 Intellect",
+     "w"
+    ],
+    [
+     "+12 Spell Power",
+     "g"
+    ],
+    [
+     "+11 Spirit",
+     "g"
+    ],
+    [
+     "Durability 85 / 85",
+     "w"
+    ],
+    [
+     "Requires Level 51",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 252544,
    "name": "Tooled Leather Belt",
    "type": "product",
@@ -193656,6 +203215,92 @@
    ]
   },
   {
+   "id": 252456,
+   "name": "Totemic Leather Helm",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 1049,
+   "ilvl": 30,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Leather"
+    ],
+    [
+     "84 Armor",
+     "w"
+    ],
+    [
+     "+13 Stamina",
+     "w"
+    ],
+    [
+     "+12 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 60 / 60",
+     "w"
+    ],
+    [
+     "Requires Level 25",
+     "w"
+    ],
+    [
+     "1049",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 252448,
+   "name": "Totemic Leather Hood",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 25,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Leather"
+    ],
+    [
+     "76 Armor",
+     "w"
+    ],
+    [
+     "+10 Stamina",
+     "w"
+    ],
+    [
+     "+9 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 20",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 252458,
    "name": "Totemic Leather Leggings",
    "type": "product",
@@ -193758,6 +203403,55 @@
    ]
   },
   {
+   "id": 252451,
+   "name": "Totemic Leather Tunic",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 27,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "98 Armor",
+     "w"
+    ],
+    [
+     "+5 Intellect",
+     "w"
+    ],
+    [
+     "+8 Strength",
+     "w"
+    ],
+    [
+     "+6 Stamina",
+     "w"
+    ],
+    [
+     "+7 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 95 / 95",
+     "w"
+    ],
+    [
+     "Requires Level 22",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 1080,
    "name": "Tough Condor Meat",
    "type": "reagent",
@@ -193769,6 +203463,51 @@
    "tt": [
     [
      "78",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 8209,
+   "name": "Tough Scorpid Boots",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 8375,
+   "ilvl": 47,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Feet",
+     "w",
+     "Mail"
+    ],
+    [
+     "178 Armor",
+     "w"
+    ],
+    [
+     "+7 Intellect",
+     "w"
+    ],
+    [
+     "+12 Agility",
+     "w"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 42",
+     "w"
+    ],
+    [
+     "8375",
      "s"
     ]
    ]
@@ -194158,6 +203897,26 @@
    ]
   },
   {
+   "id": 21277,
+   "name": "Tranquil Mechanical Yeti",
+   "type": "product",
+   "class": "Pet",
+   "vbuy": null,
+   "vsell": 1250,
+   "ilvl": 60,
+   "q": 1,
+   "tt": [
+    [
+     "Use: Teaches you how to summon this companion.",
+     "g"
+    ],
+    [
+     "1250",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 279256,
    "name": "Tranquil Wristguards",
    "type": "product",
@@ -194391,6 +204150,51 @@
     [
      "Requires Level 15",
      "w"
+    ]
+   ]
+  },
+  {
+   "id": 252513,
+   "name": "Trapper's Leather Helm",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 1008,
+   "ilvl": 30,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Leather"
+    ],
+    [
+     "84 Armor",
+     "w"
+    ],
+    [
+     "+10 Intellect",
+     "w"
+    ],
+    [
+     "+13 Stamina",
+     "w"
+    ],
+    [
+     "Durability 60 / 60",
+     "w"
+    ],
+    [
+     "Requires Level 25",
+     "w"
+    ],
+    [
+     "1008",
+     "s"
     ]
    ]
   },
@@ -195450,6 +205254,52 @@
    ]
   },
   {
+   "id": 249144,
+   "name": "Twisted Nether Wand",
+   "type": "product",
+   "class": "Wand",
+   "vbuy": null,
+   "vsell": 1000,
+   "ilvl": 42,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Ranged",
+     "w",
+     "Wand"
+    ],
+    [
+     "35 - 67 Shadow Damage",
+     "w",
+     "Speed 1.50"
+    ],
+    [
+     "(34.0 damage per second)",
+     "w"
+    ],
+    [
+     "+6 Spell Power",
+     "g"
+    ],
+    [
+     "Durability 55 / 55",
+     "w"
+    ],
+    [
+     "Requires Level 37",
+     "w"
+    ],
+    [
+     "1000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 249456,
    "name": "Twisting Essence Jar",
    "type": "product",
@@ -195690,7 +205540,7 @@
   {
    "id": 10560,
    "name": "Unstable Trigger",
-   "type": "reagent",
+   "type": "product",
    "class": "Parts",
    "vbuy": null,
    "vsell": 1000,
@@ -196484,6 +206334,55 @@
    ]
   },
   {
+   "id": 15054,
+   "name": "Volcanic Leggings",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 8007,
+   "ilvl": 54,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Leather"
+    ],
+    [
+     "124 Armor",
+     "w"
+    ],
+    [
+     "+10 Stamina",
+     "w"
+    ],
+    [
+     "+20 Fire Resistance",
+     "w"
+    ],
+    [
+     "Durability 65 / 65",
+     "w"
+    ],
+    [
+     "Requires Level 49",
+     "w"
+    ],
+    [
+     "Volcanic Armor (0/3)",
+     "y"
+    ],
+    [
+     "8007",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 15055,
    "name": "Volcanic Shoulders",
    "type": "product",
@@ -197034,6 +206933,51 @@
     ],
     [
      "Requires Level 42",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 252475,
+   "name": "Warden's Leather Waistguard",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 55,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Waist",
+     "w",
+     "Leather"
+    ],
+    [
+     "89 Armor",
+     "w"
+    ],
+    [
+     "+12 Strength",
+     "w"
+    ],
+    [
+     "+14 Stamina",
+     "w"
+    ],
+    [
+     "+102 Bonus Armor",
+     "g"
+    ],
+    [
+     "Durability 35 / 35",
+     "w"
+    ],
+    [
+     "Requires Level 50",
      "w"
     ]
    ]
@@ -198469,6 +208413,117 @@
    ]
   },
   {
+   "id": 8212,
+   "name": "Wild Leather Leggings",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 11585,
+   "ilvl": 50,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Leather"
+    ],
+    [
+     "116 Armor",
+     "w"
+    ],
+    [
+     "Durability 65 / 65",
+     "w"
+    ],
+    [
+     "Requires Level 45",
+     "w"
+    ],
+    [
+     "11585",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 8210,
+   "name": "Wild Leather Shoulders",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 5537,
+   "ilvl": 44,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Shoulder",
+     "w",
+     "Leather"
+    ],
+    [
+     "90 Armor",
+     "w"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 39",
+     "w"
+    ],
+    [
+     "5537",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 8211,
+   "name": "Wild Leather Vest",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 8002,
+   "ilvl": 45,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "121 Armor",
+     "w"
+    ],
+    [
+     "Durability 85 / 85",
+     "w"
+    ],
+    [
+     "Requires Level 40",
+     "w"
+    ],
+    [
+     "8002",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 3355,
    "name": "Wild Steelbloom",
    "type": "herb",
@@ -198921,6 +208976,51 @@
    ]
   },
   {
+   "id": 252507,
+   "name": "Wisdom's Leather Hood",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 25,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Leather"
+    ],
+    [
+     "76 Armor",
+     "w"
+    ],
+    [
+     "+10 Stamina",
+     "w"
+    ],
+    [
+     "+6 Spell Damage",
+     "g"
+    ],
+    [
+     "+17 Spell Healing",
+     "g"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 20",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 252519,
    "name": "Wisdom's Leather Leggings",
    "type": "product",
@@ -199027,6 +209127,59 @@
     [
      "868",
      "s"
+    ]
+   ]
+  },
+  {
+   "id": 252511,
+   "name": "Wisdom's Leather Tunic",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 27,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Leather"
+    ],
+    [
+     "98 Armor",
+     "w"
+    ],
+    [
+     "+6 Intellect",
+     "w"
+    ],
+    [
+     "+5 Stamina",
+     "w"
+    ],
+    [
+     "+6 Spell Damage",
+     "g"
+    ],
+    [
+     "+18 Spell Healing",
+     "g"
+    ],
+    [
+     "+6 Spirit",
+     "g"
+    ],
+    [
+     "Durability 95 / 95",
+     "w"
+    ],
+    [
+     "Requires Level 22",
+     "w"
     ]
    ]
   },
@@ -199573,7 +209726,6 @@
   "Treads of Conviction",
   "Boots of Conviction",
   "Demonheart Boots",
-  "Azure Stormsewn Shoes",
   "Manaflare Gloves",
   "Gloves of Conviction",
   "Handguards of Conviction",
@@ -199582,116 +209734,46 @@
   "Pants of Conviction",
   "Leggings of Conviction",
   "Demonheart Leggings",
-  "Azure Stormsewn Leggings",
   "Manaflare Mantle",
   "Mantle of Conviction",
   "Pauldrons of Conviction",
   "Demonheart Spaulders",
-  13422,
-  13423,
-  12325,
   "Cleansing Stew",
   "Critter Cookie",
-  "Barbecued Buzzard Wing",
-  54506,
-  56881,
-  3929,
-  "Loch Frenzy Delight",
   "Grovekeeper Stompers",
   "Grovekeeper Sandals",
   "Grovekeeper Boots",
   "Grovekeeper Treads",
   "Grimstitch Boots",
-  4991,
-  5049,
-  5685,
-  5692,
-  5698,
-  10766,
   "Grovekeeper Trousers",
   "Grovekeeper Kilt",
   "Grovekeeper Legguards",
   "Grovekeeper Leggings",
   "Grimstitch Pants",
-  "Green Leather Armor",
-  "Guardian Armor",
-  "Wild Leather Vest",
-  55085,
-  55091,
-  55158,
-  55159,
-  55160,
-  55161,
-  "Barbaric Gloves",
   "Grovekeeper Grips",
   "Grovekeeper Mitts",
   "Grovekeeper Handguards",
   "Grovekeeper Gauntlets",
   "Grimstitch Gloves",
-  "Green Leather Belt",
-  "Guardian Belt",
-  "Raptor Hide Belt",
-  55092,
-  55094,
-  55095,
-  "Wild Leather Shoulders",
   "Grovekeeper Shoulderpads",
   "Grovekeeper Mantle",
   "Grovekeeper Pauldrons",
   "Grovekeeper Spaulders",
   "Grimstitch Spaulders",
-  "Cloudy Gustwoven Spaulders",
-  55151,
-  55153,
-  55154,
-  55165,
-  55166,
-  55167,
-  "Cloudy Gustwoven Hood",
-  "Cloudy Windraveled Cover",
   "Wildstalker's Gauntlets",
   "Spiritcaller Grips",
   "Spiritcaller Gauntlets",
-  "Tough Scorpid Boots",
   "Wildstalker's Greaves",
   "Spiritcaller Treads",
   "Spiritcaller Greaves",
-  58368,
-  58376,
+  "Wildstalker's Legguards",
+  "Spiritcaller Leggings",
   "Spiritcaller Pants",
   "Wildstalker's Spaulders",
   "Spiritcaller Spaulders",
   "Spiritcaller Epaulets",
-  7504,
-  7513,
-  7657,
-  7658,
-  8001,
-  8002,
-  54214,
-  54413,
-  54430,
   "Smoking Heart of the Mountain",
-  1999,
-  5317,
-  5327,
-  6637,
-  9322,
-  54696,
   "Rune Edge",
-  9451,
-  54822,
-  1850,
-  1991,
-  1992,
-  5341,
-  8219,
-  "Cloudy Skyforged Pauldrons",
-  54711,
-  54712,
-  54713,
-  54714,
-  "Cloudy Skyforged Helm",
   "Justice Spaulders",
   "Justice Epaulets",
   "Justice Pauldrons",
@@ -199708,11 +209790,6 @@
   "Justice Legguards",
   "Legplates of Glory",
   "Legguards of Glory",
-  54805,
-  54809,
-  54811,
-  5328,
-  5334,
   "Demon Forged Breastplate",
   "Ironvine Breastplate",
   "Justice Greaves",
@@ -199721,43 +209798,12 @@
   "Greaves of Glory",
   "Sabatons of Glory",
   "Ironvine Belt",
-  6857,
-  6858,
-  6861,
-  6862,
-  6863,
-  6868,
-  7066,
-  8464,
-  8465,
-  11232,
-  11235,
-  11242,
-  12432,
-  13381,
   "Gnomish Ham Radio",
   "Serrated Strap",
   "9-60 Battery Pack",
   "Goblin \"Boom\" Box",
   "Goblin Radio",
-  13436,
-  13437,
-  59502,
-  59503,
-  59504,
-  59505,
-  "Lesser Troll's Blood Elixir",
-  "Elixir of Lesser Defense",
-  "Elixir of Lesser Agility",
-  "Elixir of Ogre Strength",
-  4004,
-  4006,
-  4007,
-  4209,
-  4210,
   "Draught of Tongues",
-  "Revealing Draught",
-  4414,
-  4415
+  "Revealing Draught"
  ]
 }
