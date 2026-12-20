@@ -26307,55 +26307,6 @@
    ]
   },
   {
-   "id": 12696,
-   "name": "Might of the Timbermaw",
-   "prof": "Leatherworking",
-   "cat": "Leather Chestguards",
-   "output": "Might of the Timbermaw",
-   "output_id": 19044,
-   "yield": 1.0,
-   "req": 53,
-   "learn": {
-    "item": "Pattern: Might of the Timbermaw",
-    "item_id": 19326,
-    "skill": 265,
-    "profession": "Leatherworking",
-    "vbuy": 22000,
-    "vsell": 5500,
-    "quality": "Common"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 30,
-     "item": "Rugged Leather",
-     "id": 8170
-    },
-    {
-     "qty": 2,
-     "item": "Powerful Mojo",
-     "id": 12804
-    },
-    {
-     "qty": 4,
-     "item": "Living Essence",
-     "id": 12803
-    },
-    {
-     "qty": 2,
-     "item": "Cured Rugged Hide",
-     "id": 15407
-    },
-    {
-     "qty": 2,
-     "item": "Rune Thread",
-     "id": 14341
-    }
-   ]
-  },
-  {
    "id": 12819,
    "name": "Blood Tiger Breastplate",
    "prof": "Leatherworking",
@@ -30437,6 +30388,55 @@
     },
     {
      "qty": 4,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
+   "id": 12696,
+   "name": "Might of the Timbermaw",
+   "prof": "Leatherworking",
+   "cat": "Leather Belts",
+   "output": "Might of the Timbermaw",
+   "output_id": 19044,
+   "yield": 1.0,
+   "req": 53,
+   "learn": {
+    "item": "Pattern: Might of the Timbermaw",
+    "item_id": 19326,
+    "skill": 265,
+    "profession": "Leatherworking",
+    "vbuy": 22000,
+    "vsell": 5500,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 30,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 2,
+     "item": "Powerful Mojo",
+     "id": 12804
+    },
+    {
+     "qty": 4,
+     "item": "Living Essence",
+     "id": 12803
+    },
+    {
+     "qty": 2,
+     "item": "Cured Rugged Hide",
+     "id": 15407
+    },
+    {
+     "qty": 2,
      "item": "Rune Thread",
      "id": 14341
     }
@@ -68114,6 +68114,84 @@
    ]
   },
   {
+   "id": 58424,
+   "name": "Swiftfeather Arrow",
+   "prof": "Engineering",
+   "cat": "Ammunition",
+   "output": "Swiftfeather Arrow",
+   "output_id": 274387,
+   "yield": 200.0,
+   "req": 60,
+   "learn": {
+    "item": "Schematic: Swiftfeather Arrow",
+    "item_id": 274389,
+    "skill": 300,
+    "profession": "Engineering",
+    "vbuy": 200000,
+    "vsell": null,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Heavy Thorium Bar",
+     "id": 251291
+    },
+    {
+     "qty": 5,
+     "item": "Light Feather",
+     "id": 17056
+    },
+    {
+     "qty": 1,
+     "item": "Elemental Air",
+     "id": 7069
+    }
+   ]
+  },
+  {
+   "id": 58425,
+   "name": "Swiftstrike Shot",
+   "prof": "Engineering",
+   "cat": "Ammunition",
+   "output": "Swiftstrike Shot",
+   "output_id": 274388,
+   "yield": 200.0,
+   "req": 60,
+   "learn": {
+    "item": "Schematic: Swiftstrike Shot",
+    "item_id": 274390,
+    "skill": 300,
+    "profession": "Engineering",
+    "vbuy": 200000,
+    "vsell": null,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Heavy Thorium Bar",
+     "id": 251291
+    },
+    {
+     "qty": 8,
+     "item": "Dense Stone",
+     "id": 12365
+    },
+    {
+     "qty": 1,
+     "item": "Elemental Earth",
+     "id": 7067
+    }
+   ]
+  },
+  {
    "id": 2420,
    "name": "Rough Boomstick",
    "prof": "Engineering",
@@ -81418,6 +81496,50 @@
      "qty": 9,
      "item": "Dreamfoil",
      "id": 13463
+    },
+    {
+     "qty": 1,
+     "item": "Imbued Vial",
+     "id": 18256
+    }
+   ]
+  },
+  {
+   "id": 58413,
+   "name": "Flask of Natural Swiftness",
+   "prof": "Alchemy",
+   "cat": "Flasks",
+   "output": "Flask of Natural Swiftness",
+   "output_id": 274276,
+   "yield": 1.0,
+   "req": 55,
+   "learn": {
+    "item": "Recipe: Flask of Natural Swiftness",
+    "item_id": 274280,
+    "skill": 300,
+    "profession": "Alchemy",
+    "vbuy": 200000,
+    "vsell": null,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Death Lotus",
+     "id": 248822
+    },
+    {
+     "qty": 18,
+     "item": "Marefoil",
+     "id": 248823
+    },
+    {
+     "qty": 6,
+     "item": "Icecap",
+     "id": 13467
     },
     {
      "qty": 1,
@@ -109974,6 +110096,30 @@
     ],
     [
      "Use: Increases your Stamina by 30. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain 2% reduced chance to be dodged or parried.\r\n\r\nLasts for 2 hrs. You can only have the effect of one flask at a time. This effect persists through death. (3 Sec Cooldown)",
+     "g"
+    ],
+    [
+     "5000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 274276,
+   "name": "Flask of Natural Swiftness",
+   "type": "product",
+   "class": "Flasks",
+   "vbuy": null,
+   "vsell": 5000,
+   "ilvl": 60,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Level 55",
+     "w"
+    ],
+    [
+     "Use: Increases your Stamina by 30. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain 2% Haste.\r\n\r\nLasts for 2 hrs. You can only have the effect of one flask at a time. This effect persists through death. (3 Sec Cooldown)",
      "g"
     ],
     [
@@ -175884,6 +176030,33 @@
    ]
   },
   {
+   "id": 274280,
+   "name": "Recipe: Flask of Natural Swiftness",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Alchemy (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Flask of Natural Swiftness.",
+     "y"
+    ],
+    [
+     "Requires Death Lotus, Marefoil (18), Icecap (6), Imbued Vial",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 13518,
    "name": "Recipe: Flask of Petrification",
    "type": "recipe",
@@ -189523,6 +189696,60 @@
    ]
   },
   {
+   "id": 274389,
+   "name": "Schematic: Swiftfeather Arrow",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Swiftfeather Arrows.",
+     "y"
+    ],
+    [
+     "Requires Heavy Thorium Bar (8), Light Feather (5), Elemental Air",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 274390,
+   "name": "Schematic: Swiftstrike Shot",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Engineering (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Swiftstrike Shots.",
+     "y"
+    ],
+    [
+     "Requires Heavy Thorium Bar (8), Dense Stone (8), Elemental Earth",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 16041,
    "name": "Schematic: Thorium Grenade",
    "type": "recipe",
@@ -200291,6 +200518,32 @@
    ]
   },
   {
+   "id": 274387,
+   "name": "Swiftfeather Arrow",
+   "type": "product",
+   "class": "Arrow",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 65,
+   "q": 4,
+   "tt": [
+    [
+     "Ammo",
+     "w",
+     "Arrow"
+    ],
+    [
+     "Adds 24.5 damage per second",
+     "w",
+     ""
+    ],
+    [
+     "Requires Level 60",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 2459,
    "name": "Swiftness Potion",
    "type": "product",
@@ -200311,6 +200564,32 @@
     [
      "25",
      "s"
+    ]
+   ]
+  },
+  {
+   "id": 274388,
+   "name": "Swiftstrike Shot",
+   "type": "product",
+   "class": "Bullet",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 65,
+   "q": 4,
+   "tt": [
+    [
+     "Ammo",
+     "w",
+     "Bullet"
+    ],
+    [
+     "Adds 24.5 damage per second",
+     "w",
+     ""
+    ],
+    [
+     "Requires Level 60",
+     "w"
     ]
    ]
   },
@@ -209519,15 +209798,12 @@
   "Greaves of Glory",
   "Sabatons of Glory",
   "Ironvine Belt",
-  "Swiftfeather Arrow",
-  "Swiftstrike Shot",
   "Gnomish Ham Radio",
   "Serrated Strap",
   "9-60 Battery Pack",
   "Goblin \"Boom\" Box",
   "Goblin Radio",
   "Draught of Tongues",
-  "Revealing Draught",
-  "Flask of Natural Swiftness"
+  "Revealing Draught"
  ]
 }
