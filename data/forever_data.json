@@ -42707,15 +42707,7 @@
    "output_id": null,
    "yield": 5.0,
    "req": 0,
-   "learn": {
-    "item": "Formula: Enchant Cloak - Agility",
-    "item_id": 274399,
-    "skill": 300,
-    "profession": "Enchanting",
-    "vbuy": 7500,
-    "vsell": 1500,
-    "quality": "Rare"
-   },
+   "learn": null,
    "desc": "Permanently enchant a Cloak to add 5 to agility.",
    "trainer": null,
    "wowhead": null,
@@ -59570,15 +59562,7 @@
    "output_id": 250579,
    "yield": 1.0,
    "req": 42,
-   "learn": {
-    "item": "Plans: Prefect's Pauldrons",
-    "item_id": 251431,
-    "skill": 210,
-    "profession": "Blacksmithing",
-    "vbuy": 5250,
-    "vsell": 1050,
-    "quality": "Rare"
-   },
+   "learn": null,
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -111968,33 +111952,6 @@
     ],
     [
      "75",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 274399,
-   "name": "Formula: Enchant Cloak - Agility",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 1500,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Enchanting (300)",
-     "w"
-    ],
-    [
-     "Use: Teaches you how to permanently enchant cloaks to give +5 Agility.",
-     "g"
-    ],
-    [
-     "1500",
      "s"
     ]
    ]
@@ -167234,37 +167191,6 @@
     ],
     [
      "4000",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 251431,
-   "name": "Plans: Prefect's Pauldrons",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 1050,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (210)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Prefect's Pauldrons.",
-     "y"
-    ],
-    [
-     "Requires Mithril Bar (12), Solid Grinding Stone (2), Sandpaper (6), Sulfuric Acid (4), Golden Pearl, Large Glowing Shard",
-     "w"
-    ],
-    [
-     "1050",
      "s"
     ]
    ]
