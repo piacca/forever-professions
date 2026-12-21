@@ -22114,6 +22114,94 @@
    ]
   },
   {
+   "id": 58577,
+   "name": "Bileblister Boots",
+   "prof": "Leatherworking",
+   "cat": "Leather Boots",
+   "output": "Bileblister Boots",
+   "output_id": 275612,
+   "yield": 1.0,
+   "req": 53,
+   "learn": {
+    "item": "Pattern: Bileblister Boots",
+    "item_id": 275588,
+    "skill": 295,
+    "profession": "Leatherworking",
+    "vbuy": 75000,
+    "vsell": 18750,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 15,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 3,
+     "item": "Enchanted Leather",
+     "id": 12810
+    },
+    {
+     "qty": 3,
+     "item": "Essence of Air",
+     "id": 7082
+    },
+    {
+     "qty": 6,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
+   "id": 58580,
+   "name": "Hivethrasher's Boots",
+   "prof": "Leatherworking",
+   "cat": "Leather Boots",
+   "output": "Hivethrasher's Boots",
+   "output_id": 275615,
+   "yield": 1.0,
+   "req": 53,
+   "learn": {
+    "item": "Pattern: Hivethrasher's Boots",
+    "item_id": 275591,
+    "skill": 295,
+    "profession": "Leatherworking",
+    "vbuy": 75000,
+    "vsell": 18750,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 15,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 3,
+     "item": "Enchanted Leather",
+     "id": 12810
+    },
+    {
+     "qty": 3,
+     "item": "Essence of Earth",
+     "id": 7076
+    },
+    {
+     "qty": 6,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
    "id": 58724,
    "name": "Cloudy Gustwoven Boots",
    "prof": "Leatherworking",
@@ -29301,6 +29389,50 @@
    ]
   },
   {
+   "id": 58578,
+   "name": "Hivethrasher's Claws",
+   "prof": "Leatherworking",
+   "cat": "Leather Gauntlets",
+   "output": "Hivethrasher's Claws",
+   "output_id": 275613,
+   "yield": 1.0,
+   "req": 53,
+   "learn": {
+    "item": "Pattern: Hivethrasher's Claws",
+    "item_id": 275589,
+    "skill": 285,
+    "profession": "Leatherworking",
+    "vbuy": 75000,
+    "vsell": 18750,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 12,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 3,
+     "item": "Enchanted Leather",
+     "id": 12810
+    },
+    {
+     "qty": 3,
+     "item": "Essence of Earth",
+     "id": 7076
+    },
+    {
+     "qty": 6,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
    "id": 58721,
    "name": "Cloudy Gustwoven Gloves",
    "prof": "Leatherworking",
@@ -31429,6 +31561,50 @@
      "qty": 3,
      "item": "Essence of Air",
      "id": 7082
+    },
+    {
+     "qty": 6,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
+   "id": 58579,
+   "name": "Hivethrasher's Girdle",
+   "prof": "Leatherworking",
+   "cat": "Leather Belts",
+   "output": "Hivethrasher's Girdle",
+   "output_id": 275614,
+   "yield": 1.0,
+   "req": 53,
+   "learn": {
+    "item": "Pattern: Hivethrasher's Girdle",
+    "item_id": 275590,
+    "skill": 290,
+    "profession": "Leatherworking",
+    "vbuy": 75000,
+    "vsell": 18750,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 18,
+     "item": "Rugged Leather",
+     "id": 8170
+    },
+    {
+     "qty": 3,
+     "item": "Enchanted Leather",
+     "id": 12810
+    },
+    {
+     "qty": 3,
+     "item": "Essence of Earth",
+     "id": 7076
     },
     {
      "qty": 6,
@@ -35839,6 +36015,50 @@
     },
     {
      "qty": 1,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
+   "id": 58581,
+   "name": "Scalegut Clenchers",
+   "prof": "Leatherworking",
+   "cat": "Mail Gauntlets",
+   "output": "Scalegut Clenchers",
+   "output_id": 275616,
+   "yield": 1.0,
+   "req": 53,
+   "learn": {
+    "item": "Pattern: Scalegut Clenchers",
+    "item_id": 275592,
+    "skill": 285,
+    "profession": "Leatherworking",
+    "vbuy": 75000,
+    "vsell": 18750,
+    "quality": "Rare"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 5,
+     "item": "Heavy Scorpid Scale",
+     "id": 15408
+    },
+    {
+     "qty": 3,
+     "item": "Enchanted Leather",
+     "id": 12810
+    },
+    {
+     "qty": 3,
+     "item": "Essence of Fire",
+     "id": 7078
+    },
+    {
+     "qty": 6,
      "item": "Rune Thread",
      "id": 14341
     }
@@ -86681,6 +86901,55 @@
    ]
   },
   {
+   "id": 275612,
+   "name": "Bileblister Boots",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 17451,
+   "ilvl": 58,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Feet",
+     "w",
+     "Leather"
+    ],
+    [
+     "114 Armor",
+     "w"
+    ],
+    [
+     "+22 Spell Power",
+     "g"
+    ],
+    [
+     "+8 Nature Resistance",
+     "w"
+    ],
+    [
+     "+8 Spirit",
+     "g"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 53",
+     "w"
+    ],
+    [
+     "17451",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 275610,
    "name": "Bileblister Claws",
    "type": "product",
@@ -125514,6 +125783,153 @@
    ]
   },
   {
+   "id": 275615,
+   "name": "Hivethrasher's Boots",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 16390,
+   "ilvl": 58,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Feet",
+     "w",
+     "Leather"
+    ],
+    [
+     "114 Armor",
+     "w"
+    ],
+    [
+     "+19 Agility",
+     "w"
+    ],
+    [
+     "+10 Stamina",
+     "w"
+    ],
+    [
+     "+4 Nature Resistance",
+     "w"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 53",
+     "w"
+    ],
+    [
+     "16390",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 275613,
+   "name": "Hivethrasher's Claws",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 11738,
+   "ilvl": 58,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Hands",
+     "w",
+     "Leather"
+    ],
+    [
+     "103 Armor",
+     "w"
+    ],
+    [
+     "+7 Agility",
+     "w"
+    ],
+    [
+     "+20 Stamina",
+     "w"
+    ],
+    [
+     "+7 Nature Resistance",
+     "w"
+    ],
+    [
+     "Durability 35 / 35",
+     "w"
+    ],
+    [
+     "Requires Level 53",
+     "w"
+    ],
+    [
+     "11738",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 275614,
+   "name": "Hivethrasher's Girdle",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 11780,
+   "ilvl": 58,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Waist",
+     "w",
+     "Leather"
+    ],
+    [
+     "93 Armor",
+     "w"
+    ],
+    [
+     "+7 Agility",
+     "w"
+    ],
+    [
+     "+21 Stamina",
+     "w"
+    ],
+    [
+     "+4 Nature Resistance",
+     "w"
+    ],
+    [
+     "Durability 35 / 35",
+     "w"
+    ],
+    [
+     "Requires Level 53",
+     "w"
+    ],
+    [
+     "11780",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 17194,
    "name": "Holiday Spices",
    "type": "vendor",
@@ -139864,6 +140280,41 @@
    ]
   },
   {
+   "id": 275588,
+   "name": "Pattern: Bileblister Boots",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 18750,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (295)",
+     "w"
+    ],
+    [
+     "Requires Cenarion Circle - Honored",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Bileblister Boots.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (15), Enchanted Leather (3), Essence of Air (3), Rune Thread (6)",
+     "w"
+    ],
+    [
+     "18750",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 275586,
    "name": "Pattern: Bileblister Claws",
    "type": "recipe",
@@ -148222,6 +148673,111 @@
    ]
   },
   {
+   "id": 275591,
+   "name": "Pattern: Hivethrasher's Boots",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 18750,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (295)",
+     "w"
+    ],
+    [
+     "Requires Cenarion Circle - Honored",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Hivethrasher's Boots.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (15), Enchanted Leather (3), Essence of Earth (3), Rune Thread (6)",
+     "w"
+    ],
+    [
+     "18750",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 275589,
+   "name": "Pattern: Hivethrasher's Claws",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 18750,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (285)",
+     "w"
+    ],
+    [
+     "Requires Cenarion Circle - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Hivethrasher's Claws.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (12), Enchanted Leather (3), Essence of Earth (3), Rune Thread (6)",
+     "w"
+    ],
+    [
+     "18750",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 275590,
+   "name": "Pattern: Hivethrasher's Girdle",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 18750,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (290)",
+     "w"
+    ],
+    [
+     "Requires Cenarion Circle - Honored",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Hivethrasher's Girdle.",
+     "y"
+    ],
+    [
+     "Requires Rugged Leather (18), Enchanted Leather (3), Essence of Earth (3), Rune Thread (6)",
+     "w"
+    ],
+    [
+     "18750",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 4355,
    "name": "Pattern: Icy Cloak",
    "type": "recipe",
@@ -152862,6 +153418,41 @@
     ],
     [
      "Requires Heavy Scorpid Scale (7), Enchanted Leather (3), Essence of Fire (3), Rune Thread (6)",
+     "w"
+    ],
+    [
+     "18750",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 275592,
+   "name": "Pattern: Scalegut Clenchers",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 18750,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (285)",
+     "w"
+    ],
+    [
+     "Requires Cenarion Circle - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Scalegut Clenchers.",
+     "y"
+    ],
+    [
+     "Requires Heavy Scorpid Scale (5), Enchanted Leather (3), Essence of Fire (3), Rune Thread (6)",
      "w"
     ],
     [
@@ -184993,6 +185584,55 @@
    ]
   },
   {
+   "id": 275616,
+   "name": "Scalegut Clenchers",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 13126,
+   "ilvl": 58,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Hands",
+     "w",
+     "Mail"
+    ],
+    [
+     "215 Armor",
+     "w"
+    ],
+    [
+     "+11 Agility",
+     "w"
+    ],
+    [
+     "+19 Stamina",
+     "w"
+    ],
+    [
+     "+5 Nature Resistance",
+     "w"
+    ],
+    [
+     "Durability 40 / 40",
+     "w"
+    ],
+    [
+     "Requires Level 53",
+     "w"
+    ],
+    [
+     "13126",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 275618,
    "name": "Scalegut Treaders",
    "type": "product",
@@ -209105,8 +209745,6 @@
   "Grovekeeper Boots",
   "Grovekeeper Treads",
   "Grimstitch Boots",
-  "Bileblister Boots",
-  "Hivethrasher's Boots",
   "Grovekeeper Trousers",
   "Grovekeeper Kilt",
   "Grovekeeper Legguards",
@@ -209117,8 +209755,6 @@
   "Grovekeeper Handguards",
   "Grovekeeper Gauntlets",
   "Grimstitch Gloves",
-  "Hivethrasher's Claws",
-  "Hivethrasher's Girdle",
   "Grovekeeper Shoulderpads",
   "Grovekeeper Mantle",
   "Grovekeeper Pauldrons",
@@ -209127,7 +209763,6 @@
   "Wildstalker's Gauntlets",
   "Spiritcaller Grips",
   "Spiritcaller Gauntlets",
-  "Scalegut Clenchers",
   "Wildstalker's Greaves",
   "Spiritcaller Treads",
   "Spiritcaller Greaves",
