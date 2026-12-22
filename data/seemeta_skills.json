@@ -13569,19 +13569,6 @@
    },
    {
     "kind": "item",
-    "id": 260826,
-    "name": "Gnomish Weather Machine NYI",
-    "colors": [
-     300,
-     320,
-     330,
-     340
-    ],
-    "skill": 300,
-    "source": "Schematic: Gnomish Weather Machine skill 300"
-   },
-   {
-    "kind": "item",
     "id": 260820,
     "name": "SAF-T Emergency Ripper: Everlook",
     "colors": [
@@ -27055,19 +27042,6 @@
     ],
     "skill": 280,
     "source": "Manual: Powerful Poultice skill 280"
-   },
-   {
-    "kind": "item",
-    "id": 23684,
-    "name": "Crystal Infused Bandage",
-    "colors": [
-     null,
-     300,
-     330,
-     360
-    ],
-    "skill": null,
-    "source": "No recipe item, usually learned from a trainer"
    },
    {
     "kind": "item",

@@ -12969,50 +12969,6 @@
    ]
   },
   {
-   "id": 58763,
-   "name": "Cloudy Stormsewn Cowl",
-   "prof": "Tailoring",
-   "cat": "Hoods",
-   "output": "Cloudy Stormsewn Cowl",
-   "output_id": 277046,
-   "yield": 1.0,
-   "req": 30,
-   "learn": {
-    "item": "Pattern: Cloudy Stormsewn Cowl",
-    "item_id": 276982,
-    "skill": 175,
-    "profession": "Tailoring",
-    "vbuy": 100000,
-    "vsell": 25000,
-    "quality": "Uncommon"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 7,
-     "item": "Bolt of Silk Cloth",
-     "id": 4305
-    },
-    {
-     "qty": 2,
-     "item": "Lesser Mystic Essence",
-     "id": 11134
-    },
-    {
-     "qty": 1,
-     "item": "Heavy Silken Thread",
-     "id": 8343
-    },
-    {
-     "qty": 8,
-     "item": "Bleach",
-     "id": 2324
-    }
-   ]
-  },
-  {
    "id": 58765,
    "name": "Azure Stormsewn Cowl",
    "prof": "Tailoring",
@@ -23979,40 +23935,6 @@
    ]
   },
   {
-   "id": 58741,
-   "name": "Azure Windraveled Pants",
-   "prof": "Leatherworking",
-   "cat": "Leather Legguards",
-   "output": "Azure Windraveled Pants",
-   "output_id": 277032,
-   "yield": 1.0,
-   "req": 7,
-   "learn": {
-    "item": "Pattern: Azure Windraveled Pants",
-    "item_id": 276968,
-    "skill": 60,
-    "profession": "Leatherworking",
-    "vbuy": 1250,
-    "vsell": 312,
-    "quality": "Uncommon"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 7,
-     "item": "Light Leather",
-     "id": 2318
-    },
-    {
-     "qty": 2,
-     "item": "Coarse Thread",
-     "id": 2320
-    }
-   ]
-  },
-  {
    "id": 58885,
    "name": "Elderwild Pants",
    "prof": "Leatherworking",
@@ -27622,45 +27544,6 @@
      "qty": 1,
      "item": "Silken Thread",
      "id": 4291
-    }
-   ]
-  },
-  {
-   "id": 4421,
-   "name": "Deviate Scale Gloves",
-   "prof": "Leatherworking",
-   "cat": "Leather Gauntlets",
-   "output": "Deviate Scale Gloves",
-   "output_id": 6467,
-   "yield": 1.0,
-   "req": 16,
-   "learn": {
-    "item": "Pattern: Deviate Scale Gloves",
-    "item_id": 6475,
-    "skill": 80,
-    "profession": "Leatherworking",
-    "vbuy": 1500,
-    "vsell": 375,
-    "quality": "Common"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 2,
-     "item": "Perfect Deviate Scale",
-     "id": 6471
-    },
-    {
-     "qty": 6,
-     "item": "Deviate Scale",
-     "id": 6470
-    },
-    {
-     "qty": 2,
-     "item": "Fine Thread",
-     "id": 2321
     }
    ]
   },
@@ -47485,50 +47368,6 @@
    ]
   },
   {
-   "id": 58881,
-   "name": "Idol of Swiftness",
-   "prof": "Enchanting",
-   "cat": "Relics",
-   "output": "Idol of Swiftness",
-   "output_id": 279250,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Formula: Idol of Swiftness",
-    "item_id": 279299,
-    "skill": 300,
-    "profession": "Enchanting",
-    "vbuy": 500000,
-    "vsell": 125000,
-    "quality": "Epic"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 1,
-     "item": "Malleable Essence of Nature",
-     "id": 274030
-    },
-    {
-     "qty": 1,
-     "item": "Nexus Crystal",
-     "id": 20725
-    },
-    {
-     "qty": 2,
-     "item": "Greater Eternal Essence",
-     "id": 16203
-    },
-    {
-     "qty": 12,
-     "item": "Illusion Dust",
-     "id": 16204
-    }
-   ]
-  },
-  {
    "id": 58882,
    "name": "Idol of the Ursine Twins",
    "prof": "Enchanting",
@@ -58565,45 +58404,6 @@
    ]
   },
   {
-   "id": 58715,
-   "name": "Cloudy Skyforged Helm",
-   "prof": "Blacksmithing",
-   "cat": "Mail Helmets",
-   "output": "Cloudy Skyforged Helm",
-   "output_id": 277040,
-   "yield": 1.0,
-   "req": 30,
-   "learn": {
-    "item": "Plans: Cloudy Skyforged Helm",
-    "item_id": 276976,
-    "skill": 175,
-    "profession": "Blacksmithing",
-    "vbuy": 100000,
-    "vsell": 25000,
-    "quality": "Uncommon"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 18,
-     "item": "Iron Bar",
-     "id": 3575
-    },
-    {
-     "qty": 5,
-     "item": "Heavy Grinding Stone",
-     "id": 3486
-    },
-    {
-     "qty": 1,
-     "item": "Small Lustrous Pearl",
-     "id": 5498
-    }
-   ]
-  },
-  {
    "id": 58717,
    "name": "Azure Skyforged Helm",
    "prof": "Blacksmithing",
@@ -68679,50 +68479,6 @@
    ]
   },
   {
-   "id": 58904,
-   "name": "Hyper Deluxe Sniper Rifle Mk XVII",
-   "prof": "Engineering",
-   "cat": "Ranged Weapons",
-   "output": "Hyper Deluxe Sniper Rifle Mk XVII",
-   "output_id": 279273,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Schematic: Hyper Deluxe Sniper Rifle Mk XVII",
-    "item_id": 279322,
-    "skill": 300,
-    "profession": "Engineering",
-    "vbuy": 500000,
-    "vsell": 125000,
-    "quality": "Epic"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 4,
-     "item": "Malleable Essence of Nature",
-     "id": 274030
-    },
-    {
-     "qty": 2,
-     "item": "Legionite Bar",
-     "id": 251290
-    },
-    {
-     "qty": 10,
-     "item": "Heavy Thorium Bar",
-     "id": 251291
-    },
-    {
-     "qty": 1,
-     "item": "Azerothian Diamond",
-     "id": 12800
-    }
-   ]
-  },
-  {
    "id": 59485,
    "name": "Satchel of Copper Bombs",
    "prof": "Engineering",
@@ -71293,50 +71049,6 @@
      "qty": 1,
      "item": "SAF-T Casing",
      "id": 260804
-    }
-   ]
-  },
-  {
-   "id": 56789,
-   "name": "Gnomish Poultryizer",
-   "prof": "Engineering",
-   "cat": "Gadgets",
-   "output": "Gnomish Poultryizer",
-   "output_id": 260824,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Schematic: Gnomish Poultryizer",
-    "item_id": 264234,
-    "skill": 300,
-    "profession": "Engineering",
-    "vbuy": 7500,
-    "vsell": 1500,
-    "quality": "Common"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 10,
-     "item": "Illusion Dust",
-     "id": 16204
-    },
-    {
-     "qty": 2,
-     "item": "Large Brilliant Shard",
-     "id": 14344
-    },
-    {
-     "qty": 2,
-     "item": "Azerothium Bar",
-     "id": 249726
-    },
-    {
-     "qty": 2,
-     "item": "Legionite Bar",
-     "id": 251290
     }
    ]
   },
@@ -74007,32 +73719,6 @@
      "qty": 1,
      "item": "Rugged Leather",
      "id": 8170
-    }
-   ]
-  },
-  {
-   "id": 52650,
-   "name": "Reagent Bot",
-   "prof": "Engineering",
-   "cat": "Camping",
-   "output": "Reagent Bot",
-   "output_id": 279950,
-   "yield": 1.0,
-   "req": 0,
-   "learn": null,
-   "desc": "Craft a Reagent Bot.",
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 1,
-     "item": "Handful of Copper Bolts",
-     "id": 4359
-    },
-    {
-     "qty": 1,
-     "item": "Copper Tube",
-     "id": 4361
     }
    ]
   },
@@ -85555,43 +85241,6 @@
    ]
   },
   {
-   "id": 277032,
-   "name": "Azure Windraveled Pants",
-   "type": "product",
-   "class": "Leather",
-   "vbuy": null,
-   "vsell": null,
-   "ilvl": 12,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Legs",
-     "w",
-     "Leather"
-    ],
-    [
-     "54 Armor",
-     "w"
-    ],
-    [
-     "+2 Stamina",
-     "w"
-    ],
-    [
-     "Durability 45 / 45",
-     "w"
-    ],
-    [
-     "Requires Level 7",
-     "w"
-    ]
-   ]
-  },
-  {
    "id": 277031,
    "name": "Azure Windraveled Strap",
    "type": "product",
@@ -95487,47 +95136,6 @@
    ]
   },
   {
-   "id": 277040,
-   "name": "Cloudy Skyforged Helm",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": null,
-   "ilvl": 35,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Head",
-     "w",
-     "Mail"
-    ],
-    [
-     "173 Armor",
-     "w"
-    ],
-    [
-     "+9 Strength",
-     "w"
-    ],
-    [
-     "+9 Stamina",
-     "w"
-    ],
-    [
-     "Durability 60 / 60",
-     "w"
-    ],
-    [
-     "Requires Level 30",
-     "w"
-    ]
-   ]
-  },
-  {
    "id": 276996,
    "name": "Cloudy Skyforged Legguards",
    "type": "product",
@@ -95675,47 +95283,6 @@
     ],
     [
      "Requires Level 5",
-     "w"
-    ]
-   ]
-  },
-  {
-   "id": 277046,
-   "name": "Cloudy Stormsewn Cowl",
-   "type": "product",
-   "class": "Cloth",
-   "vbuy": null,
-   "vsell": null,
-   "ilvl": 35,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Head",
-     "w",
-     "Cloth"
-    ],
-    [
-     "38 Armor",
-     "w"
-    ],
-    [
-     "+9 Intellect",
-     "w"
-    ],
-    [
-     "+9 Stamina",
-     "w"
-    ],
-    [
-     "Durability 45 / 45",
-     "w"
-    ],
-    [
-     "Requires Level 30",
      "w"
     ]
    ]
@@ -101625,51 +101192,6 @@
     ],
     [
      "413",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 6467,
-   "name": "Deviate Scale Gloves",
-   "type": "product",
-   "class": "Leather",
-   "vbuy": null,
-   "vsell": 420,
-   "ilvl": 21,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Hands",
-     "w",
-     "Leather"
-    ],
-    [
-     "49 Armor",
-     "w"
-    ],
-    [
-     "+3 Agility",
-     "w"
-    ],
-    [
-     "+3 Stamina",
-     "w"
-    ],
-    [
-     "Durability 25 / 25",
-     "w"
-    ],
-    [
-     "Requires Level 16",
-     "w"
-    ],
-    [
-     "420",
      "s"
     ]
    ]
@@ -113729,37 +113251,6 @@
    ]
   },
   {
-   "id": 279299,
-   "name": "Formula: Idol of Swiftness",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 125000,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Enchanting (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Idol of Swiftness.",
-     "y"
-    ],
-    [
-     "Requires Malleable Essence of Nature, Nexus Crystal, Greater Eternal Essence (2), Illusion Dust (12)",
-     "w"
-    ],
-    [
-     "125000",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 249529,
    "name": "Formula: Idol of the Dream",
    "type": "recipe",
@@ -117810,43 +117301,6 @@
     ],
     [
      "750",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 260824,
-   "name": "Gnomish Poultryizer",
-   "type": "product",
-   "class": "Miscellaneous",
-   "vbuy": null,
-   "vsell": 5000,
-   "ilvl": 60,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Unique-Equipped",
-     "w"
-    ],
-    [
-     "Trinket",
-     "w",
-     ""
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "Use: Turns the target into a chicken for 15 sec. Well, that is assuming the transmogrification polarity has not been reversed... (5 Min Cooldown)",
-     "g"
-    ],
-    [
-     "5000",
      "s"
     ]
    ]
@@ -126199,60 +125653,6 @@
    ]
   },
   {
-   "id": 279273,
-   "name": "Hyper Deluxe Sniper Rifle Mk XVII",
-   "type": "product",
-   "class": "Gun",
-   "vbuy": null,
-   "vsell": 66347,
-   "ilvl": 65,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Ranged",
-     "w",
-     "Gun"
-    ],
-    [
-     "64 - 120 Damage",
-     "w",
-     "Speed 2.50"
-    ],
-    [
-     "(36.8 damage per second)",
-     "w"
-    ],
-    [
-     "+8 Stamina",
-     "w"
-    ],
-    [
-     "+21 Ranged Attack Power",
-     "g"
-    ],
-    [
-     "+6 Spirit",
-     "g"
-    ],
-    [
-     "Durability 90 / 90",
-     "w"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "66347",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 18638,
    "name": "Hyper-Radiant Flame Reflector",
    "type": "product",
@@ -126724,39 +126124,6 @@
     ],
     [
      "50712",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 279250,
-   "name": "Idol of Swiftness",
-   "type": "product",
-   "class": "Idol",
-   "vbuy": null,
-   "vsell": 18929,
-   "ilvl": 65,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Relic",
-     "w",
-     "Idol"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "Equip: Reduces the cooldown of your Swiftmend spell by 3 sec.",
-     "g"
-    ],
-    [
-     "18929",
      "s"
     ]
    ]
@@ -139936,41 +139303,6 @@
    ]
   },
   {
-   "id": 276968,
-   "name": "Pattern: Azure Windraveled Pants",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 312,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Leatherworking (60)",
-     "w"
-    ],
-    [
-     "Requires Nightclaw Druids - Honored",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Azure Windraveled Pants.",
-     "y"
-    ],
-    [
-     "Requires Light Leather (7), Coarse Thread (2)",
-     "w"
-    ],
-    [
-     "312",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 276967,
    "name": "Pattern: Azure Windraveled Strap",
    "type": "recipe",
@@ -142962,41 +142294,6 @@
    ]
   },
   {
-   "id": 276982,
-   "name": "Pattern: Cloudy Stormsewn Cowl",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 25000,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Tailoring (175)",
-     "w"
-    ],
-    [
-     "Requires Earthen Ring - Friendly",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Cloudy Stormsewn Cowl.",
-     "y"
-    ],
-    [
-     "Requires Bolt of Silk Cloth (7), Lesser Mystic Essence (2), Heavy Silken Thread, Bleach (8)",
-     "w"
-    ],
-    [
-     "25000",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 276947,
    "name": "Pattern: Cloudy Stormsewn Cuffs",
    "type": "recipe",
@@ -144275,33 +143572,6 @@
     ],
     [
      "137",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 6475,
-   "name": "Pattern: Deviate Scale Gloves",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 375,
-   "q": 1,
-   "tt": [
-    [
-     "Requires Leatherworking (80)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Deviate Scale Gloves.",
-     "y"
-    ],
-    [
-     "Requires Perfect Deviate Scale (2), Deviate Scale (6), Fine Thread (2)",
-     "w"
-    ],
-    [
-     "375",
      "s"
     ]
    ]
@@ -162024,41 +161294,6 @@
    ]
   },
   {
-   "id": 276976,
-   "name": "Plans: Cloudy Skyforged Helm",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 25000,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (175)",
-     "w"
-    ],
-    [
-     "Requires Earthen Ring - Friendly",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Cloudy Skyforged Helm.",
-     "y"
-    ],
-    [
-     "Requires Iron Bar (18), Heavy Grinding Stone (5), Small Lustrous Pearl",
-     "w"
-    ],
-    [
-     "25000",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 276932,
    "name": "Plans: Cloudy Skyforged Legguards",
    "type": "recipe",
@@ -173940,26 +173175,6 @@
     [
      "Requires Level 25",
      "w"
-    ]
-   ]
-  },
-  {
-   "id": 279950,
-   "name": "Reagent Bot",
-   "type": "product",
-   "class": "Other",
-   "vbuy": null,
-   "vsell": null,
-   "ilvl": 4,
-   "q": 1,
-   "tt": [
-    [
-     "Requires Engineering (20)",
-     "w"
-    ],
-    [
-     "Use: Summons a Reagent Bot that allows you and others nearby to purchase reagents.\r\n\r\nRequires a Campfire nearby. All camping features share a cooldown of 1 hour. (1 Hr Cooldown)",
-     "g"
     ]
    ]
   },
@@ -187190,37 +186405,6 @@
    ]
   },
   {
-   "id": 264234,
-   "name": "Schematic: Gnomish Poultryizer",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 1500,
-   "q": 1,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Engineering (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to make Gnomish Poultryizer.",
-     "y"
-    ],
-    [
-     "Requires Illusion Dust (10), Large Brilliant Shard (2), Azerothium Bar (2), Legionite Bar (2)",
-     "w"
-    ],
-    [
-     "1500",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 7560,
    "name": "Schematic: Gnomish Universal Remote",
    "type": "recipe",
@@ -187545,37 +186729,6 @@
     ],
     [
      "600",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 279322,
-   "name": "Schematic: Hyper Deluxe Sniper Rifle Mk XVII",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 125000,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Engineering (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Hyper Deluxe Sniper Rifle Mk XVII.",
-     "y"
-    ],
-    [
-     "Requires Malleable Essence of Nature (4), Legionite Bar (2), Heavy Thorium Bar (10), Azerothian Diamond",
-     "w"
-    ],
-    [
-     "125000",
      "s"
     ]
    ]
@@ -209738,6 +208891,7 @@
   "Mantle of Conviction",
   "Pauldrons of Conviction",
   "Demonheart Spaulders",
+  "Cloudy Stormsewn Cowl",
   "Cleansing Stew",
   "Critter Cookie",
   "Grovekeeper Stompers",
@@ -209750,6 +208904,8 @@
   "Grovekeeper Legguards",
   "Grovekeeper Leggings",
   "Grimstitch Pants",
+  "Azure Windraveled Pants",
+  "Deviate Scale Gloves",
   "Grovekeeper Grips",
   "Grovekeeper Mitts",
   "Grovekeeper Handguards",
@@ -209773,7 +208929,9 @@
   "Spiritcaller Spaulders",
   "Spiritcaller Epaulets",
   "Smoking Heart of the Mountain",
+  "Idol of Swiftness",
   "Rune Edge",
+  "Cloudy Skyforged Helm",
   "Justice Spaulders",
   "Justice Epaulets",
   "Justice Pauldrons",
@@ -209798,11 +208956,14 @@
   "Greaves of Glory",
   "Sabatons of Glory",
   "Ironvine Belt",
+  "Hyper Deluxe Sniper Rifle Mk XVII",
   "Gnomish Ham Radio",
+  "Gnomish Poultryizer",
   "Serrated Strap",
   "9-60 Battery Pack",
   "Goblin \"Boom\" Box",
   "Goblin Radio",
+  "Reagent Bot",
   "Draught of Tongues",
   "Revealing Draught"
  ]
