@@ -28225,7 +28225,15 @@
    "output_id": 19049,
    "yield": 1.0,
    "req": 56,
-   "learn": null,
+   "learn": {
+    "item": "Pattern: Timbermaw Brawlers",
+    "item_id": 19327,
+    "skill": 295,
+    "profession": "Leatherworking",
+    "vbuy": 40000,
+    "vsell": 10000,
+    "quality": "Common"
+   },
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -36101,50 +36109,6 @@
    ]
   },
   {
-   "id": 58667,
-   "name": "Spiritcaller Gloves",
-   "prof": "Leatherworking",
-   "cat": "Mail Gauntlets",
-   "output": "Spiritcaller Gloves",
-   "output_id": 276539,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Pattern: Spiritcaller Gloves",
-    "item_id": 276543,
-    "skill": 300,
-    "profession": "Leatherworking",
-    "vbuy": null,
-    "vsell": null,
-    "quality": "Epic"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 3,
-     "item": "Malleable Essence of Nature",
-     "id": 274030
-    },
-    {
-     "qty": 2,
-     "item": "Cured Rugged Hide",
-     "id": 15407
-    },
-    {
-     "qty": 18,
-     "item": "Fel Leather",
-     "id": 248825
-    },
-    {
-     "qty": 8,
-     "item": "Rune Thread",
-     "id": 14341
-    }
-   ]
-  },
-  {
    "id": 58888,
    "name": "Mourning Handguards",
    "prof": "Leatherworking",
@@ -38597,50 +38561,6 @@
    ]
   },
   {
-   "id": 58666,
-   "name": "Spiritcaller Boots",
-   "prof": "Leatherworking",
-   "cat": "Mail Boots",
-   "output": "Spiritcaller Boots",
-   "output_id": 276541,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Pattern: Spiritcaller Boots",
-    "item_id": 276545,
-    "skill": 300,
-    "profession": "Leatherworking",
-    "vbuy": null,
-    "vsell": null,
-    "quality": "Epic"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 3,
-     "item": "Malleable Essence of Nature",
-     "id": 274030
-    },
-    {
-     "qty": 2,
-     "item": "Cured Rugged Hide",
-     "id": 15407
-    },
-    {
-     "qty": 18,
-     "item": "Fel Leather",
-     "id": 248825
-    },
-    {
-     "qty": 8,
-     "item": "Rune Thread",
-     "id": 14341
-    }
-   ]
-  },
-  {
    "id": 5690,
    "name": "Turtle Scale Leggings",
    "prof": "Leatherworking",
@@ -39069,50 +38989,6 @@
     },
     {
      "qty": 1,
-     "item": "Rune Thread",
-     "id": 14341
-    }
-   ]
-  },
-  {
-   "id": 58669,
-   "name": "Spiritcaller Kilt",
-   "prof": "Leatherworking",
-   "cat": "Mail Legguards",
-   "output": "Spiritcaller Kilt",
-   "output_id": 276538,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Pattern: Spiritcaller Kilt",
-    "item_id": 276542,
-    "skill": 300,
-    "profession": "Leatherworking",
-    "vbuy": null,
-    "vsell": null,
-    "quality": "Epic"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 5,
-     "item": "Malleable Essence of Nature",
-     "id": 274030
-    },
-    {
-     "qty": 4,
-     "item": "Cured Rugged Hide",
-     "id": 15407
-    },
-    {
-     "qty": 24,
-     "item": "Fel Leather",
-     "id": 248825
-    },
-    {
-     "qty": 8,
      "item": "Rune Thread",
      "id": 14341
     }
@@ -39595,50 +39471,6 @@
      "qty": 2,
      "item": "Pristine Leather",
      "id": 249427
-    }
-   ]
-  },
-  {
-   "id": 58668,
-   "name": "Spiritcaller Mantle",
-   "prof": "Leatherworking",
-   "cat": "Mail Pauldrons",
-   "output": "Spiritcaller Mantle",
-   "output_id": 276540,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Pattern: Spiritcaller Mantle",
-    "item_id": 276544,
-    "skill": 300,
-    "profession": "Leatherworking",
-    "vbuy": null,
-    "vsell": null,
-    "quality": "Epic"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 3,
-     "item": "Malleable Essence of Nature",
-     "id": 274030
-    },
-    {
-     "qty": 2,
-     "item": "Cured Rugged Hide",
-     "id": 15407
-    },
-    {
-     "qty": 18,
-     "item": "Fel Leather",
-     "id": 248825
-    },
-    {
-     "qty": 8,
-     "item": "Rune Thread",
-     "id": 14341
     }
    ]
   },
@@ -51746,40 +51578,6 @@
    ]
   },
   {
-   "id": 58703,
-   "name": "Cloudy Skyforged Chainmail",
-   "prof": "Blacksmithing",
-   "cat": "Mail Chestguards",
-   "output": "Cloudy Skyforged Chainmail",
-   "output_id": 276992,
-   "yield": 1.0,
-   "req": 7,
-   "learn": {
-    "item": "Plans: Cloudy Skyforged Chainmail",
-    "item_id": 276928,
-    "skill": 60,
-    "profession": "Blacksmithing",
-    "vbuy": 1250,
-    "vsell": 312,
-    "quality": "Uncommon"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 8,
-     "item": "Copper Bar",
-     "id": 2840
-    },
-    {
-     "qty": 1,
-     "item": "Weak Flux",
-     "id": 2880
-    }
-   ]
-  },
-  {
    "id": 58709,
    "name": "Azure Skyforged Chainmail",
    "prof": "Blacksmithing",
@@ -54827,7 +54625,15 @@
    "output_id": 19166,
    "yield": 1.0,
    "req": 60,
-   "learn": null,
+   "learn": {
+    "item": "Plans: Black Amnesty",
+    "item_id": 19208,
+    "skill": 300,
+    "profession": "Blacksmithing",
+    "vbuy": 70000,
+    "vsell": 17500,
+    "quality": "Common"
+   },
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -60385,94 +60191,6 @@
    ]
   },
   {
-   "id": 58587,
-   "name": "Goregasher Grips",
-   "prof": "Blacksmithing",
-   "cat": "Plate Gauntlets",
-   "output": "Goregasher Grips",
-   "output_id": 275622,
-   "yield": 1.0,
-   "req": 53,
-   "learn": {
-    "item": "Plans: Goregasher Grips",
-    "item_id": 275598,
-    "skill": 285,
-    "profession": "Blacksmithing",
-    "vbuy": 75000,
-    "vsell": 18750,
-    "quality": "Rare"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 7,
-     "item": "Thorium Bar",
-     "id": 12359
-    },
-    {
-     "qty": 5,
-     "item": "Enchanted Thorium Bar",
-     "id": 12655
-    },
-    {
-     "qty": 3,
-     "item": "Essence of Fire",
-     "id": 7078
-    },
-    {
-     "qty": 1,
-     "item": "Elemental Flux",
-     "id": 18567
-    }
-   ]
-  },
-  {
-   "id": 58590,
-   "name": "Clutchlord's Grips",
-   "prof": "Blacksmithing",
-   "cat": "Plate Gauntlets",
-   "output": "Clutchlord's Grips",
-   "output_id": 275625,
-   "yield": 1.0,
-   "req": 53,
-   "learn": {
-    "item": "Plans: Clutchlord's Grips",
-    "item_id": 275601,
-    "skill": 285,
-    "profession": "Blacksmithing",
-    "vbuy": 75000,
-    "vsell": 18750,
-    "quality": "Rare"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 7,
-     "item": "Thorium Bar",
-     "id": 12359
-    },
-    {
-     "qty": 5,
-     "item": "Enchanted Thorium Bar",
-     "id": 12655
-    },
-    {
-     "qty": 3,
-     "item": "Essence of Earth",
-     "id": 7076
-    },
-    {
-     "qty": 1,
-     "item": "Elemental Flux",
-     "id": 18567
-    }
-   ]
-  },
-  {
    "id": 58895,
    "name": "Heavy Thorium Gauntlets",
    "prof": "Blacksmithing",
@@ -63230,50 +62948,6 @@
    ]
   },
   {
-   "id": 58592,
-   "name": "Clutchlord's Stompers",
-   "prof": "Blacksmithing",
-   "cat": "Plate Boots",
-   "output": "Clutchlord's Stompers",
-   "output_id": 275627,
-   "yield": 1.0,
-   "req": 53,
-   "learn": {
-    "item": "Plans: Clutchlord's Stompers",
-    "item_id": 275603,
-    "skill": 295,
-    "profession": "Blacksmithing",
-    "vbuy": 75000,
-    "vsell": 18750,
-    "quality": "Rare"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 9,
-     "item": "Thorium Bar",
-     "id": 12359
-    },
-    {
-     "qty": 5,
-     "item": "Enchanted Thorium Bar",
-     "id": 12655
-    },
-    {
-     "qty": 3,
-     "item": "Essence of Earth",
-     "id": 7076
-    },
-    {
-     "qty": 1,
-     "item": "Elemental Flux",
-     "id": 18567
-    }
-   ]
-  },
-  {
    "id": 58894,
    "name": "Depleted Thorium Sabatons",
    "prof": "Blacksmithing",
@@ -64092,50 +63766,6 @@
      "qty": 3,
      "item": "Essence of Fire",
      "id": 7078
-    },
-    {
-     "qty": 1,
-     "item": "Elemental Flux",
-     "id": 18567
-    }
-   ]
-  },
-  {
-   "id": 58591,
-   "name": "Clutchlord's Support",
-   "prof": "Blacksmithing",
-   "cat": "Plate Belts",
-   "output": "Clutchlord's Support",
-   "output_id": 275626,
-   "yield": 1.0,
-   "req": 53,
-   "learn": {
-    "item": "Plans: Clutchlord's Support",
-    "item_id": 275602,
-    "skill": 290,
-    "profession": "Blacksmithing",
-    "vbuy": 75000,
-    "vsell": 18750,
-    "quality": "Rare"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 11,
-     "item": "Thorium Bar",
-     "id": 12359
-    },
-    {
-     "qty": 5,
-     "item": "Enchanted Thorium Bar",
-     "id": 12655
-    },
-    {
-     "qty": 3,
-     "item": "Essence of Earth",
-     "id": 7076
     },
     {
      "qty": 1,
@@ -72294,7 +71924,15 @@
    "output_id": 18587,
    "yield": 1.0,
    "req": 0,
-   "learn": null,
+   "learn": {
+    "item": "Schematic: Goblin Jumper Cables XL",
+    "item_id": 18653,
+    "skill": 265,
+    "profession": "Engineering",
+    "vbuy": 16000,
+    "vsell": 4000,
+    "quality": "Uncommon"
+   },
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -95352,43 +94990,6 @@
    ]
   },
   {
-   "id": 276992,
-   "name": "Cloudy Skyforged Chainmail",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": null,
-   "ilvl": 12,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Chest",
-     "w",
-     "Mail"
-    ],
-    [
-     "122 Armor",
-     "w"
-    ],
-    [
-     "+2 Strength",
-     "w"
-    ],
-    [
-     "Durability 65 / 65",
-     "w"
-    ],
-    [
-     "Requires Level 7",
-     "w"
-    ]
-   ]
-  },
-  {
    "id": 276994,
    "name": "Cloudy Skyforged Gauntlets",
    "type": "product",
@@ -96239,153 +95840,6 @@
     [
      "Use: Place on the ground to launch cluster rockets.  Lasts 30 minutes.",
      "g"
-    ]
-   ]
-  },
-  {
-   "id": 275625,
-   "name": "Clutchlord's Grips",
-   "type": "product",
-   "class": "Plate",
-   "vbuy": null,
-   "vsell": 15927,
-   "ilvl": 58,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Hands",
-     "w",
-     "Plate"
-    ],
-    [
-     "379 Armor",
-     "w"
-    ],
-    [
-     "+7 Strength",
-     "w"
-    ],
-    [
-     "+20 Stamina",
-     "w"
-    ],
-    [
-     "+7 Nature Resistance",
-     "w"
-    ],
-    [
-     "Durability 45 / 45",
-     "w"
-    ],
-    [
-     "Requires Level 53",
-     "w"
-    ],
-    [
-     "15927",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 275627,
-   "name": "Clutchlord's Stompers",
-   "type": "product",
-   "class": "Plate",
-   "vbuy": null,
-   "vsell": 23882,
-   "ilvl": 58,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Feet",
-     "w",
-     "Plate"
-    ],
-    [
-     "417 Armor",
-     "w"
-    ],
-    [
-     "+19 Strength",
-     "w"
-    ],
-    [
-     "+10 Stamina",
-     "w"
-    ],
-    [
-     "+4 Nature Resistance",
-     "w"
-    ],
-    [
-     "Durability 65 / 65",
-     "w"
-    ],
-    [
-     "Requires Level 53",
-     "w"
-    ],
-    [
-     "23882",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 275626,
-   "name": "Clutchlord's Support",
-   "type": "product",
-   "class": "Plate",
-   "vbuy": null,
-   "vsell": 15986,
-   "ilvl": 58,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Waist",
-     "w",
-     "Plate"
-    ],
-    [
-     "341 Armor",
-     "w"
-    ],
-    [
-     "+7 Strength",
-     "w"
-    ],
-    [
-     "+21 Stamina",
-     "w"
-    ],
-    [
-     "+4 Nature Resistance",
-     "w"
-    ],
-    [
-     "Durability 45 / 45",
-     "w"
-    ],
-    [
-     "Requires Level 53",
-     "w"
-    ],
-    [
-     "15986",
-     "s"
     ]
    ]
   },
@@ -119396,55 +118850,6 @@
     [
      "It lifts AND supports!",
      "y"
-    ]
-   ]
-  },
-  {
-   "id": 275622,
-   "name": "Goregasher Grips",
-   "type": "product",
-   "class": "Plate",
-   "vbuy": null,
-   "vsell": 15752,
-   "ilvl": 58,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Hands",
-     "w",
-     "Plate"
-    ],
-    [
-     "379 Armor",
-     "w"
-    ],
-    [
-     "+11 Strength",
-     "w"
-    ],
-    [
-     "+19 Stamina",
-     "w"
-    ],
-    [
-     "+5 Nature Resistance",
-     "w"
-    ],
-    [
-     "Durability 45 / 45",
-     "w"
-    ],
-    [
-     "Requires Level 53",
-     "w"
-    ],
-    [
-     "15752",
-     "s"
     ]
    ]
   },
@@ -155137,114 +154542,6 @@
    ]
   },
   {
-   "id": 276545,
-   "name": "Pattern: Spiritcaller Boots",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": null,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Leatherworking (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Spiritcaller Boots.",
-     "y"
-    ],
-    [
-     "Requires Malleable Essence of Nature (3), Cured Rugged Hide (2), Fel Leather (18), Rune Thread (8)",
-     "w"
-    ]
-   ]
-  },
-  {
-   "id": 276543,
-   "name": "Pattern: Spiritcaller Gloves",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": null,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Leatherworking (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Spiritcaller Gloves.",
-     "y"
-    ],
-    [
-     "Requires Malleable Essence of Nature (3), Cured Rugged Hide (2), Fel Leather (18), Rune Thread (8)",
-     "w"
-    ]
-   ]
-  },
-  {
-   "id": 276542,
-   "name": "Pattern: Spiritcaller Kilt",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": null,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Leatherworking (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Spiritcaller Kilt.",
-     "y"
-    ],
-    [
-     "Requires Malleable Essence of Nature (5), Cured Rugged Hide (4), Fel Leather (24), Rune Thread (8)",
-     "w"
-    ]
-   ]
-  },
-  {
-   "id": 276544,
-   "name": "Pattern: Spiritcaller Mantle",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": null,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Leatherworking (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Spiritcaller Mantle.",
-     "y"
-    ],
-    [
-     "Requires Malleable Essence of Nature (3), Cured Rugged Hide (2), Fel Leather (18), Rune Thread (8)",
-     "w"
-    ]
-   ]
-  },
-  {
    "id": 252828,
    "name": "Pattern: Stalker's Leather Belt",
    "type": "recipe",
@@ -156648,6 +155945,41 @@
     ],
     [
      "162",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 19327,
+   "name": "Pattern: Timbermaw Brawlers",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 10000,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (295)",
+     "w"
+    ],
+    [
+     "Requires Timbermaw Hold - Revered",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Timbermaw Brawlers.",
+     "y"
+    ],
+    [
+     "Requires Enchanted Leather (8), Powerful Mojo (6), Living Essence (6), Cured Rugged Hide (2), Ironweb Spider Silk (2)",
+     "w"
+    ],
+    [
+     "10000",
      "s"
     ]
    ]
@@ -161104,6 +160436,37 @@
    ]
   },
   {
+   "id": 19208,
+   "name": "Plans: Black Amnesty",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 17500,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (300)",
+     "w"
+    ],
+    [
+     "Requires Thorium Brotherhood - Revered",
+     "w"
+    ],
+    [
+     "Requires Lava Core (3), Fiery Core (6), Arcanite Bar (12), Blood of the Mountain, Dark Iron Bar (4)",
+     "w"
+    ],
+    [
+     "17500",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 22220,
    "name": "Plans: Black Grasp of the Destroyer",
    "type": "recipe",
@@ -161829,41 +161192,6 @@
    ]
   },
   {
-   "id": 276928,
-   "name": "Plans: Cloudy Skyforged Chainmail",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 312,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (60)",
-     "w"
-    ],
-    [
-     "Requires Nightclaw Druids - Honored",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Cloudy Skyforged Chainmail.",
-     "y"
-    ],
-    [
-     "Requires Copper Bar (8), Weak Flux",
-     "w"
-    ],
-    [
-     "312",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 276930,
    "name": "Plans: Cloudy Skyforged Gauntlets",
    "type": "recipe",
@@ -162069,111 +161397,6 @@
     ],
     [
      "237",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 275601,
-   "name": "Plans: Clutchlord's Grips",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 18750,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (285)",
-     "w"
-    ],
-    [
-     "Requires Cenarion Circle - Friendly",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Clutchlord's Grips.",
-     "y"
-    ],
-    [
-     "Requires Thorium Bar (7), Enchanted Thorium Bar (5), Essence of Earth (3), Elemental Flux",
-     "w"
-    ],
-    [
-     "18750",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 275603,
-   "name": "Plans: Clutchlord's Stompers",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 18750,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (295)",
-     "w"
-    ],
-    [
-     "Requires Cenarion Circle - Honored",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Clutchlord's Stompers.",
-     "y"
-    ],
-    [
-     "Requires Thorium Bar (9), Enchanted Thorium Bar (5), Essence of Earth (3), Elemental Flux",
-     "w"
-    ],
-    [
-     "18750",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 275602,
-   "name": "Plans: Clutchlord's Support",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 18750,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (290)",
-     "w"
-    ],
-    [
-     "Requires Cenarion Circle - Honored",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Clutchlord's Support.",
-     "y"
-    ],
-    [
-     "Requires Thorium Bar (11), Enchanted Thorium Bar (5), Essence of Earth (3), Elemental Flux",
-     "w"
-    ],
-    [
-     "18750",
      "s"
     ]
    ]
@@ -164161,41 +163384,6 @@
     ],
     [
      "850",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 275598,
-   "name": "Plans: Goregasher Grips",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 18750,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (285)",
-     "w"
-    ],
-    [
-     "Requires Cenarion Circle - Friendly",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Goregasher Grips.",
-     "y"
-    ],
-    [
-     "Requires Thorium Bar (7), Enchanted Thorium Bar (5), Essence of Fire (3), Elemental Flux",
-     "w"
-    ],
-    [
-     "18750",
      "s"
     ]
    ]
@@ -187224,6 +186412,33 @@
    ]
   },
   {
+   "id": 18653,
+   "name": "Schematic: Goblin Jumper Cables XL",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 4000,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Engineering (265)",
+     "w"
+    ],
+    [
+     "Teaches you how to make a Goblin Jumper Cable XL.",
+     "y"
+    ],
+    [
+     "Requires Thorium Widget (2), Truesilver Transformer (2), Fused Wiring (2), Ironweb Spider Silk (2), Star Ruby (2)",
+     "w"
+    ],
+    [
+     "4000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 4416,
    "name": "Schematic: Goblin Land Mine",
    "type": "recipe",
@@ -196383,262 +195598,6 @@
     [
      "Use: Places a Spinning Wheel that allows the creation of certain reagents, and provides all the benefits of a Faction Banner. Requires a Campfire nearby. \r\n\r\nMay be placed over a Faction Banner to replace it. All camping features share a cooldown of 1 hour. (1 Hr Cooldown)",
      "g"
-    ]
-   ]
-  },
-  {
-   "id": 276541,
-   "name": "Spiritcaller Boots",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": 30639,
-   "ilvl": 60,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Feet",
-     "w",
-     "Mail"
-    ],
-    [
-     "266 Armor",
-     "w"
-    ],
-    [
-     "+11 Intellect",
-     "w"
-    ],
-    [
-     "+14 Stamina",
-     "w"
-    ],
-    [
-     "+25 Spell Power",
-     "g"
-    ],
-    [
-     "+7 Nature Resistance",
-     "w"
-    ],
-    [
-     "Durability 70 / 70",
-     "w"
-    ],
-    [
-     "Classes: Shaman",
-     "w"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "The Spiritcaller's Storm (0/6)",
-     "y"
-    ],
-    [
-     "30639",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 276539,
-   "name": "Spiritcaller Gloves",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": 20181,
-   "ilvl": 60,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Hands",
-     "w",
-     "Mail"
-    ],
-    [
-     "242 Armor",
-     "w"
-    ],
-    [
-     "+12 Intellect",
-     "w"
-    ],
-    [
-     "+14 Stamina",
-     "w"
-    ],
-    [
-     "+9 Hit",
-     "g"
-    ],
-    [
-     "+13 Spell Power",
-     "g"
-    ],
-    [
-     "+7 Nature Resistance",
-     "w"
-    ],
-    [
-     "+11 Spirit",
-     "g"
-    ],
-    [
-     "Durability 50 / 50",
-     "w"
-    ],
-    [
-     "Classes: Shaman",
-     "w"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "The Spiritcaller's Storm (0/6)",
-     "y"
-    ],
-    [
-     "20181",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 276538,
-   "name": "Spiritcaller Kilt",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": 40208,
-   "ilvl": 60,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Legs",
-     "w",
-     "Mail"
-    ],
-    [
-     "338 Armor",
-     "w"
-    ],
-    [
-     "+19 Intellect",
-     "w"
-    ],
-    [
-     "+20 Stamina",
-     "w"
-    ],
-    [
-     "+27 Spell Power",
-     "g"
-    ],
-    [
-     "+9 Nature Resistance",
-     "w"
-    ],
-    [
-     "Durability 105 / 105",
-     "w"
-    ],
-    [
-     "Classes: Shaman",
-     "w"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "The Spiritcaller's Storm (0/6)",
-     "y"
-    ],
-    [
-     "40208",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 276540,
-   "name": "Spiritcaller Mantle",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": 30523,
-   "ilvl": 60,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Shoulder",
-     "w",
-     "Mail"
-    ],
-    [
-     "290 Armor",
-     "w"
-    ],
-    [
-     "+13 Intellect",
-     "w"
-    ],
-    [
-     "+15 Stamina",
-     "w"
-    ],
-    [
-     "+14 Critical Strike",
-     "g"
-    ],
-    [
-     "+12 Spell Power",
-     "g"
-    ],
-    [
-     "+7 Nature Resistance",
-     "w"
-    ],
-    [
-     "Durability 85 / 85",
-     "w"
-    ],
-    [
-     "Classes: Shaman",
-     "w"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "The Spiritcaller's Storm (0/6)",
-     "y"
-    ],
-    [
-     "30523",
-     "s"
     ]
    ]
   },
@@ -209646,16 +208605,21 @@
   "Wildstalker's Gauntlets",
   "Spiritcaller Grips",
   "Spiritcaller Gauntlets",
+  "Spiritcaller Gloves",
   "Wildstalker's Greaves",
   "Spiritcaller Treads",
   "Spiritcaller Greaves",
+  "Spiritcaller Boots",
   "Wildstalker's Legguards",
   "Spiritcaller Leggings",
   "Spiritcaller Pants",
+  "Spiritcaller Kilt",
   "Wildstalker's Spaulders",
   "Spiritcaller Spaulders",
   "Spiritcaller Epaulets",
+  "Spiritcaller Mantle",
   "Smoking Heart of the Mountain",
+  "Cloudy Skyforged Chainmail",
   "Rune Edge",
   "Justice Spaulders",
   "Justice Epaulets",
@@ -209668,6 +208632,8 @@
   "Justice Handguards",
   "Gauntlets of Glory",
   "Handguards of Glory",
+  "Goregasher Grips",
+  "Clutchlord's Grips",
   "Justice Leggings",
   "Justice Legplates",
   "Justice Legguards",
@@ -209680,7 +208646,9 @@
   "Justice Sabatons",
   "Greaves of Glory",
   "Sabatons of Glory",
+  "Clutchlord's Stompers",
   "Ironvine Belt",
+  "Clutchlord's Support",
   "Gnomish Ham Radio",
   "Serrated Strap",
   "9-60 Battery Pack",
