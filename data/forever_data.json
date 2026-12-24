@@ -2451,6 +2451,55 @@
    ]
   },
   {
+   "id": 12692,
+   "name": "Flarecore Robe",
+   "prof": "Tailoring",
+   "cat": "Robes and Vests",
+   "output": "Flarecore Robe",
+   "output_id": 19156,
+   "yield": 1.0,
+   "req": 60,
+   "learn": {
+    "item": "Pattern: Flarecore Robe",
+    "item_id": 19219,
+    "skill": 300,
+    "profession": "Tailoring",
+    "vbuy": 60000,
+    "vsell": 15000,
+    "quality": "Common"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 10,
+     "item": "Mooncloth",
+     "id": 14342
+    },
+    {
+     "qty": 2,
+     "item": "Fiery Core",
+     "id": 17010
+    },
+    {
+     "qty": 3,
+     "item": "Lava Core",
+     "id": 17011
+    },
+    {
+     "qty": 6,
+     "item": "Essence of Fire",
+     "id": 7078
+    },
+    {
+     "qty": 4,
+     "item": "Ironweb Spider Silk",
+     "id": 14227
+    }
+   ]
+  },
+  {
    "id": 12818,
    "name": "Bloodvine Vest",
    "prof": "Tailoring",
@@ -109782,6 +109831,55 @@
    ]
   },
   {
+   "id": 19156,
+   "name": "Flarecore Robe",
+   "type": "product",
+   "class": "Cloth",
+   "vbuy": null,
+   "vsell": 34911,
+   "ilvl": 66,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Cloth"
+    ],
+    [
+     "102 Armor",
+     "w"
+    ],
+    [
+     "+35 Stamina",
+     "w"
+    ],
+    [
+     "+23 Spell Power",
+     "g"
+    ],
+    [
+     "+15 Fire Resistance",
+     "w"
+    ],
+    [
+     "Durability 100 / 100",
+     "w"
+    ],
+    [
+     "Requires Level 60",
+     "w"
+    ],
+    [
+     "34911",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 18263,
    "name": "Flarecore Wraps",
    "type": "product",
@@ -146252,6 +146350,41 @@
     ],
     [
      "45000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 19219,
+   "name": "Pattern: Flarecore Robe",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 15000,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Tailoring (300)",
+     "w"
+    ],
+    [
+     "Requires Thorium Brotherhood - Honored",
+     "w"
+    ],
+    [
+     "Teaches you how to sew a Flarecore Robe.",
+     "y"
+    ],
+    [
+     "Requires Mooncloth (10), Fiery Core (2), Lava Core (3), Essence of Fire (6), Ironweb Spider Silk (4)",
+     "w"
+    ],
+    [
+     "15000",
      "s"
     ]
    ]
@@ -209589,7 +209722,6 @@
   }
  ],
  "skipped": [
-  12692,
   "Manaflare Boots",
   "Treads of Conviction",
   "Boots of Conviction",
