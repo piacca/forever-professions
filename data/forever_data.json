@@ -11889,15 +11889,7 @@
    "output_id": 10032,
    "yield": 1.0,
    "req": 43,
-   "learn": {
-    "item": "Pattern: Stormcloth Headband",
-    "item_id": 254684,
-    "skill": 200,
-    "profession": "Tailoring",
-    "vbuy": 9375,
-    "vsell": 1875,
-    "quality": "Uncommon"
-   },
+   "learn": null,
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -47846,15 +47838,7 @@
    "output_id": 249395,
    "yield": 1.0,
    "req": 25,
-   "learn": {
-    "item": "Formula: Orb of Souls",
-    "item_id": 249485,
-    "skill": 140,
-    "profession": "Enchanting",
-    "vbuy": 3500,
-    "vsell": 700,
-    "quality": "Rare"
-   },
+   "learn": null,
    "desc": "Creates an orb of souls.",
    "trainer": null,
    "wowhead": null,
@@ -114147,37 +114131,6 @@
    ]
   },
   {
-   "id": 249485,
-   "name": "Formula: Orb of Souls",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 700,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Enchanting (140)",
-     "w"
-    ],
-    [
-     "Use: Teaches you how to craft an Orb of Souls.",
-     "g"
-    ],
-    [
-     "Requires Small Glimmering Shard (2), Greater Astral Essence (2), Soul Dust (2)",
-     "w"
-    ],
-    [
-     "700",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 249478,
    "name": "Formula: Polished Driftwood Icon",
    "type": "recipe",
@@ -155612,33 +155565,6 @@
     ],
     [
      "1375",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 254684,
-   "name": "Pattern: Stormcloth Headband",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 1875,
-   "q": 2,
-   "tt": [
-    [
-     "Requires Tailoring (200)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Stormcloth Headband.",
-     "y"
-    ],
-    [
-     "Requires Bolt of Mageweave (4), Globe of Water (4), Heavy Silken Thread (2)",
-     "w"
-    ],
-    [
-     "1875",
      "s"
     ]
    ]
