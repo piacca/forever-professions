@@ -35377,6 +35377,45 @@
    ]
   },
   {
+   "id": 58884,
+   "name": "Outlaw's Collar",
+   "prof": "Leatherworking",
+   "cat": "Leather Helmets",
+   "output": "Outlaw's Collar",
+   "output_id": 279253,
+   "yield": 1.0,
+   "req": 60,
+   "learn": {
+    "item": "Pattern: Outlaw's Collar",
+    "item_id": 279302,
+    "skill": 300,
+    "profession": "Leatherworking",
+    "vbuy": 500000,
+    "vsell": 125000,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 3,
+     "item": "Malleable Essence of Nature",
+     "id": 274030
+    },
+    {
+     "qty": 2,
+     "item": "Fel Hide",
+     "id": 248824
+    },
+    {
+     "qty": 22,
+     "item": "Fel Leather",
+     "id": 248825
+    }
+   ]
+  },
+  {
    "id": 5671,
    "name": "Turtle Scale Gloves",
    "prof": "Leatherworking",
@@ -36110,6 +36149,45 @@
      "qty": 8,
      "item": "Rune Thread",
      "id": 14341
+    }
+   ]
+  },
+  {
+   "id": 58888,
+   "name": "Mourning Handguards",
+   "prof": "Leatherworking",
+   "cat": "Mail Gauntlets",
+   "output": "Mourning Handguards",
+   "output_id": 279257,
+   "yield": 1.0,
+   "req": 60,
+   "learn": {
+    "item": "Pattern: Mourning Handguards",
+    "item_id": 279306,
+    "skill": 300,
+    "profession": "Leatherworking",
+    "vbuy": 500000,
+    "vsell": 125000,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Malleable Essence of Nature",
+     "id": 274030
+    },
+    {
+     "qty": 1,
+     "item": "Fel Hide",
+     "id": 248824
+    },
+    {
+     "qty": 12,
+     "item": "Fel Leather",
+     "id": 248825
     }
    ]
   },
@@ -135965,6 +136043,55 @@
    ]
   },
   {
+   "id": 279257,
+   "name": "Mourning Handguards",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 17210,
+   "ilvl": 65,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Hands",
+     "w",
+     "Mail"
+    ],
+    [
+     "260 Armor",
+     "w"
+    ],
+    [
+     "+14 Intellect",
+     "w"
+    ],
+    [
+     "+21 Agility",
+     "w"
+    ],
+    [
+     "+18 Stamina",
+     "w"
+    ],
+    [
+     "Durability 50 / 50",
+     "w"
+    ],
+    [
+     "Requires Level 60",
+     "w"
+    ],
+    [
+     "17210",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 249873,
    "name": "Mrrggl Smrrthle",
    "type": "product",
@@ -138758,6 +138885,55 @@
     ],
     [
      "33079",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 279253,
+   "name": "Outlaw's Collar",
+   "type": "product",
+   "class": "Leather",
+   "vbuy": null,
+   "vsell": 21404,
+   "ilvl": 65,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Head",
+     "w",
+     "Leather"
+    ],
+    [
+     "160 Armor",
+     "w"
+    ],
+    [
+     "+21 Agility",
+     "w"
+    ],
+    [
+     "+31 Stamina",
+     "w"
+    ],
+    [
+     "+21 Critical Strike",
+     "g"
+    ],
+    [
+     "Durability 70 / 70",
+     "w"
+    ],
+    [
+     "Requires Level 60",
+     "w"
+    ],
+    [
+     "21404",
      "s"
     ]
    ]
@@ -150029,6 +150205,37 @@
    ]
   },
   {
+   "id": 279306,
+   "name": "Pattern: Mourning Handguards",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 125000,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Mourning Handguards.",
+     "y"
+    ],
+    [
+     "Requires Malleable Essence of Nature (2), Fel Hide, Fel Leather (12)",
+     "w"
+    ],
+    [
+     "125000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 5786,
    "name": "Pattern: Murloc Scale Belt",
    "type": "recipe",
@@ -150771,6 +150978,37 @@
     ],
     [
      "750",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 279302,
+   "name": "Pattern: Outlaw's Collar",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 125000,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Outlaw's Collar.",
+     "y"
+    ],
+    [
+     "Requires Malleable Essence of Nature (3), Fel Hide (2), Fel Leather (22)",
+     "w"
+    ],
+    [
+     "125000",
      "s"
     ]
    ]
@@ -209522,11 +209760,9 @@
   "Grovekeeper Pauldrons",
   "Grovekeeper Spaulders",
   "Grimstitch Spaulders",
-  58884,
   "Wildstalker's Gauntlets",
   "Spiritcaller Grips",
   "Spiritcaller Gauntlets",
-  58888,
   "Wildstalker's Greaves",
   "Spiritcaller Treads",
   "Spiritcaller Greaves",
