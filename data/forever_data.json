@@ -44102,114 +44102,6 @@
    ]
   },
   {
-   "id": 54441,
-   "name": "Enchant 2H Weapon - Mighty Spell Power",
-   "prof": "Enchanting",
-   "cat": "Two-Handed Weapon Enchants",
-   "output": null,
-   "output_id": null,
-   "yield": 1.0,
-   "req": 0,
-   "learn": {
-    "item": "Formula: Enchant 2H Weapon - Mighty Spell Power",
-    "item_id": 249525,
-    "skill": 300,
-    "profession": "Enchanting",
-    "vbuy": 7500,
-    "vsell": 1500,
-    "quality": "Uncommon"
-   },
-   "desc": "Permanently enchant a two-handed melee weapon to increase damage and healing by up to 55.",
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 2,
-     "item": "Fel Crystal",
-     "id": 248819
-    },
-    {
-     "qty": 6,
-     "item": "Greater Eternal Essence",
-     "id": 16203
-    },
-    {
-     "qty": 4,
-     "item": "Essence of Earth",
-     "id": 7076
-    },
-    {
-     "qty": 4,
-     "item": "Essence of Undeath",
-     "id": 12808
-    },
-    {
-     "qty": 2,
-     "item": "Nexus Crystal",
-     "id": 20725
-    },
-    {
-     "qty": 2,
-     "item": "Torbernite",
-     "id": 248820
-    }
-   ]
-  },
-  {
-   "id": 54442,
-   "name": "Enchant 2H Weapon - Mighty Healing Power",
-   "prof": "Enchanting",
-   "cat": "Two-Handed Weapon Enchants",
-   "output": null,
-   "output_id": null,
-   "yield": 1.0,
-   "req": 0,
-   "learn": {
-    "item": "Formula: Enchant 2H Weapon - Mighty Healing Power",
-    "item_id": 249526,
-    "skill": 300,
-    "profession": "Enchanting",
-    "vbuy": 7500,
-    "vsell": 1500,
-    "quality": "Uncommon"
-   },
-   "desc": "Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34.",
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 4,
-     "item": "Fel Crystal",
-     "id": 248819
-    },
-    {
-     "qty": 6,
-     "item": "Greater Eternal Essence",
-     "id": 16203
-    },
-    {
-     "qty": 4,
-     "item": "Azerothium Bar",
-     "id": 249726
-    },
-    {
-     "qty": 4,
-     "item": "Stranglevine",
-     "id": 249274
-    },
-    {
-     "qty": 4,
-     "item": "Nexus Crystal",
-     "id": 20725
-    },
-    {
-     "qty": 4,
-     "item": "Torbernite",
-     "id": 248820
-    }
-   ]
-  },
-  {
    "id": 59138,
    "name": "Enchant 2H Weapon - Strength",
    "prof": "Enchanting",
@@ -110976,60 +110868,6 @@
     ],
     [
      "7500",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 249526,
-   "name": "Formula: Enchant 2H Weapon - Mighty Healing Power",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 1500,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Enchanting (300)",
-     "w"
-    ],
-    [
-     "Use: Teaches you how to permanently enchant a Two-Handed Melee Weapon to increase Healing Power by up to 100 and Spell Damage by up to 34.",
-     "g"
-    ],
-    [
-     "1500",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 249525,
-   "name": "Formula: Enchant 2H Weapon - Mighty Spell Power",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 1500,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Enchanting (300)",
-     "w"
-    ],
-    [
-     "Use: Teaches you how to permanently enchant a Two-Handed Melee Weapon to increase Spell Damage and Healing by up to 55.",
-     "g"
-    ],
-    [
-     "1500",
      "s"
     ]
    ]
@@ -202862,22 +202700,6 @@
    ]
   },
   {
-   "id": 248820,
-   "name": "Torbernite",
-   "type": "reagent",
-   "class": "Other",
-   "vbuy": null,
-   "vsell": 15000,
-   "ilvl": 60,
-   "q": 2,
-   "tt": [
-    [
-     "15000",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 279246,
    "name": "Torch of Light",
    "type": "product",
@@ -209772,6 +209594,8 @@
   "Wildstalker's Spaulders",
   "Spiritcaller Spaulders",
   "Spiritcaller Epaulets",
+  "Enchant 2H Weapon - Mighty Spell Power",
+  "Enchant 2H Weapon - Mighty Healing Power",
   "Smoking Heart of the Mountain",
   "Rune Edge",
   "Justice Spaulders",
