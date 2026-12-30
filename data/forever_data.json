@@ -38605,6 +38605,50 @@
    ]
   },
   {
+   "id": 58666,
+   "name": "Spiritcaller Boots",
+   "prof": "Leatherworking",
+   "cat": "Mail Boots",
+   "output": "Spiritcaller Boots",
+   "output_id": 276541,
+   "yield": 1.0,
+   "req": 60,
+   "learn": {
+    "item": "Pattern: Spiritcaller Boots",
+    "item_id": 276545,
+    "skill": 300,
+    "profession": "Leatherworking",
+    "vbuy": null,
+    "vsell": null,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 3,
+     "item": "Malleable Essence of Nature",
+     "id": 274030
+    },
+    {
+     "qty": 2,
+     "item": "Cured Rugged Hide",
+     "id": 15407
+    },
+    {
+     "qty": 18,
+     "item": "Fel Leather",
+     "id": 248825
+    },
+    {
+     "qty": 8,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
    "id": 5690,
    "name": "Turtle Scale Leggings",
    "prof": "Leatherworking",
@@ -39033,6 +39077,50 @@
     },
     {
      "qty": 1,
+     "item": "Rune Thread",
+     "id": 14341
+    }
+   ]
+  },
+  {
+   "id": 58669,
+   "name": "Spiritcaller Kilt",
+   "prof": "Leatherworking",
+   "cat": "Mail Legguards",
+   "output": "Spiritcaller Kilt",
+   "output_id": 276538,
+   "yield": 1.0,
+   "req": 60,
+   "learn": {
+    "item": "Pattern: Spiritcaller Kilt",
+    "item_id": 276542,
+    "skill": 300,
+    "profession": "Leatherworking",
+    "vbuy": null,
+    "vsell": null,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 5,
+     "item": "Malleable Essence of Nature",
+     "id": 274030
+    },
+    {
+     "qty": 4,
+     "item": "Cured Rugged Hide",
+     "id": 15407
+    },
+    {
+     "qty": 24,
+     "item": "Fel Leather",
+     "id": 248825
+    },
+    {
+     "qty": 8,
      "item": "Rune Thread",
      "id": 14341
     }
@@ -39515,6 +39603,50 @@
      "qty": 2,
      "item": "Pristine Leather",
      "id": 249427
+    }
+   ]
+  },
+  {
+   "id": 58668,
+   "name": "Spiritcaller Mantle",
+   "prof": "Leatherworking",
+   "cat": "Mail Pauldrons",
+   "output": "Spiritcaller Mantle",
+   "output_id": 276540,
+   "yield": 1.0,
+   "req": 60,
+   "learn": {
+    "item": "Pattern: Spiritcaller Mantle",
+    "item_id": 276544,
+    "skill": 300,
+    "profession": "Leatherworking",
+    "vbuy": null,
+    "vsell": null,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 3,
+     "item": "Malleable Essence of Nature",
+     "id": 274030
+    },
+    {
+     "qty": 2,
+     "item": "Cured Rugged Hide",
+     "id": 15407
+    },
+    {
+     "qty": 18,
+     "item": "Fel Leather",
+     "id": 248825
+    },
+    {
+     "qty": 8,
+     "item": "Rune Thread",
+     "id": 14341
     }
    ]
   },
@@ -50460,6 +50592,35 @@
    ]
   },
   {
+   "id": 58704,
+   "name": "Cloudy Skyforged Wristguards",
+   "prof": "Blacksmithing",
+   "cat": "Mail Bracers",
+   "output": "Cloudy Skyforged Wristguards",
+   "output_id": 276993,
+   "yield": 1.0,
+   "req": 5,
+   "learn": {
+    "item": "Plans: Cloudy Skyforged Wristguards",
+    "item_id": 276929,
+    "skill": 50,
+    "profession": "Blacksmithing",
+    "vbuy": 950,
+    "vsell": 237,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 5,
+     "item": "Copper Bar",
+     "id": 2840
+    }
+   ]
+  },
+  {
    "id": 58710,
    "name": "Azure Skyforged Wristguards",
    "prof": "Blacksmithing",
@@ -51589,6 +51750,40 @@
      "qty": 2,
      "item": "Heavy Grinding Stone",
      "id": 3486
+    }
+   ]
+  },
+  {
+   "id": 58703,
+   "name": "Cloudy Skyforged Chainmail",
+   "prof": "Blacksmithing",
+   "cat": "Mail Chestguards",
+   "output": "Cloudy Skyforged Chainmail",
+   "output_id": 276992,
+   "yield": 1.0,
+   "req": 7,
+   "learn": {
+    "item": "Plans: Cloudy Skyforged Chainmail",
+    "item_id": 276928,
+    "skill": 60,
+    "profession": "Blacksmithing",
+    "vbuy": 1250,
+    "vsell": 312,
+    "quality": "Uncommon"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 8,
+     "item": "Copper Bar",
+     "id": 2840
+    },
+    {
+     "qty": 1,
+     "item": "Weak Flux",
+     "id": 2880
     }
    ]
   },
@@ -76744,54 +76939,6 @@
    ]
   },
   {
-   "id": 1379,
-   "name": "Minor Mana Potion",
-   "prof": "Alchemy",
-   "cat": "Recovery Potions",
-   "output": "Minor Mana Potion",
-   "output_id": 2455,
-   "yield": 1.0,
-   "req": 5,
-   "learn": null,
-   "desc": null,
-   "trainer": {
-    "profession": "Alchemy",
-    "skill": 25,
-    "colors": [
-     25,
-     65,
-     85,
-     105
-    ],
-    "source": "Trainer",
-    "wowhead_spell": 2331,
-    "trainers": [
-     "Rogvar",
-     "Doctor Herbert Halsey",
-     "Yelmak",
-     "Dr Martin Felben"
-    ]
-   },
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 1,
-     "item": "Mageroyal",
-     "id": 785
-    },
-    {
-     "qty": 1,
-     "item": "Peacebloom",
-     "id": 2447
-    },
-    {
-     "qty": 1,
-     "item": "Empty Vial",
-     "id": 3371
-    }
-   ]
-  },
-  {
    "id": 1380,
    "name": "Minor Rejuvenation Potion",
    "prof": "Alchemy",
@@ -95181,6 +95328,43 @@
    ]
   },
   {
+   "id": 276992,
+   "name": "Cloudy Skyforged Chainmail",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 12,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Chest",
+     "w",
+     "Mail"
+    ],
+    [
+     "122 Armor",
+     "w"
+    ],
+    [
+     "+2 Strength",
+     "w"
+    ],
+    [
+     "Durability 65 / 65",
+     "w"
+    ],
+    [
+     "Requires Level 7",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 276994,
    "name": "Cloudy Skyforged Gauntlets",
    "type": "product",
@@ -95369,6 +95553,43 @@
     ],
     [
      "Requires Level 30",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 276993,
+   "name": "Cloudy Skyforged Wristguards",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": null,
+   "ilvl": 10,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Wrist",
+     "w",
+     "Mail"
+    ],
+    [
+     "47 Armor",
+     "w"
+    ],
+    [
+     "+1 Strength",
+     "w"
+    ],
+    [
+     "Durability 20 / 20",
+     "w"
+    ],
+    [
+     "Requires Level 5",
      "w"
     ]
    ]
@@ -133754,7 +133975,7 @@
   {
    "id": 2455,
    "name": "Minor Mana Potion",
-   "type": "product",
+   "type": "reagent",
    "class": "Potions",
    "vbuy": null,
    "vsell": 10,
@@ -154892,6 +155113,33 @@
    ]
   },
   {
+   "id": 276545,
+   "name": "Pattern: Spiritcaller Boots",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Spiritcaller Boots.",
+     "y"
+    ],
+    [
+     "Requires Malleable Essence of Nature (3), Cured Rugged Hide (2), Fel Leather (18), Rune Thread (8)",
+     "w"
+    ]
+   ]
+  },
+  {
    "id": 276543,
    "name": "Pattern: Spiritcaller Gloves",
    "type": "recipe",
@@ -154910,6 +155158,60 @@
     ],
     [
      "Teaches you how to craft Spiritcaller Gloves.",
+     "y"
+    ],
+    [
+     "Requires Malleable Essence of Nature (3), Cured Rugged Hide (2), Fel Leather (18), Rune Thread (8)",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 276542,
+   "name": "Pattern: Spiritcaller Kilt",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Spiritcaller Kilt.",
+     "y"
+    ],
+    [
+     "Requires Malleable Essence of Nature (5), Cured Rugged Hide (4), Fel Leather (24), Rune Thread (8)",
+     "w"
+    ]
+   ]
+  },
+  {
+   "id": 276544,
+   "name": "Pattern: Spiritcaller Mantle",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Spiritcaller Mantle.",
      "y"
     ],
     [
@@ -161569,6 +161871,41 @@
    ]
   },
   {
+   "id": 276928,
+   "name": "Plans: Cloudy Skyforged Chainmail",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 312,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (60)",
+     "w"
+    ],
+    [
+     "Requires Nightclaw Druids - Honored",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Skyforged Chainmail.",
+     "y"
+    ],
+    [
+     "Requires Copper Bar (8), Weak Flux",
+     "w"
+    ],
+    [
+     "312",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 276930,
    "name": "Plans: Cloudy Skyforged Gauntlets",
    "type": "recipe",
@@ -161739,6 +162076,41 @@
     ],
     [
      "25000",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276929,
+   "name": "Plans: Cloudy Skyforged Wristguards",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 237,
+   "q": 2,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (50)",
+     "w"
+    ],
+    [
+     "Requires Nightclaw Druids - Friendly",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Cloudy Skyforged Wristguards.",
+     "y"
+    ],
+    [
+     "Requires Copper Bar (5)",
+     "w"
+    ],
+    [
+     "237",
      "s"
     ]
    ]
@@ -196084,6 +196456,67 @@
    ]
   },
   {
+   "id": 276541,
+   "name": "Spiritcaller Boots",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 30639,
+   "ilvl": 60,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Feet",
+     "w",
+     "Mail"
+    ],
+    [
+     "266 Armor",
+     "w"
+    ],
+    [
+     "+11 Intellect",
+     "w"
+    ],
+    [
+     "+14 Stamina",
+     "w"
+    ],
+    [
+     "+25 Spell Power",
+     "g"
+    ],
+    [
+     "+7 Nature Resistance",
+     "w"
+    ],
+    [
+     "Durability 70 / 70",
+     "w"
+    ],
+    [
+     "Classes: Shaman",
+     "w"
+    ],
+    [
+     "Requires Level 60",
+     "w"
+    ],
+    [
+     "The Spiritcaller's Storm (0/6)",
+     "y"
+    ],
+    [
+     "30639",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 276539,
    "name": "Spiritcaller Gloves",
    "type": "product",
@@ -196148,6 +196581,132 @@
     ],
     [
      "20181",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276538,
+   "name": "Spiritcaller Kilt",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 40208,
+   "ilvl": 60,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Mail"
+    ],
+    [
+     "338 Armor",
+     "w"
+    ],
+    [
+     "+19 Intellect",
+     "w"
+    ],
+    [
+     "+20 Stamina",
+     "w"
+    ],
+    [
+     "+27 Spell Power",
+     "g"
+    ],
+    [
+     "+9 Nature Resistance",
+     "w"
+    ],
+    [
+     "Durability 105 / 105",
+     "w"
+    ],
+    [
+     "Classes: Shaman",
+     "w"
+    ],
+    [
+     "Requires Level 60",
+     "w"
+    ],
+    [
+     "The Spiritcaller's Storm (0/6)",
+     "y"
+    ],
+    [
+     "40208",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 276540,
+   "name": "Spiritcaller Mantle",
+   "type": "product",
+   "class": "Mail",
+   "vbuy": null,
+   "vsell": 30523,
+   "ilvl": 60,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Shoulder",
+     "w",
+     "Mail"
+    ],
+    [
+     "290 Armor",
+     "w"
+    ],
+    [
+     "+13 Intellect",
+     "w"
+    ],
+    [
+     "+15 Stamina",
+     "w"
+    ],
+    [
+     "+14 Critical Strike",
+     "g"
+    ],
+    [
+     "+12 Spell Power",
+     "g"
+    ],
+    [
+     "+7 Nature Resistance",
+     "w"
+    ],
+    [
+     "Durability 85 / 85",
+     "w"
+    ],
+    [
+     "Classes: Shaman",
+     "w"
+    ],
+    [
+     "Requires Level 60",
+     "w"
+    ],
+    [
+     "The Spiritcaller's Storm (0/6)",
+     "y"
+    ],
+    [
+     "30523",
      "s"
     ]
    ]
@@ -209159,18 +209718,13 @@
   "Wildstalker's Greaves",
   "Spiritcaller Treads",
   "Spiritcaller Greaves",
-  "Spiritcaller Boots",
   "Wildstalker's Legguards",
   "Spiritcaller Leggings",
   "Spiritcaller Pants",
-  "Spiritcaller Kilt",
   "Wildstalker's Spaulders",
   "Spiritcaller Spaulders",
   "Spiritcaller Epaulets",
-  "Spiritcaller Mantle",
   "Smoking Heart of the Mountain",
-  "Cloudy Skyforged Wristguards",
-  "Cloudy Skyforged Chainmail",
   "Rune Edge",
   "Justice Spaulders",
   "Justice Epaulets",
@@ -209201,6 +209755,7 @@
   "9-60 Battery Pack",
   "Goblin \"Boom\" Box",
   "Goblin Radio",
+  1379,
   "Draught of Tongues",
   "Revealing Draught"
  ]
