@@ -76939,6 +76939,54 @@
    ]
   },
   {
+   "id": 1379,
+   "name": "Minor Mana Potion",
+   "prof": "Alchemy",
+   "cat": "Recovery Potions",
+   "output": "Minor Mana Potion",
+   "output_id": 2455,
+   "yield": 1.0,
+   "req": 5,
+   "learn": null,
+   "desc": null,
+   "trainer": {
+    "profession": "Alchemy",
+    "skill": 25,
+    "colors": [
+     25,
+     65,
+     85,
+     105
+    ],
+    "source": "Trainer",
+    "wowhead_spell": 2331,
+    "trainers": [
+     "Rogvar",
+     "Doctor Herbert Halsey",
+     "Yelmak",
+     "Dr Martin Felben"
+    ]
+   },
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 1,
+     "item": "Mageroyal",
+     "id": 785
+    },
+    {
+     "qty": 1,
+     "item": "Peacebloom",
+     "id": 2447
+    },
+    {
+     "qty": 1,
+     "item": "Empty Vial",
+     "id": 3371
+    }
+   ]
+  },
+  {
    "id": 1380,
    "name": "Minor Rejuvenation Potion",
    "prof": "Alchemy",
@@ -133975,7 +134023,7 @@
   {
    "id": 2455,
    "name": "Minor Mana Potion",
-   "type": "reagent",
+   "type": "product",
    "class": "Potions",
    "vbuy": null,
    "vsell": 10,
@@ -209755,7 +209803,6 @@
   "9-60 Battery Pack",
   "Goblin \"Boom\" Box",
   "Goblin Radio",
-  1379,
   "Draught of Tongues",
   "Revealing Draught"
  ]
