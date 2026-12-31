@@ -61094,45 +61094,6 @@
    ]
   },
   {
-   "id": 58896,
-   "name": "Azerothium Legplates",
-   "prof": "Blacksmithing",
-   "cat": "Plate Legguards",
-   "output": "Azerothium Legplates",
-   "output_id": 279265,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Plans: Azerothium Legplates",
-    "item_id": 279314,
-    "skill": 300,
-    "profession": "Blacksmithing",
-    "vbuy": 500000,
-    "vsell": 125000,
-    "quality": "Epic"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 3,
-     "item": "Malleable Essence of Nature",
-     "id": 274030
-    },
-    {
-     "qty": 1,
-     "item": "Legionite Bar",
-     "id": 251290
-    },
-    {
-     "qty": 18,
-     "item": "Heavy Thorium Bar",
-     "id": 251291
-    }
-   ]
-  },
-  {
    "id": 5319,
    "name": "Steel Plate Helm",
    "prof": "Blacksmithing",
@@ -63286,45 +63247,6 @@
      "qty": 1,
      "item": "Elemental Flux",
      "id": 18567
-    }
-   ]
-  },
-  {
-   "id": 58894,
-   "name": "Depleted Thorium Sabatons",
-   "prof": "Blacksmithing",
-   "cat": "Plate Boots",
-   "output": "Depleted Thorium Sabatons",
-   "output_id": 279263,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Plans: Depleted Thorium Sabatons",
-    "item_id": 279312,
-    "skill": 300,
-    "profession": "Blacksmithing",
-    "vbuy": 500000,
-    "vsell": 125000,
-    "quality": "Epic"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 2,
-     "item": "Malleable Essence of Nature",
-     "id": 274030
-    },
-    {
-     "qty": 1,
-     "item": "Legionite Bar",
-     "id": 251290
-    },
-    {
-     "qty": 12,
-     "item": "Heavy Thorium Bar",
-     "id": 251291
     }
    ]
   },
@@ -84053,55 +83975,6 @@
    ]
   },
   {
-   "id": 279265,
-   "name": "Azerothium Legplates",
-   "type": "product",
-   "class": "Plate",
-   "vbuy": null,
-   "vsell": 13732,
-   "ilvl": 65,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Legs",
-     "w",
-     "Plate"
-    ],
-    [
-     "646 Armor",
-     "w"
-    ],
-    [
-     "+18 Agility",
-     "w"
-    ],
-    [
-     "+24 Strength",
-     "w"
-    ],
-    [
-     "+27 Stamina",
-     "w"
-    ],
-    [
-     "Durability 120 / 120",
-     "w"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "13732",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 277025,
    "name": "Azure Gustwoven Belt",
    "type": "product",
@@ -101450,55 +101323,6 @@
     ],
     [
      "2201",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 279263,
-   "name": "Depleted Thorium Sabatons",
-   "type": "product",
-   "class": "Plate",
-   "vbuy": null,
-   "vsell": 13732,
-   "ilvl": 65,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Feet",
-     "w",
-     "Plate"
-    ],
-    [
-     "507 Armor",
-     "w"
-    ],
-    [
-     "+14 Strength",
-     "w"
-    ],
-    [
-     "+21 Stamina",
-     "w"
-    ],
-    [
-     "+21 Spell Damage",
-     "g"
-    ],
-    [
-     "Durability 75 / 75",
-     "w"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "13732",
      "s"
     ]
    ]
@@ -160682,37 +160506,6 @@
    ]
   },
   {
-   "id": 279314,
-   "name": "Plans: Azerothium Legplates",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 125000,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Azerothium Legplates.",
-     "y"
-    ],
-    [
-     "Requires Malleable Essence of Nature (3), Legionite Bar, Heavy Thorium Bar (18)",
-     "w"
-    ],
-    [
-     "125000",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 276955,
    "name": "Plans: Azure Skyforged Chain",
    "type": "recipe",
@@ -163314,37 +163107,6 @@
     ],
     [
      "375",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 279312,
-   "name": "Plans: Depleted Thorium Sabatons",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 125000,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to craft Depleted Thorium Sabatons.",
-     "y"
-    ],
-    [
-     "Requires Malleable Essence of Nature (2), Legionite Bar, Heavy Thorium Bar (12)",
-     "w"
-    ],
-    [
-     "125000",
      "s"
     ]
    ]
@@ -209790,6 +209552,7 @@
   "Justice Legguards",
   "Legplates of Glory",
   "Legguards of Glory",
+  "Azerothium Legplates",
   "Demon Forged Breastplate",
   "Ironvine Breastplate",
   "Justice Greaves",
@@ -209797,6 +209560,7 @@
   "Justice Sabatons",
   "Greaves of Glory",
   "Sabatons of Glory",
+  "Depleted Thorium Sabatons",
   "Ironvine Belt",
   "Gnomish Ham Radio",
   "Serrated Strap",
