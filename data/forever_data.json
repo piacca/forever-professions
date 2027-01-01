@@ -50493,32 +50493,6 @@
    ]
   },
   {
-   "id": 4206,
-   "name": "Golden Scale Bracers",
-   "prof": "Blacksmithing",
-   "cat": "Mail Bracers",
-   "output": "Golden Scale Bracers",
-   "output_id": 6040,
-   "yield": 1.0,
-   "req": 32,
-   "learn": null,
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 5,
-     "item": "Steel Bar",
-     "id": 3859
-    },
-    {
-     "qty": 2,
-     "item": "Heavy Grinding Stone",
-     "id": 3486
-    }
-   ]
-  },
-  {
    "id": 5320,
    "name": "Mithril Plate Bracers",
    "prof": "Blacksmithing",
@@ -50710,47 +50684,6 @@
    ]
   },
   {
-   "id": 1645,
-   "name": "Shining Silver Breastplate",
-   "prof": "Blacksmithing",
-   "cat": "Mail Chestguards",
-   "output": "Shining Silver Breastplate",
-   "output_id": 2870,
-   "yield": 1.0,
-   "req": 24,
-   "learn": null,
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 20,
-     "item": "Bronze Bar",
-     "id": 2841
-    },
-    {
-     "qty": 2,
-     "item": "Moss Agate",
-     "id": 1206
-    },
-    {
-     "qty": 2,
-     "item": "Lesser Moonstone",
-     "id": 1705
-    },
-    {
-     "qty": 2,
-     "item": "Iridescent Pearl",
-     "id": 5500
-    },
-    {
-     "qty": 4,
-     "item": "Silver Bar",
-     "id": 2842
-    }
-   ]
-  },
-  {
    "id": 1857,
    "name": "Copper Chain Vest",
    "prof": "Blacksmithing",
@@ -50871,50 +50804,6 @@
      "qty": 2,
      "item": "Jade",
      "id": 1529
-    }
-   ]
-  },
-  {
-   "id": 3975,
-   "name": "Silvered Bronze Breastplate",
-   "prof": "Blacksmithing",
-   "cat": "Mail Chestguards",
-   "output": "Silvered Bronze Breastplate",
-   "output_id": 2869,
-   "yield": 1.0,
-   "req": 21,
-   "learn": {
-    "item": "Plans: Silvered Bronze Breastplate",
-    "item_id": 5578,
-    "skill": 105,
-    "profession": "Blacksmithing",
-    "vbuy": 1200,
-    "vsell": 300,
-    "quality": "Uncommon"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 10,
-     "item": "Bronze Bar",
-     "id": 2841
-    },
-    {
-     "qty": 2,
-     "item": "Silver Bar",
-     "id": 2842
-    },
-    {
-     "qty": 2,
-     "item": "Coarse Grinding Stone",
-     "id": 3478
-    },
-    {
-     "qty": 1,
-     "item": "Lesser Moonstone",
-     "id": 1705
     }
    ]
   },
@@ -51137,50 +51026,6 @@
     },
     {
      "qty": 1,
-     "item": "Star Ruby",
-     "id": 7910
-    }
-   ]
-  },
-  {
-   "id": 12829,
-   "name": "Bloodsoul Breastplate",
-   "prof": "Blacksmithing",
-   "cat": "Mail Chestguards",
-   "output": "Bloodsoul Breastplate",
-   "output_id": 19690,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Plans: Bloodsoul Breastplate",
-    "item_id": 19776,
-    "skill": 300,
-    "profession": "Blacksmithing",
-    "vbuy": 50000,
-    "vsell": 12500,
-    "quality": "Common"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 20,
-     "item": "Thorium Bar",
-     "id": 12359
-    },
-    {
-     "qty": 10,
-     "item": "Souldarite",
-     "id": 19774
-    },
-    {
-     "qty": 2,
-     "item": "Bloodvine",
-     "id": 19726
-    },
-    {
-     "qty": 2,
      "item": "Star Ruby",
      "id": 7910
     }
@@ -61094,6 +60939,45 @@
    ]
   },
   {
+   "id": 58896,
+   "name": "Azerothium Legplates",
+   "prof": "Blacksmithing",
+   "cat": "Plate Legguards",
+   "output": "Azerothium Legplates",
+   "output_id": 279265,
+   "yield": 1.0,
+   "req": 60,
+   "learn": {
+    "item": "Plans: Azerothium Legplates",
+    "item_id": 279314,
+    "skill": 300,
+    "profession": "Blacksmithing",
+    "vbuy": 500000,
+    "vsell": 125000,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 3,
+     "item": "Malleable Essence of Nature",
+     "id": 274030
+    },
+    {
+     "qty": 1,
+     "item": "Legionite Bar",
+     "id": 251290
+    },
+    {
+     "qty": 18,
+     "item": "Heavy Thorium Bar",
+     "id": 251291
+    }
+   ]
+  },
+  {
    "id": 5319,
    "name": "Steel Plate Helm",
    "prof": "Blacksmithing",
@@ -63247,6 +63131,45 @@
      "qty": 1,
      "item": "Elemental Flux",
      "id": 18567
+    }
+   ]
+  },
+  {
+   "id": 58894,
+   "name": "Depleted Thorium Sabatons",
+   "prof": "Blacksmithing",
+   "cat": "Plate Boots",
+   "output": "Depleted Thorium Sabatons",
+   "output_id": 279263,
+   "yield": 1.0,
+   "req": 60,
+   "learn": {
+    "item": "Plans: Depleted Thorium Sabatons",
+    "item_id": 279312,
+    "skill": 300,
+    "profession": "Blacksmithing",
+    "vbuy": 500000,
+    "vsell": 125000,
+    "quality": "Epic"
+   },
+   "desc": null,
+   "trainer": null,
+   "wowhead": null,
+   "reagents": [
+    {
+     "qty": 2,
+     "item": "Malleable Essence of Nature",
+     "id": 274030
+    },
+    {
+     "qty": 1,
+     "item": "Legionite Bar",
+     "id": 251290
+    },
+    {
+     "qty": 12,
+     "item": "Heavy Thorium Bar",
+     "id": 251291
     }
    ]
   },
@@ -83975,6 +83898,55 @@
    ]
   },
   {
+   "id": 279265,
+   "name": "Azerothium Legplates",
+   "type": "product",
+   "class": "Plate",
+   "vbuy": null,
+   "vsell": 13732,
+   "ilvl": 65,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Legs",
+     "w",
+     "Plate"
+    ],
+    [
+     "646 Armor",
+     "w"
+    ],
+    [
+     "+18 Agility",
+     "w"
+    ],
+    [
+     "+24 Strength",
+     "w"
+    ],
+    [
+     "+27 Stamina",
+     "w"
+    ],
+    [
+     "Durability 120 / 120",
+     "w"
+    ],
+    [
+     "Requires Level 60",
+     "w"
+    ],
+    [
+     "13732",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 277025,
    "name": "Azure Gustwoven Belt",
    "type": "product",
@@ -89138,59 +89110,6 @@
    "tt": [
     [
      "750",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 19690,
-   "name": "Bloodsoul Breastplate",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": 39683,
-   "ilvl": 65,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Chest",
-     "w",
-     "Mail"
-    ],
-    [
-     "381 Armor",
-     "w"
-    ],
-    [
-     "+9 Agility",
-     "w"
-    ],
-    [
-     "+13 Stamina",
-     "w"
-    ],
-    [
-     "+28 Critical Strike",
-     "g"
-    ],
-    [
-     "Durability 120 / 120",
-     "w"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "Bloodsoul Embrace (0/3)",
-     "y"
-    ],
-    [
-     "39683",
      "s"
     ]
    ]
@@ -101323,6 +101242,55 @@
     ],
     [
      "2201",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 279263,
+   "name": "Depleted Thorium Sabatons",
+   "type": "product",
+   "class": "Plate",
+   "vbuy": null,
+   "vsell": 13732,
+   "ilvl": 65,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when equipped",
+     "w"
+    ],
+    [
+     "Feet",
+     "w",
+     "Plate"
+    ],
+    [
+     "507 Armor",
+     "w"
+    ],
+    [
+     "+14 Strength",
+     "w"
+    ],
+    [
+     "+21 Stamina",
+     "w"
+    ],
+    [
+     "+21 Spell Damage",
+     "g"
+    ],
+    [
+     "Durability 75 / 75",
+     "w"
+    ],
+    [
+     "Requires Level 60",
+     "w"
+    ],
+    [
+     "13732",
      "s"
     ]
    ]
@@ -118703,51 +118671,6 @@
     ],
     [
      "4977",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 6040,
-   "name": "Golden Scale Bracers",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": 1315,
-   "ilvl": 37,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Wrist",
-     "w",
-     "Mail"
-    ],
-    [
-     "96 Armor",
-     "w"
-    ],
-    [
-     "+6 Strength",
-     "w"
-    ],
-    [
-     "+5 Stamina",
-     "w"
-    ],
-    [
-     "Durability 35 / 35",
-     "w"
-    ],
-    [
-     "Requires Level 32",
-     "w"
-    ],
-    [
-     "1315",
      "s"
     ]
    ]
@@ -160506,6 +160429,37 @@
    ]
   },
   {
+   "id": 279314,
+   "name": "Plans: Azerothium Legplates",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 125000,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Azerothium Legplates.",
+     "y"
+    ],
+    [
+     "Requires Malleable Essence of Nature (3), Legionite Bar, Heavy Thorium Bar (18)",
+     "w"
+    ],
+    [
+     "125000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 276955,
    "name": "Plans: Azure Skyforged Chain",
    "type": "recipe",
@@ -161354,41 +161308,6 @@
     ],
     [
      "3000",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 19776,
-   "name": "Plans: Bloodsoul Breastplate",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 12500,
-   "q": 1,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (300)",
-     "w"
-    ],
-    [
-     "Requires Zandalar Tribe - Revered",
-     "w"
-    ],
-    [
-     "Teaches you how to make a Bloodsoul Breastplate.",
-     "y"
-    ],
-    [
-     "Requires Thorium Bar (20), Souldarite (10), Bloodvine (2), Star Ruby (2)",
-     "w"
-    ],
-    [
-     "12500",
      "s"
     ]
    ]
@@ -163107,6 +163026,37 @@
     ],
     [
      "375",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 279312,
+   "name": "Plans: Depleted Thorium Sabatons",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 125000,
+   "q": 4,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Blacksmithing (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Depleted Thorium Sabatons.",
+     "y"
+    ],
+    [
+     "Requires Malleable Essence of Nature (2), Legionite Bar, Heavy Thorium Bar (12)",
+     "w"
+    ],
+    [
+     "125000",
      "s"
     ]
    ]
@@ -168343,33 +168293,6 @@
     ],
     [
      "2000",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 5578,
-   "name": "Plans: Silvered Bronze Breastplate",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 300,
-   "q": 2,
-   "tt": [
-    [
-     "Requires Blacksmithing (105)",
-     "w"
-    ],
-    [
-     "Teaches you how to make a Silvered Bronze Breastplate.",
-     "y"
-    ],
-    [
-     "Requires Bronze Bar (10), Silver Bar (2), Coarse Grinding Stone (2), Lesser Moonstone",
-     "w"
-    ],
-    [
-     "300",
      "s"
     ]
    ]
@@ -192194,51 +192117,6 @@
    ]
   },
   {
-   "id": 2870,
-   "name": "Shining Silver Breastplate",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": 2935,
-   "ilvl": 29,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Chest",
-     "w",
-     "Mail"
-    ],
-    [
-     "214 Armor",
-     "w"
-    ],
-    [
-     "+14 Strength",
-     "w"
-    ],
-    [
-     "+6 Stamina",
-     "w"
-    ],
-    [
-     "Durability 120 / 120",
-     "w"
-    ],
-    [
-     "Requires Level 24",
-     "w"
-    ],
-    [
-     "2935",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 4536,
    "name": "Shiny Red Apple",
    "type": "vendor",
@@ -192896,55 +192774,6 @@
     ],
     [
      "918",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 2869,
-   "name": "Silvered Bronze Breastplate",
-   "type": "product",
-   "class": "Mail",
-   "vbuy": null,
-   "vsell": 1831,
-   "ilvl": 26,
-   "q": 2,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Chest",
-     "w",
-     "Mail"
-    ],
-    [
-     "186 Armor",
-     "w"
-    ],
-    [
-     "+5 Strength",
-     "w"
-    ],
-    [
-     "+5 Stamina",
-     "w"
-    ],
-    [
-     "+4 Spirit",
-     "g"
-    ],
-    [
-     "Durability 95 / 95",
-     "w"
-    ],
-    [
-     "Requires Level 21",
-     "w"
-    ],
-    [
-     "1831",
      "s"
     ]
    ]
@@ -209535,6 +209364,10 @@
   "Spiritcaller Spaulders",
   "Spiritcaller Epaulets",
   "Smoking Heart of the Mountain",
+  4206,
+  1645,
+  3975,
+  12829,
   "Rune Edge",
   "Justice Spaulders",
   "Justice Epaulets",
@@ -209552,7 +209385,6 @@
   "Justice Legguards",
   "Legplates of Glory",
   "Legguards of Glory",
-  "Azerothium Legplates",
   "Demon Forged Breastplate",
   "Ironvine Breastplate",
   "Justice Greaves",
@@ -209560,7 +209392,6 @@
   "Justice Sabatons",
   "Greaves of Glory",
   "Sabatons of Glory",
-  "Depleted Thorium Sabatons",
   "Ironvine Belt",
   "Gnomish Ham Radio",
   "Serrated Strap",
