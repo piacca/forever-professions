@@ -53244,55 +53244,6 @@
    ]
   },
   {
-   "id": 9443,
-   "name": "Blazing Rapier",
-   "prof": "Blacksmithing",
-   "cat": "One-Handed Swords",
-   "output": "Blazing Rapier",
-   "output_id": 12777,
-   "yield": 1.0,
-   "req": 51,
-   "learn": {
-    "item": "Plans: Blazing Rapier",
-    "item_id": 12825,
-    "skill": 255,
-    "profession": "Blacksmithing",
-    "vbuy": 20000,
-    "vsell": 5000,
-    "quality": "Uncommon"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 10,
-     "item": "Enchanted Thorium Bar",
-     "id": 12655
-    },
-    {
-     "qty": 4,
-     "item": "Essence of Fire",
-     "id": 7078
-    },
-    {
-     "qty": 4,
-     "item": "Heart of Fire",
-     "id": 7077
-    },
-    {
-     "qty": 2,
-     "item": "Azerothian Diamond",
-     "id": 12800
-    },
-    {
-     "qty": 2,
-     "item": "Dense Grinding Stone",
-     "id": 12644
-    }
-   ]
-  },
-  {
    "id": 9453,
    "name": "Frostguard",
    "prof": "Blacksmithing",
@@ -54253,45 +54204,6 @@
      "qty": 6,
      "item": "Rugged Leather",
      "id": 8170
-    }
-   ]
-  },
-  {
-   "id": 9455,
-   "name": "Arcanite Reaper",
-   "prof": "Blacksmithing",
-   "cat": "Two-Handed Axes",
-   "output": "Arcanite Reaper",
-   "output_id": 12784,
-   "yield": 1.0,
-   "req": 58,
-   "learn": {
-    "item": "Plans: Arcanite Reaper",
-    "item_id": 12838,
-    "skill": 300,
-    "profession": "Blacksmithing",
-    "vbuy": 80000,
-    "vsell": 20000,
-    "quality": "Rare"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 20,
-     "item": "Arcanite Bar",
-     "id": 12360
-    },
-    {
-     "qty": 6,
-     "item": "Enchanted Leather",
-     "id": 12810
-    },
-    {
-     "qty": 2,
-     "item": "Dense Grinding Stone",
-     "id": 12644
     }
    ]
   },
@@ -57712,55 +57624,6 @@
      "qty": 4,
      "item": "Rugged Leather",
      "id": 8170
-    }
-   ]
-  },
-  {
-   "id": 9450,
-   "name": "Hammer of the Titans",
-   "prof": "Blacksmithing",
-   "cat": "Two-Handed Maces",
-   "output": "Hammer of the Titans",
-   "output_id": 12796,
-   "yield": 1.0,
-   "req": 58,
-   "learn": {
-    "item": "Plans: Hammer of the Titans",
-    "item_id": 12833,
-    "skill": 300,
-    "profession": "Blacksmithing",
-    "vbuy": 80000,
-    "vsell": 20000,
-    "quality": "Rare"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 50,
-     "item": "Thorium Bar",
-     "id": 12359
-    },
-    {
-     "qty": 15,
-     "item": "Arcanite Bar",
-     "id": 12360
-    },
-    {
-     "qty": 4,
-     "item": "Guardian Stone",
-     "id": 12809
-    },
-    {
-     "qty": 6,
-     "item": "Enchanted Leather",
-     "id": 12810
-    },
-    {
-     "qty": 10,
-     "item": "Essence of Earth",
-     "id": 7076
     }
    ]
   },
@@ -64264,50 +64127,6 @@
      "qty": 2,
      "item": "Lava Core",
      "id": 17011
-    }
-   ]
-  },
-  {
-   "id": 13920,
-   "name": "Icebane Bracers",
-   "prof": "Blacksmithing",
-   "cat": "Plate Bracers",
-   "output": "Icebane Bracers",
-   "output_id": 22671,
-   "yield": 1.0,
-   "req": 60,
-   "learn": {
-    "item": "Plans: Icebane Bracers",
-    "item_id": 22705,
-    "skill": 300,
-    "profession": "Blacksmithing",
-    "vbuy": 150000,
-    "vsell": 37500,
-    "quality": "Common"
-   },
-   "desc": null,
-   "trainer": null,
-   "wowhead": null,
-   "reagents": [
-    {
-     "qty": 4,
-     "item": "Frozen Rune",
-     "id": 22682
-    },
-    {
-     "qty": 12,
-     "item": "Thorium Bar",
-     "id": 12359
-    },
-    {
-     "qty": 2,
-     "item": "Arcanite Bar",
-     "id": 12360
-    },
-    {
-     "qty": 2,
-     "item": "Essence of Water",
-     "id": 7080
     }
    ]
   },
@@ -83775,56 +83594,6 @@
    ]
   },
   {
-   "id": 12784,
-   "name": "Arcanite Reaper",
-   "type": "product",
-   "class": "Axe",
-   "vbuy": null,
-   "vsell": 73036,
-   "ilvl": 63,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Two-Hand",
-     "w",
-     "Axe"
-    ],
-    [
-     "153 - 256 Damage",
-     "w",
-     "Speed 3.80"
-    ],
-    [
-     "(53.8 damage per second)",
-     "w"
-    ],
-    [
-     "+13 Stamina",
-     "w"
-    ],
-    [
-     "+62 Attack Power",
-     "g"
-    ],
-    [
-     "Durability 100 / 100",
-     "w"
-    ],
-    [
-     "Requires Level 58",
-     "w"
-    ],
-    [
-     "73036",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 16206,
    "name": "Arcanite Rod",
    "type": "product",
@@ -88447,52 +88216,6 @@
    "tt": [
     [
      "125",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 12777,
-   "name": "Blazing Rapier",
-   "type": "product",
-   "class": "Sword",
-   "vbuy": null,
-   "vsell": 38648,
-   "ilvl": 56,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "One-Hand",
-     "w",
-     "Sword"
-    ],
-    [
-     "62 - 116 Damage",
-     "w",
-     "Speed 2.40"
-    ],
-    [
-     "(37.1 damage per second)",
-     "w"
-    ],
-    [
-     "Durability 90 / 90",
-     "w"
-    ],
-    [
-     "Requires Level 51",
-     "w"
-    ],
-    [
-     "Chance on hit: Burns the enemy for 200 damage over 30 sec.",
-     "g"
-    ],
-    [
-     "38648",
      "s"
     ]
    ]
@@ -122643,56 +122366,6 @@
    ]
   },
   {
-   "id": 12796,
-   "name": "Hammer of the Titans",
-   "type": "product",
-   "class": "Mace",
-   "vbuy": null,
-   "vsell": 70912,
-   "ilvl": 63,
-   "q": 3,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Two-Hand",
-     "w",
-     "Mace"
-    ],
-    [
-     "163 - 246 Damage",
-     "w",
-     "Speed 3.80"
-    ],
-    [
-     "(53.8 damage per second)",
-     "w"
-    ],
-    [
-     "+15 Strength",
-     "w"
-    ],
-    [
-     "Durability 100 / 100",
-     "w"
-    ],
-    [
-     "Requires Level 58",
-     "w"
-    ],
-    [
-     "Chance on hit: Stuns target for 3 sec.",
-     "g"
-    ],
-    [
-     "70912",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 4359,
    "name": "Handful of Copper Bolts",
    "type": "product",
@@ -126341,59 +126014,6 @@
     ],
     [
      "175",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 22671,
-   "name": "Icebane Bracers",
-   "type": "product",
-   "class": "Plate",
-   "vbuy": null,
-   "vsell": 34452,
-   "ilvl": 80,
-   "q": 4,
-   "tt": [
-    [
-     "Binds when equipped",
-     "w"
-    ],
-    [
-     "Wrist",
-     "w",
-     "Plate"
-    ],
-    [
-     "393 Armor",
-     "w"
-    ],
-    [
-     "+6 Strength",
-     "w"
-    ],
-    [
-     "+13 Stamina",
-     "w"
-    ],
-    [
-     "+5 Defense",
-     "g"
-    ],
-    [
-     "+24 Frost Resistance",
-     "w"
-    ],
-    [
-     "Durability 55 / 55",
-     "w"
-    ],
-    [
-     "Requires Level 60",
-     "w"
-    ],
-    [
-     "34452",
      "s"
     ]
    ]
@@ -160655,33 +160275,6 @@
    ]
   },
   {
-   "id": 12838,
-   "name": "Plans: Arcanite Reaper",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 20000,
-   "q": 3,
-   "tt": [
-    [
-     "Requires Blacksmithing (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to make an Arcanite Reaper.",
-     "y"
-    ],
-    [
-     "Requires Arcanite Bar (20), Enchanted Leather (6), Dense Grinding Stone (2)",
-     "w"
-    ],
-    [
-     "20000",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 279314,
    "name": "Plans: Azerothium Legplates",
    "type": "recipe",
@@ -161286,33 +160879,6 @@
     ],
     [
      "30000",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 12825,
-   "name": "Plans: Blazing Rapier",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 5000,
-   "q": 2,
-   "tt": [
-    [
-     "Requires Blacksmithing (255)",
-     "w"
-    ],
-    [
-     "Teaches you how to make a Blazing Rapier.",
-     "y"
-    ],
-    [
-     "Requires Enchanted Thorium Bar (10), Essence of Fire (4), Heart of Fire (4), Azerothian Diamond (2), Dense Grinding Stone (2)",
-     "w"
-    ],
-    [
-     "5000",
      "s"
     ]
    ]
@@ -164752,33 +164318,6 @@
    ]
   },
   {
-   "id": 12833,
-   "name": "Plans: Hammer of the Titans",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 20000,
-   "q": 3,
-   "tt": [
-    [
-     "Requires Blacksmithing (300)",
-     "w"
-    ],
-    [
-     "Teaches you how to make a Hammer of the Titans.",
-     "y"
-    ],
-    [
-     "Requires Thorium Bar (50), Arcanite Bar (15), Guardian Stone (4), Enchanted Leather (6), Essence of Earth (10)",
-     "w"
-    ],
-    [
-     "20000",
-     "s"
-    ]
-   ]
-  },
-  {
    "id": 251386,
    "name": "Plans: Hard Gold Boots",
    "type": "recipe",
@@ -165161,41 +164700,6 @@
     ],
     [
      "5000",
-     "s"
-    ]
-   ]
-  },
-  {
-   "id": 22705,
-   "name": "Plans: Icebane Bracers",
-   "type": "recipe",
-   "class": "Recipe",
-   "vbuy": null,
-   "vsell": 37500,
-   "q": 1,
-   "tt": [
-    [
-     "Binds when picked up",
-     "w"
-    ],
-    [
-     "Requires Blacksmithing (300)",
-     "w"
-    ],
-    [
-     "Requires Hydraxian Waterlords - Revered",
-     "w"
-    ],
-    [
-     "Teaches you how to make Icebane Bracers.",
-     "y"
-    ],
-    [
-     "Requires Frozen Rune (4), Thorium Bar (12), Arcanite Bar (2), Essence of Water (2)",
-     "w"
-    ],
-    [
-     "37500",
      "s"
     ]
    ]
@@ -209774,6 +209278,9 @@
   "Spiritcaller Epaulets",
   "Smoking Heart of the Mountain",
   "Rune Edge",
+  "Blazing Rapier",
+  "Arcanite Reaper",
+  "Hammer of the Titans",
   "Justice Spaulders",
   "Justice Epaulets",
   "Justice Pauldrons",
@@ -209798,6 +209305,7 @@
   "Greaves of Glory",
   "Sabatons of Glory",
   "Ironvine Belt",
+  "Icebane Bracers",
   "Gnomish Ham Radio",
   "Serrated Strap",
   "9-60 Battery Pack",
