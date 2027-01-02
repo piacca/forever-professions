@@ -16421,7 +16421,15 @@
    "output_id": 279959,
    "yield": 1.0,
    "req": 0,
-   "learn": null,
+   "learn": {
+    "item": "Blueprint: Loom",
+    "item_id": 273124,
+    "skill": 300,
+    "profession": "Tailoring",
+    "vbuy": 480000,
+    "vsell": 120000,
+    "quality": "Uncommon"
+   },
    "desc": "Craft a Loom.",
    "trainer": null,
    "wowhead": null,
@@ -19909,7 +19917,15 @@
    "output_id": 279957,
    "yield": 1.0,
    "req": 0,
-   "learn": null,
+   "learn": {
+    "item": "Blueprint: Cookie's Feast",
+    "item_id": 273102,
+    "skill": 140,
+    "profession": "Cooking",
+    "vbuy": 1500,
+    "vsell": 375,
+    "quality": "Uncommon"
+   },
    "desc": "Craft Cookie's Feast.",
    "trainer": null,
    "wowhead": null,
@@ -38509,7 +38525,15 @@
    "output_id": 275618,
    "yield": 1.0,
    "req": 53,
-   "learn": null,
+   "learn": {
+    "item": "Pattern: Scalegut Treaders",
+    "item_id": 275594,
+    "skill": 295,
+    "profession": "Leatherworking",
+    "vbuy": 75000,
+    "vsell": 18750,
+    "quality": "Rare"
+   },
    "desc": null,
    "trainer": null,
    "wowhead": null,
@@ -46827,7 +46851,15 @@
    "output_id": 279987,
    "yield": 1.0,
    "req": 0,
-   "learn": null,
+   "learn": {
+    "item": "Blueprint: Arcane Forge",
+    "item_id": 273116,
+    "skill": 300,
+    "profession": "Enchanting",
+    "vbuy": 480000,
+    "vsell": 120000,
+    "quality": "Uncommon"
+   },
    "desc": "Craft an Arcane Forge.",
    "trainer": null,
    "wowhead": null,
@@ -76525,7 +76557,15 @@
    "output_id": 250345,
    "yield": 1.0,
    "req": 25,
-   "learn": null,
+   "learn": {
+    "item": "Recipe: Elixir of Lesser Spirit",
+    "item_id": 250381,
+    "skill": 65,
+    "profession": "Alchemy",
+    "vbuy": 1625,
+    "vsell": 325,
+    "quality": "Common"
+   },
    "desc": null,
    "trainer": null,
    "wowhead": {
@@ -76784,7 +76824,15 @@
    "output_id": 250351,
    "yield": 1.0,
    "req": 55,
-   "learn": null,
+   "learn": {
+    "item": "Recipe: Elixir of the Grizzly",
+    "item_id": 250387,
+    "skill": 300,
+    "profession": "Alchemy",
+    "vbuy": 7500,
+    "vsell": 1500,
+    "quality": "Common"
+   },
    "desc": null,
    "trainer": null,
    "wowhead": {
@@ -78969,7 +79017,15 @@
    "output_id": 250938,
    "yield": 1.0,
    "req": 5,
-   "learn": null,
+   "learn": {
+    "item": "Recipe: Minor Frenzy Potion",
+    "item_id": 250982,
+    "skill": 40,
+    "profession": "Alchemy",
+    "vbuy": null,
+    "vsell": null,
+    "quality": "Common"
+   },
    "desc": null,
    "trainer": null,
    "wowhead": {
@@ -90612,6 +90668,33 @@
    ]
   },
   {
+   "id": 273116,
+   "name": "Blueprint: Arcane Forge",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 120000,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Enchanting (300)",
+     "w"
+    ],
+    [
+     "Use: Teaches you how to place an Arcane Forge at a campsite.",
+     "g"
+    ],
+    [
+     "Requires Maker's Spark, Large Brilliant Shard (2), Greater Eternal Essence (4)",
+     "w"
+    ],
+    [
+     "120000",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 273103,
    "name": "Blueprint: Arcane Salvager",
    "type": "recipe",
@@ -90630,6 +90713,33 @@
     ],
     [
      "Requires Vision Dust (2), Lesser Nether Essence",
+     "w"
+    ],
+    [
+     "375",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 273102,
+   "name": "Blueprint: Cookie's Feast",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 375,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Cooking (140)",
+     "w"
+    ],
+    [
+     "Use: Teaches you how to place Cookie's Feast at a campsite.",
+     "g"
+    ],
+    [
+     "Requires Mystery Meat (2), Heavy Kodo Meat, Soothing Spices",
      "w"
     ],
     [
@@ -90796,6 +90906,33 @@
     ],
     [
      "375",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 273124,
+   "name": "Blueprint: Loom",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 120000,
+   "q": 2,
+   "tt": [
+    [
+     "Requires Tailoring (300)",
+     "w"
+    ],
+    [
+     "Use: Teaches you how to place a Loom at a campsite.",
+     "g"
+    ],
+    [
+     "Requires Bottled Screams, Bolt of Runecloth (4), Simple Wood (4)",
+     "w"
+    ],
+    [
+     "120000",
      "s"
     ]
    ]
@@ -153325,6 +153462,41 @@
    ]
   },
   {
+   "id": 275594,
+   "name": "Pattern: Scalegut Treaders",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 18750,
+   "q": 3,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Leatherworking (295)",
+     "w"
+    ],
+    [
+     "Requires Cenarion Circle - Honored",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Scalegut Treaders.",
+     "y"
+    ],
+    [
+     "Requires Heavy Scorpid Scale (6), Enchanted Leather (3), Essence of Fire (3), Rune Thread (6)",
+     "w"
+    ],
+    [
+     "18750",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 253896,
    "name": "Pattern: Shadow Boots",
    "type": "recipe",
@@ -175132,6 +175304,37 @@
    ]
   },
   {
+   "id": 250381,
+   "name": "Recipe: Elixir of Lesser Spirit",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 325,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Alchemy (65)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Elixir of Lesser Spirit.",
+     "y"
+    ],
+    [
+     "Requires Wild Steelbloom (2), Mageroyal, Empty Vial",
+     "w"
+    ],
+    [
+     "325",
+     "s"
+    ]
+   ]
+  },
+  {
    "id": 2553,
    "name": "Recipe: Elixir of Minor Agility",
    "type": "recipe",
@@ -175397,6 +175600,37 @@
     ],
     [
      "1425",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": 250387,
+   "name": "Recipe: Elixir of the Grizzly",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": 1500,
+   "q": 1,
+   "tt": [
+    [
+     "Binds when picked up",
+     "w"
+    ],
+    [
+     "Requires Alchemy (300)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Elixir of the Grizzly.",
+     "y"
+    ],
+    [
+     "Requires Gromsblood (2), Blindweed, Crystal Vial",
+     "w"
+    ],
+    [
+     "1500",
      "s"
     ]
    ]
@@ -177795,6 +178029,29 @@
     [
      "250",
      "s"
+    ]
+   ]
+  },
+  {
+   "id": 250982,
+   "name": "Recipe: Minor Frenzy Potion",
+   "type": "recipe",
+   "class": "Recipe",
+   "vbuy": null,
+   "vsell": null,
+   "q": 1,
+   "tt": [
+    [
+     "Requires Alchemy (40)",
+     "w"
+    ],
+    [
+     "Teaches you how to craft Minor Frenzy Potion.",
+     "y"
+    ],
+    [
+     "Requires Earthroot, Silverleaf, Empty Vial",
+     "w"
     ]
    ]
   },
